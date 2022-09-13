@@ -90,6 +90,13 @@ Steffen Möller, Geert Smant, Joep de Ligt, Pjotr Prins"
     #:url "https://doi.org/10.22152/programming-journal.org/2023/7/1"
     #:date (string->date "2022-06-30" "~Y-~m-~d")
     #:type (C_ "publication type" "Journal article")
+    #:scientific? #true)
+   (publication
+    #:title "Reproducibility and Performance: Why Choose?"
+    #:authors "Ludovic Courtès"
+    #:url "https://hal.inria.fr/hal-03604971"
+    #:date (string->date "2022-06-30" "~Y-~m-~d")
+    #:type (C_ "publication type" "Journal article")
     #:scientific? #true)))
 
 
