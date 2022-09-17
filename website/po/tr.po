@@ -4,13 +4,14 @@
 # The FLOSS Information <theflossinformation@gmail.com>, 2021.
 # Muha Aliss <muhaaliss@gmail.com>, 2021, 2022.
 # MY NAME <wonasal634@iconzap.com>, 2022.
+# Julien Lepiller <fedora-account@lepiller.eu>, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210124\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-07-09 07:59Z\n"
-"PO-Revision-Date: 2022-06-14 17:22+0000\n"
-"Last-Translator: MY NAME <wonasal634@iconzap.com>\n"
+"POT-Creation-Date: 2022-09-14 03:18Z\n"
+"PO-Revision-Date: 2022-07-17 19:14+0000\n"
+"Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
 "Language-Team: Turkish <https://translate.fedoraproject.org/projects/guix/"
 "website/tr/>\n"
 "Language: tr\n"
@@ -18,12 +19,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.12.2\n"
+"X-Generator: Weblate 4.13\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:74
+#: apps/base/utils.scm:75
 msgid "English"
 msgstr "Türkçe"
 
@@ -74,7 +75,7 @@ msgstr ""
 "paket yöneticisi|GNU Guile|Guile Scheme|Etkileşimsel yükseltme|İşlevsel "
 "paket yönetimi|Yeniden üretilebilirlik"
 
-#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:396
+#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 msgctxt "website menu"
 msgid "Overview"
 msgstr "Genel Bakış"
@@ -258,8 +259,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "TÜM İLETİŞİM ORTAMI"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:466
-#: apps/base/templates/components.scm:469 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
+#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -286,28 +287,28 @@ msgstr ""
 "desteklenmektedir. <3>Kaynak kodu</3> <4>GNU AGPL</4> altında "
 "lisanslanmıştır."
 
-#: apps/base/templates/components.scm:50
+#: apps/base/templates/components.scm:51
 msgid "Your location:"
 msgstr "Konumunuz:"
 
-#: apps/base/templates/components.scm:52
+#: apps/base/templates/components.scm:53
 msgid "Home"
 msgstr "Ana sayfa"
 
-#: apps/base/templates/components.scm:156
+#: apps/base/templates/components.scm:157
 msgid "archive"
 msgstr "arşiv"
 
-#: apps/base/templates/components.scm:386
+#: apps/base/templates/components.scm:392
 msgctxt "website menu"
 msgid "Guix"
 msgstr "Guix"
 
-#: apps/base/templates/components.scm:390
+#: apps/base/templates/components.scm:396
 msgid "website menu:"
 msgstr "Web site menüsü:"
 
-#: apps/base/templates/components.scm:398
+#: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
 #: apps/download/templates/download-latest.scm:156
@@ -316,77 +317,77 @@ msgctxt "website menu"
 msgid "Download"
 msgstr "İndir"
 
-#: apps/base/templates/components.scm:404
+#: apps/base/templates/components.scm:410
 msgctxt "website menu"
 msgid "Standard"
 msgstr "Standart"
 
-#: apps/base/templates/components.scm:407
+#: apps/base/templates/components.scm:413
 #: apps/download/templates/download-latest.scm:162
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Güncel"
 
-#: apps/base/templates/components.scm:410 apps/base/templates/help.scm:28
+#: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28
 #: apps/base/templates/help.scm:32
 msgctxt "website menu"
 msgid "Help"
 msgstr "Yardım"
 
-#: apps/base/templates/components.scm:416
+#: apps/base/templates/components.scm:422
 msgctxt "website menu"
 msgid "All"
 msgstr "Tümü"
 
-#: apps/base/templates/components.scm:418
+#: apps/base/templates/components.scm:424
 msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "GNU Guix Kılavuzu <1/>"
 
-#: apps/base/templates/components.scm:423
+#: apps/base/templates/components.scm:429
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "GNU Guix Kılavuzu (güncel)"
 
-#: apps/base/templates/components.scm:426
+#: apps/base/templates/components.scm:432
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Guix Referans Kataloğu"
 
-#: apps/base/templates/components.scm:429
-#: apps/base/templates/components.scm:456 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "Videolar"
 
-#: apps/base/templates/components.scm:432
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "Tarif kitabı"
 
-#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:441
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "GNU Kılavuzları"
 
-#: apps/base/templates/components.scm:439
+#: apps/base/templates/components.scm:445
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "Viki"
 
-#: apps/base/templates/components.scm:442
+#: apps/base/templates/components.scm:448
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "IRC Sohbet"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:451
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "Posta Listesi"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:454
 #: apps/packages/templates/detailed-index.scm:31
 #: apps/packages/templates/detailed-index.scm:38
 #: apps/packages/templates/detailed-package-list.scm:34
@@ -400,7 +401,7 @@ msgctxt "website menu"
 msgid "Packages"
 msgstr "Paketler"
 
-#: apps/base/templates/components.scm:449 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -408,58 +409,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "Blog"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:457
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "Medya"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "Ekran görüntüleri"
 
-#: apps/base/templates/components.scm:462
+#: apps/base/templates/components.scm:468
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Yayınlar"
 
-#: apps/base/templates/components.scm:464 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "Bağış"
 
-#: apps/base/templates/components.scm:471 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "İletişim"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "Katkı"
 
-#: apps/base/templates/components.scm:473 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "Güvenlik"
 
-#: apps/base/templates/components.scm:474 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "Görseller"
 
-#: apps/base/templates/components.scm:496
+#: apps/base/templates/components.scm:502
 msgid "Translate"
 msgstr "Çevir"
 
-#: apps/base/templates/components.scm:516
+#: apps/base/templates/components.scm:522
 msgid " (Page <1/> of <2/>)"
 msgstr " (Sayfa <1/> <2/>)"
 
-#: apps/base/templates/components.scm:540
+#: apps/base/templates/components.scm:546
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Sayfa <1/> <2/>. Başka bir sayfaya git: "
 
@@ -1380,8 +1381,8 @@ msgstr ""
 "zamanlılık."
 
 #: apps/base/templates/cuirass.scm:58
-msgid "Cuirass documentation is accessible <1>here</1>."
-msgstr "Cuirass belgelerine <1>buradan</1> erişilebilir."
+msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
+msgstr ""
 
 #: apps/base/templates/cuirass.scm:63
 msgid "Releases"
@@ -1396,9 +1397,13 @@ msgid "Project repository"
 msgstr "Proje deposu"
 
 #: apps/base/templates/cuirass.scm:86
+#, fuzzy
+#| msgid ""
+#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
+#| "cuirass.git</1>."
 msgid ""
-"Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-cuirass."
-"git</1>."
+"Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
+"cuirass.git</1>."
 msgstr ""
 "Cuirass kaynak kodu <1>git://git.sv.gnu.org/guix/guix-cuirass.git</1> "
 "adresinde barındırılmaktadır."
@@ -1598,6 +1603,7 @@ msgstr ""
 "Ltd)</3.1.1> (donanım)</3.1><3.2>Andreas Enge (barındırma)</3.2></3>"
 
 #: apps/base/templates/donate.scm:224
+#, fuzzy
 msgid ""
 "Other organizations and individuals helped Guix with hardware and\n"
 "hosting in the past and we thank them: <1>Free Software Foundation</1>, GNU "
@@ -1606,9 +1612,9 @@ msgid ""
 msgstr ""
 "Diğer kuruluşlar ve bireyler geçmişte Guix'e donanım ve barındırma konusunda "
 "yardım ettiler ve onlara teşekkür ediyoruz:\n"
-" <1>Özgür Yazılım Vakfı</1>, GNU España, <2>FSF Fransa</2>, "
-"<3>Technische Universität München'de</3> ve Özgür Güvenli Ağ Sistemleri "
-"Grubu."
+" <1>Özgür Yazılım Vakfı</1>, <2>GNU España</2>, <3>FSF Fransa</3>, "
+"<5>Technische Universität München'de</5> <4>ve Özgür Güvenli Ağ Sistemleri "
+"Grubu</4>."
 
 #: apps/base/templates/graphics.scm:16
 msgctxt "webpage title"
@@ -2139,7 +2145,7 @@ msgid "Article"
 msgstr "Makale"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92
+#: apps/media/data.scm:92 apps/media/data.scm:99
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "dergi makalesi"
@@ -2149,76 +2155,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Kitap bölümü"
 
-#: apps/media/data.scm:99
+#: apps/media/data.scm:106
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Grafiksel oturum açma"
 
-#: apps/media/data.scm:103
+#: apps/media/data.scm:110
 msgid "Graphical log-in screen"
 msgstr "Grafiksel oturum açma ekranı"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "GNOME desktop environment"
 msgstr "GNOME masaüstü ortamı"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Xfce desktop environment"
 msgstr "XFCE masaüstü ortamı"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Sanal makine"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "'guix system vm' ile başlatılan sanal makine"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Sway window manager running wayland"
 msgstr "Wayland üzerinden çalışan Sway pencere yöneticisi"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape, ve Cyrillic text"
 
-#: apps/media/data.scm:144
+#: apps/media/data.scm:151
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL:Guix'in günlük kullanımı"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:159
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Bitcoin sistem güvenliği geliştir"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "GNU Guix çoğaltılabilir Sistem Yönetimi"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "konteyner ötesi:GNU Guix ile yeniden üretilebilir yazılım ortamları"
@@ -2445,6 +2451,9 @@ msgid ""
 msgstr ""
 "<1>Lint hataları</1><2><2.1/>. bakınız<2.2>paket tanımı</2.2> Guix kaynak "
 "kodu içerisinde.</2>"
+
+#~ msgid "Cuirass documentation is accessible <1>here</1>."
+#~ msgstr "Cuirass belgelerine <1>buradan</1> erişilebilir."
 
 #~ msgctxt "website menu"
 #~ msgid "Stable"

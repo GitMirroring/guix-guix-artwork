@@ -7,13 +7,14 @@
 # Liu Tao <lyuutau@outlook.com>, 2021.
 # Whired Planck <fungdaat31@outlook.com>, 2021, 2022.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
+# chin housin <sharingfun@163.com>, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-07-09 07:59Z\n"
-"PO-Revision-Date: 2022-03-24 00:16+0000\n"
-"Last-Translator: Charles Lee <lchopn@gmail.com>\n"
+"POT-Creation-Date: 2022-09-14 03:18Z\n"
+"PO-Revision-Date: 2022-08-27 15:19+0000\n"
+"Last-Translator: chin housin <sharingfun@163.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_CN/>\n"
 "Language: zh_CN\n"
@@ -21,12 +22,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.11.2\n"
+"X-Generator: Weblate 4.14\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:74
+#: apps/base/utils.scm:75
 msgid "English"
 msgstr "简体中文"
 
@@ -75,7 +76,7 @@ msgstr ""
 "GNU | Linux | Unix | 自由软件 | 自由软件 | 操作系统 | GNU Hurd | GNU Guix 包"
 "管理器 | GNU Guile | Guile Scheme | 事务性升级 | 函数式包管理 | 可再现性"
 
-#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:396
+#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 msgctxt "website menu"
 msgid "Overview"
 msgstr "概览"
@@ -250,8 +251,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "所有联系方式"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:466
-#: apps/base/templates/components.scm:469 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
+#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -277,28 +278,28 @@ msgstr ""
 "来自人类，用 <1>♥</1> 制作。由 <2>GNU Guile</2> 驱动。<3>源代码</3>以 <4>GNU "
 "AGPL</4> 许可证发布。"
 
-#: apps/base/templates/components.scm:50
+#: apps/base/templates/components.scm:51
 msgid "Your location:"
 msgstr "您的位置："
 
-#: apps/base/templates/components.scm:52
+#: apps/base/templates/components.scm:53
 msgid "Home"
 msgstr "首页"
 
-#: apps/base/templates/components.scm:156
+#: apps/base/templates/components.scm:157
 msgid "archive"
 msgstr "归档"
 
-#: apps/base/templates/components.scm:386
+#: apps/base/templates/components.scm:392
 msgctxt "website menu"
 msgid "Guix"
 msgstr "Guix"
 
-#: apps/base/templates/components.scm:390
+#: apps/base/templates/components.scm:396
 msgid "website menu:"
 msgstr "网站菜单："
 
-#: apps/base/templates/components.scm:398
+#: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
 #: apps/download/templates/download-latest.scm:156
@@ -307,77 +308,77 @@ msgctxt "website menu"
 msgid "Download"
 msgstr "下载"
 
-#: apps/base/templates/components.scm:404
+#: apps/base/templates/components.scm:410
 msgctxt "website menu"
 msgid "Standard"
 msgstr "标准版"
 
-#: apps/base/templates/components.scm:407
+#: apps/base/templates/components.scm:413
 #: apps/download/templates/download-latest.scm:162
 msgctxt "website menu"
 msgid "Latest"
 msgstr "最新版"
 
-#: apps/base/templates/components.scm:410 apps/base/templates/help.scm:28
+#: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28
 #: apps/base/templates/help.scm:32
 msgctxt "website menu"
 msgid "Help"
 msgstr "帮助"
 
-#: apps/base/templates/components.scm:416
+#: apps/base/templates/components.scm:422
 msgctxt "website menu"
 msgid "All"
 msgstr "所有"
 
-#: apps/base/templates/components.scm:418
+#: apps/base/templates/components.scm:424
 msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "GNU Guix 使用手册 <1/>"
 
-#: apps/base/templates/components.scm:423
+#: apps/base/templates/components.scm:429
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "GNU Guix 用户手册（最新版）"
 
-#: apps/base/templates/components.scm:426
+#: apps/base/templates/components.scm:432
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Guix 参考卡"
 
-#: apps/base/templates/components.scm:429
-#: apps/base/templates/components.scm:456 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "视频"
 
-#: apps/base/templates/components.scm:432
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "食谱"
 
-#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:441
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "GNU 用户手册"
 
-#: apps/base/templates/components.scm:439
+#: apps/base/templates/components.scm:445
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "Wiki"
 
-#: apps/base/templates/components.scm:442
+#: apps/base/templates/components.scm:448
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "IRC 聊天"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:451
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "邮件列表"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:454
 #: apps/packages/templates/detailed-index.scm:31
 #: apps/packages/templates/detailed-index.scm:38
 #: apps/packages/templates/detailed-package-list.scm:34
@@ -391,7 +392,7 @@ msgctxt "website menu"
 msgid "Packages"
 msgstr "软件包"
 
-#: apps/base/templates/components.scm:449 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -399,58 +400,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "博客"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:457
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "媒体"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "截图"
 
-#: apps/base/templates/components.scm:462
+#: apps/base/templates/components.scm:468
 msgctxt "website menu"
 msgid "Publications"
 msgstr "著作"
 
-#: apps/base/templates/components.scm:464 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "捐赠"
 
-#: apps/base/templates/components.scm:471 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "联系"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "贡献"
 
-#: apps/base/templates/components.scm:473 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "安全"
 
-#: apps/base/templates/components.scm:474 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "图片"
 
-#: apps/base/templates/components.scm:496
+#: apps/base/templates/components.scm:502
 msgid "Translate"
 msgstr "翻译"
 
-#: apps/base/templates/components.scm:516
+#: apps/base/templates/components.scm:522
 msgid " (Page <1/> of <2/>)"
 msgstr " （第 <1/> 页，共 <2/> 页）"
 
-#: apps/base/templates/components.scm:540
+#: apps/base/templates/components.scm:546
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "第 <1/> 页，共 <2/> 页。转到其它页： "
 
@@ -1215,9 +1216,9 @@ msgid ""
 "language.  See your language's team at the <6>Translation Project</6> to "
 "have a look at the styleguides and the work of other translators"
 msgstr ""
-"您可以帮助翻译<1>软件</1>、<2>软件包描述</2>、<3>用户手册</3>、 <4>食谱</4>以"
-"及本<5>网站</5>到您的语言。前往 <4>Translation Project</4> 寻找您的语言团队，"
-"查看风格指导以及其他译者的工作"
+"你可以帮助把<1>软件</1>、<2>软件包简介</2>、<3>用户手册</3>、 <4>食谱</4>以及"
+"这个<5>网站</5>翻译成您的语言。前往<4>翻译项目</4>寻找您的语言团队来查看风格"
+"指导以及其他译者的工作。"
 
 #: apps/base/templates/contribute.scm:291
 msgid ""
@@ -1314,8 +1315,9 @@ msgid ""
 msgstr "使用 <1>Guile-Fibers</1> 异步库实现的高并发。"
 
 #: apps/base/templates/cuirass.scm:58
-msgid "Cuirass documentation is accessible <1>here</1>."
-msgstr "Cuirass 的文档可参见<1>这里</1>。"
+#, fuzzy
+msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
+msgstr "请从《Cuirass用户手册》了解更多相关信息"
 
 #: apps/base/templates/cuirass.scm:63
 msgid "Releases"
@@ -1330,9 +1332,13 @@ msgid "Project repository"
 msgstr "项目仓库"
 
 #: apps/base/templates/cuirass.scm:86
+#, fuzzy
+#| msgid ""
+#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
+#| "cuirass.git</1>."
 msgid ""
-"Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-cuirass."
-"git</1>."
+"Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
+"cuirass.git</1>."
 msgstr ""
 "Cuirass 的源代码托管于<1>git://git.sv.gnu.org/guix/guix-cuirass.git</1>。"
 
@@ -2051,7 +2057,7 @@ msgid "Article"
 msgstr "文章"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92
+#: apps/media/data.scm:92 apps/media/data.scm:99
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "期刊文章"
@@ -2061,76 +2067,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "书籍章节"
 
-#: apps/media/data.scm:99
+#: apps/media/data.scm:106
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "图形登录"
 
-#: apps/media/data.scm:103
+#: apps/media/data.scm:110
 msgid "Graphical log-in screen"
 msgstr "图形登录界面"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "GNOME desktop environment"
 msgstr "GNOME 桌面环境"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Xfce desktop environment"
 msgstr "Xfce 桌面环境"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "虚拟机"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "以“guix system vm”启动的虚拟机"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Sway window manager running wayland"
 msgstr "运行在 Wayland 上的 Sway 窗口管理器"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment、Inkscape 和 Cyrillic text"
 
-#: apps/media/data.scm:144
+#: apps/media/data.scm:151
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: 日常使用 Guix"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:159
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "比特币构建系统安全"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "使用 GNU Guix 进行可复现的系统管理"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "超越容器：利用 GNU Guix 打造可复现的软件环境"
@@ -2353,6 +2359,9 @@ msgid ""
 msgstr ""
 "<1>检查出的问题：</1><2><2.1/>。参见 Guix 源代码里的<2.2>软件包定义</2.2>。"
 "</2>"
+
+#~ msgid "Cuirass documentation is accessible <1>here</1>."
+#~ msgstr "Cuirass 的文档可参见<1>这里</1>。"
 
 #, fuzzy
 #~| msgid ""

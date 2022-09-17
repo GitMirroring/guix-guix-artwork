@@ -14,6 +14,7 @@
  ("ja_JP" . "ja")
  ("ko_KR" . "ko")
  ("nb_NO" . "nb-NO")
+ ("pt_BR" . "pt-BR")
  ("ru_RU" . "ru")
  ("sk_SK" . "sk")
  ("tr_TR" . "tr")

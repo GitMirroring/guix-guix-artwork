@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201005-2\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-07-09 07:59Z\n"
-"PO-Revision-Date: 2022-03-29 19:21+0000\n"
+"POT-Creation-Date: 2022-09-14 03:18Z\n"
+"PO-Revision-Date: 2022-08-10 13:27+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/guix/"
 "website/de/>\n"
@@ -16,12 +16,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.11.2\n"
+"X-Generator: Weblate 4.13\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:74
+#: apps/base/utils.scm:75
 msgid "English"
 msgstr "Deutsch"
 
@@ -38,8 +38,8 @@ msgid ""
 "   works, improve it, and share it with the whole world."
 msgstr ""
 "Guix ist eine fortgeschrittene Distribution des GNU-Betriebssystems.\n"
-"   Guix ist eine Technologie, die die Freiheit der Benutzer von "
-"Rechengeräten respektiert.\n"
+"   Guix ist eine Technologie, die die Freiheit der Benutzer und "
+"Benutzerinnen von Rechengeräten respektiert.\n"
 "   Es steht Ihnen frei, das System zu jedem Zweck auszuführen, seine "
 "Funktionsweise zu studieren,\n"
 "   es zu verbessern und es mit der ganzen Welt zu teilen."
@@ -73,7 +73,7 @@ msgstr ""
 "Guix-Paketverwaltung|GNU Guile|Guile Scheme|Transaktionelle Aktualisierungen|"
 "Funktionale Paketverwaltung|Reproduzierbarkeit"
 
-#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:396
+#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 msgctxt "website menu"
 msgid "Overview"
 msgstr "Übersicht"
@@ -90,7 +90,8 @@ msgid ""
 msgstr ""
 "<1>Befreiend.</1> Guix ist eine fortgeschrittene Distribution des <2>GNU-"
 "Betriebssystems</2>, das vom <3>GNU-Projekt</3> entwickelt wurde und die "
-"<4>Freiheit der Benutzer von Rechengeräten</4> respektiert. "
+"<4>Freiheit der Benutzer und Benutzerinnen von Rechengeräten</4> "
+"respektiert. "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -106,12 +107,12 @@ msgid ""
 msgstr ""
 "<1>Verlässlich.</1> Guix <2>unterstützt<2.1>de</2.1><2.2>Paketverwaltung."
 "html</2.2></2> transaktionelle Aktualisierungen und Rücksetzungen, "
-"„unprivilegierte“ Paketverwaltung für Nutzer ohne besondere Berechtigungen "
-"<3>und noch mehr<3.1>de</3.1><3.2>Funktionalitaten.html</3.2></3>. Wenn es "
-"als eigenständige Distribution verwendet wird, unterstützt Guix eine "
-"<4>deklarative Konfiguration des Systems<4.1>de</4.1><4.2>Das-"
-"Konfigurationssystem-nutzen.html</4.2></4> für transparente und "
-"reproduzierbare Betriebssysteme."
+"„unprivilegierte“ Paketverwaltung für Nutzerinnen und Nutzer ohne besondere "
+"Berechtigungen <3>und noch mehr<3.1>de</3.1><3.2>Funktionalitaten."
+"html</3.2></3>. Wenn es als eigenständige Distribution verwendet wird, "
+"unterstützt Guix eine <4>deklarative Konfiguration des "
+"Systems<4.1>de</4.1><4.2>Das-Konfigurationssystem-nutzen.html</4.2></4> für "
+"transparente und reproduzierbare Betriebssysteme."
 
 #. TRANSLATORS: Defining Packages and System Configuration are
 #. section names in the English (en) manual.
@@ -262,8 +263,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "ALLE KONTAKTMÖGLICHKEITEN"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:466
-#: apps/base/templates/components.scm:469 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
+#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -289,28 +290,28 @@ msgstr ""
 "Mit <1>♥</1> von Menschen gemacht und durch <2>GNU Guile</2> ermöglicht. "
 "<3>Quellcode</3> unter der <4>GNU AGPL</4>."
 
-#: apps/base/templates/components.scm:50
+#: apps/base/templates/components.scm:51
 msgid "Your location:"
 msgstr "Sie befinden sich hier:"
 
-#: apps/base/templates/components.scm:52
+#: apps/base/templates/components.scm:53
 msgid "Home"
 msgstr "Hauptseite"
 
-#: apps/base/templates/components.scm:156
+#: apps/base/templates/components.scm:157
 msgid "archive"
 msgstr "Archiv"
 
-#: apps/base/templates/components.scm:386
+#: apps/base/templates/components.scm:392
 msgctxt "website menu"
 msgid "Guix"
 msgstr "Guix"
 
-#: apps/base/templates/components.scm:390
+#: apps/base/templates/components.scm:396
 msgid "website menu:"
 msgstr "Menü des Webauftritts:"
 
-#: apps/base/templates/components.scm:398
+#: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
 #: apps/download/templates/download-latest.scm:156
@@ -319,77 +320,77 @@ msgctxt "website menu"
 msgid "Download"
 msgstr "Herunterladen"
 
-#: apps/base/templates/components.scm:404
+#: apps/base/templates/components.scm:410
 msgctxt "website menu"
 msgid "Standard"
 msgstr "Standard"
 
-#: apps/base/templates/components.scm:407
+#: apps/base/templates/components.scm:413
 #: apps/download/templates/download-latest.scm:162
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Am neuesten"
 
-#: apps/base/templates/components.scm:410 apps/base/templates/help.scm:28
+#: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28
 #: apps/base/templates/help.scm:32
 msgctxt "website menu"
 msgid "Help"
 msgstr "Hilfe"
 
-#: apps/base/templates/components.scm:416
+#: apps/base/templates/components.scm:422
 msgctxt "website menu"
 msgid "All"
 msgstr "Alle"
 
-#: apps/base/templates/components.scm:418
+#: apps/base/templates/components.scm:424
 msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "Handbuch von GNU Guix <1/>"
 
-#: apps/base/templates/components.scm:423
+#: apps/base/templates/components.scm:429
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "Handbuch von GNU Guix (neuestes)"
 
-#: apps/base/templates/components.scm:426
+#: apps/base/templates/components.scm:432
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Guix-Referenzkarte"
 
-#: apps/base/templates/components.scm:429
-#: apps/base/templates/components.scm:456 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "Videos"
 
-#: apps/base/templates/components.scm:432
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "Kochbuch"
 
-#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:441
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "GNU-Handbücher"
 
-#: apps/base/templates/components.scm:439
+#: apps/base/templates/components.scm:445
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "Wiki"
 
-#: apps/base/templates/components.scm:442
+#: apps/base/templates/components.scm:448
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "IRC-Chat"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:451
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "Mailing-Listen"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:454
 #: apps/packages/templates/detailed-index.scm:31
 #: apps/packages/templates/detailed-index.scm:38
 #: apps/packages/templates/detailed-package-list.scm:34
@@ -403,7 +404,7 @@ msgctxt "website menu"
 msgid "Packages"
 msgstr "Pakete"
 
-#: apps/base/templates/components.scm:449 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -411,58 +412,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "Blog"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:457
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "Medien"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "Screenshots"
 
-#: apps/base/templates/components.scm:462
+#: apps/base/templates/components.scm:468
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Publikationen"
 
-#: apps/base/templates/components.scm:464 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "Spenden"
 
-#: apps/base/templates/components.scm:471 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "Kontakt"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "Mitmachen"
 
-#: apps/base/templates/components.scm:473 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "Sicherheit"
 
-#: apps/base/templates/components.scm:474 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "Grafiken"
 
-#: apps/base/templates/components.scm:496
+#: apps/base/templates/components.scm:502
 msgid "Translate"
 msgstr "Übersetzen"
 
-#: apps/base/templates/components.scm:516
+#: apps/base/templates/components.scm:522
 msgid " (Page <1/> of <2/>)"
 msgstr " (Seite <1/> von <2/>)"
 
-#: apps/base/templates/components.scm:540
+#: apps/base/templates/components.scm:546
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Seite <1/> von <2/>. Besuchen Sie eine andere Seite: "
 
@@ -479,8 +480,8 @@ msgid ""
 "    works, improve it, and share it with the whole world."
 msgstr ""
 "Guix ist eine fortgeschrittene Distribution des GNU-Betriebssystems.\n"
-"    Guix ist eine Technologie, die die Freiheit der Benutzer von "
-"Rechengeräten respektiert.\n"
+"    Guix ist eine Technologie, die die Freiheit der Benutzer und "
+"Benutzerinnen von Rechengeräten respektiert.\n"
 "    Es steht Ihnen frei, das System zu jedem Zweck auszuführen, seine "
 "Funktionsweise zu studieren,\n"
 "    es zu verbessern und es mit der ganzen Welt zu teilen."
@@ -519,9 +520,9 @@ msgstr ""
 "„Guix System“ ist eine fortgeschrittene Distribution des <1>GNU-"
 "Betriebssystems</1>. Es verwendet <2>Linux-libre</2> als seinen Kernel; an "
 "Unterstützung für <3>GNU Hurd</3> wird gearbeitet. Als GNU-Distribution "
-"gehört es zu seiner Zielsetzung, <4>die Freiheit seiner Nutzer</4> zu "
-"respektieren und zu vermehren. Daher folgt es den <5>Richtlinien für Freie "
-"Systemdistributionen</5>."
+"gehört es zu seiner Zielsetzung, <4>die Freiheit seiner Nutzerinnen und "
+"Nutzer</4> zu respektieren und zu vermehren. Daher folgt es den "
+"<5>Richtlinien für Freie Systemdistributionen</5>."
 
 #. TRANSLATORS: Features and Defining Packages are section names
 #. in the English (en) manual.
@@ -1001,7 +1002,7 @@ msgid ""
 "full pledge in the <2>CODE-OF-CONDUCT</2> file."
 msgstr ""
 "Wir möchten eine warme, freundliche Umgebung frei von Belästigungen bieten, "
-"damit jeder so gut er kann mithelfen kann. Deshalb folgt dieses Projekt "
+"damit alle so gut sie können mithelfen können. Deshalb folgt dieses Projekt "
 "einer Vereinbarung („Contributor Covenant“), die auf <1>https://www."
 "contributor-covenant.org/translations</1> basiert. Sie können unser "
 "vollständiges Versprechen in der Datei <2>CODE-OF-CONDUCT</2> nachlesen."
@@ -1095,9 +1096,10 @@ msgid ""
 "            improve user interfaces, and create multimedia material for\n"
 "            documentation, presentations, and promotional items. "
 msgstr ""
-"Wir sind immer auf der Suche nach Künstlern, die uns beim Design und der "
-"Verbesserung von Benutzeroberflächen unterstützen und Multimedia-Material "
-"für die Dokumentation, für Präsentationen und Werbeartikel erschaffen."
+"Wir sind immer auf der Suche nach Künstlern und Künstlerinnen, die uns beim "
+"Design und der Verbesserung von Benutzeroberflächen unterstützen und "
+"Multimedia-Material für die Dokumentation, für Präsentationen und "
+"Werbeartikel erschaffen. "
 
 #: apps/base/templates/contribute.scm:100
 msgid ""
@@ -1389,8 +1391,8 @@ msgstr ""
 "asynchrone Verarbeitung."
 
 #: apps/base/templates/cuirass.scm:58
-msgid "Cuirass documentation is accessible <1>here</1>."
-msgstr "Die Cuirass-Dokumentation ist <1>hier</1> zugänglich."
+msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
+msgstr "Sie können in <1>Cuirass’ Handbuch</1> mehr darüber erfahren."
 
 #: apps/base/templates/cuirass.scm:63
 msgid "Releases"
@@ -1406,10 +1408,10 @@ msgstr "Projekt-Repository"
 
 #: apps/base/templates/cuirass.scm:86
 msgid ""
-"Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-cuirass."
-"git</1>."
+"Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
+"cuirass.git</1>."
 msgstr ""
-"Cuirass’ Quellcode wird bei <1>git://git.sv.gnu.org/guix/guix-cuirass."
+"Cuirass’ Quellcode wird bei <1>https://git.sv.gnu.org/git/guix/guix-cuirass."
 "git</1> angeboten."
 
 #: apps/base/templates/donate.scm:17
@@ -2155,7 +2157,7 @@ msgid "Article"
 msgstr "Artikel"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92
+#: apps/media/data.scm:92 apps/media/data.scm:99
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "Journalartikel"
@@ -2165,76 +2167,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Buchkapitel"
 
-#: apps/media/data.scm:99
+#: apps/media/data.scm:106
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Grafische Anmeldung"
 
-#: apps/media/data.scm:103
+#: apps/media/data.scm:110
 msgid "Graphical log-in screen"
 msgstr "Grafischer Anmeldebildschirm"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "GNOME desktop environment"
 msgstr "GNOME-Arbeitsumgebung"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Xfce desktop environment"
 msgstr "Xfce-Arbeitsumgebung"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Virtuelle Maschine"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "Über ‚guix system vm‘ gestartete Virtuelle Maschine"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Sway window manager running wayland"
 msgstr "Sway-Fensterverwalter mit Wayland"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape und kyrillische Schrift"
 
-#: apps/media/data.scm:144
+#: apps/media/data.scm:151
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: Alltägliche Nutzung von GNU Guix"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:159
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Bitcoins Erstellungssystem absichern"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Reproduzierbare Systemadministration mit GNU Guix"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "Mehr als Container: Reproduzierbare Software-Umgebungen mit GNU Guix"
@@ -2461,6 +2463,9 @@ msgid ""
 msgstr ""
 "<1>Automatisch erkannte Paketfehler</1><2><2.1/>. Siehe die "
 "<2.2>Paketdefinition</2.2> im Quellcode von Guix.</2>"
+
+#~ msgid "Cuirass documentation is accessible <1>here</1>."
+#~ msgstr "Die Cuirass-Dokumentation ist <1>hier</1> zugänglich."
 
 #, fuzzy
 #~| msgid "Online conference February 19-20. <1>Learn more</1>!"

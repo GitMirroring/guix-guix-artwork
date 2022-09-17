@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-07-09 07:59Z\n"
+"POT-Creation-Date: 2022-09-14 03:18Z\n"
 "PO-Revision-Date: 2022-02-08 17:16+0000\n"
 "Last-Translator: Nikita Epifanov <nikgreens@protonmail.com>\n"
 "Language-Team: Russian <https://translate.fedoraproject.org/projects/guix/"
@@ -27,7 +27,7 @@ msgstr ""
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:74
+#: apps/base/utils.scm:75
 msgid "English"
 msgstr "Русский"
 
@@ -77,7 +77,7 @@ msgstr ""
 "Пакетный менеджер GNU Guix|GNU Guile|Guile Scheme|Транзакционные обновления|"
 "Функциональное управление пакетами|Воспроизводимость"
 
-#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:396
+#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 msgctxt "website menu"
 msgid "Overview"
 msgstr "Обзор"
@@ -262,8 +262,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "ВСЯ КОНТАКТНАЯ ИНФОРМАЦИЯ"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:466
-#: apps/base/templates/components.scm:469 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
+#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -289,28 +289,28 @@ msgstr ""
 "Сделано с <1>♥</1> людьми и работает на <2>GNU Guile</2>.  <3>Исходный "
 "текст</3> под <4>GNU AGPL</4>."
 
-#: apps/base/templates/components.scm:50
+#: apps/base/templates/components.scm:51
 msgid "Your location:"
 msgstr "Ваше местоположение:"
 
-#: apps/base/templates/components.scm:52
+#: apps/base/templates/components.scm:53
 msgid "Home"
 msgstr "Главная"
 
-#: apps/base/templates/components.scm:156
+#: apps/base/templates/components.scm:157
 msgid "archive"
 msgstr "архив"
 
-#: apps/base/templates/components.scm:386
+#: apps/base/templates/components.scm:392
 msgctxt "website menu"
 msgid "Guix"
 msgstr "Guix"
 
-#: apps/base/templates/components.scm:390
+#: apps/base/templates/components.scm:396
 msgid "website menu:"
 msgstr "меню сайта:"
 
-#: apps/base/templates/components.scm:398
+#: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
 #: apps/download/templates/download-latest.scm:156
@@ -319,79 +319,79 @@ msgctxt "website menu"
 msgid "Download"
 msgstr "Загрузить"
 
-#: apps/base/templates/components.scm:404
+#: apps/base/templates/components.scm:410
 msgctxt "website menu"
 msgid "Standard"
 msgstr "Стандартная"
 
-#: apps/base/templates/components.scm:407
+#: apps/base/templates/components.scm:413
 #: apps/download/templates/download-latest.scm:162
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Последняя"
 
-#: apps/base/templates/components.scm:410 apps/base/templates/help.scm:28
+#: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28
 #: apps/base/templates/help.scm:32
 msgctxt "website menu"
 msgid "Help"
 msgstr "Помощь"
 
-#: apps/base/templates/components.scm:416
+#: apps/base/templates/components.scm:422
 msgctxt "website menu"
 msgid "All"
 msgstr "Всё"
 
-#: apps/base/templates/components.scm:418
+#: apps/base/templates/components.scm:424
 #, fuzzy
 #| msgid "GNU Guix Manual <1/>"
 msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "Руководство по GNU Guix <1/>"
 
-#: apps/base/templates/components.scm:423
+#: apps/base/templates/components.scm:429
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "Руководство по GNU Guix (последняя версия)"
 
-#: apps/base/templates/components.scm:426
+#: apps/base/templates/components.scm:432
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Справочная карта по Guix"
 
-#: apps/base/templates/components.scm:429
-#: apps/base/templates/components.scm:456 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "Видео"
 
-#: apps/base/templates/components.scm:432
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "Справочник"
 
-#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:441
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "Руководства по GNU"
 
-#: apps/base/templates/components.scm:439
+#: apps/base/templates/components.scm:445
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "Вики"
 
-#: apps/base/templates/components.scm:442
+#: apps/base/templates/components.scm:448
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "Чат IRC"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:451
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "Cписки рассылки"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:454
 #: apps/packages/templates/detailed-index.scm:31
 #: apps/packages/templates/detailed-index.scm:38
 #: apps/packages/templates/detailed-package-list.scm:34
@@ -405,7 +405,7 @@ msgctxt "website menu"
 msgid "Packages"
 msgstr "Пакеты"
 
-#: apps/base/templates/components.scm:449 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -413,58 +413,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "Блог"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:457
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "Медиа"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "Скриншоты"
 
-#: apps/base/templates/components.scm:462
+#: apps/base/templates/components.scm:468
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Публикации"
 
-#: apps/base/templates/components.scm:464 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "Пожертвования"
 
-#: apps/base/templates/components.scm:471 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "Связь"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "Внести вклад"
 
-#: apps/base/templates/components.scm:473 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "Безопасность"
 
-#: apps/base/templates/components.scm:474 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "Графика"
 
-#: apps/base/templates/components.scm:496
+#: apps/base/templates/components.scm:502
 msgid "Translate"
 msgstr "Перевод"
 
-#: apps/base/templates/components.scm:516
+#: apps/base/templates/components.scm:522
 msgid " (Page <1/> of <2/>)"
 msgstr " (Страница <1/> из <2/>)"
 
-#: apps/base/templates/components.scm:540
+#: apps/base/templates/components.scm:546
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Страница <1/> из <2/>. Перейти на другую страницу: "
 
@@ -1412,7 +1412,7 @@ msgid ""
 msgstr ""
 
 #: apps/base/templates/cuirass.scm:58
-msgid "Cuirass documentation is accessible <1>here</1>."
+msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
 msgstr ""
 
 #: apps/base/templates/cuirass.scm:63
@@ -1429,8 +1429,8 @@ msgstr "Репозиторий проекта"
 
 #: apps/base/templates/cuirass.scm:86
 msgid ""
-"Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-cuirass."
-"git</1>."
+"Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
+"cuirass.git</1>."
 msgstr ""
 
 #: apps/base/templates/donate.scm:17
@@ -2066,7 +2066,7 @@ msgid "Article"
 msgstr "Статья"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92
+#: apps/media/data.scm:92 apps/media/data.scm:99
 msgctxt "publication type"
 msgid "Journal article"
 msgstr ""
@@ -2076,78 +2076,78 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr ""
 
-#: apps/media/data.scm:99
+#: apps/media/data.scm:106
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr ""
 
-#: apps/media/data.scm:103
+#: apps/media/data.scm:110
 msgid "Graphical log-in screen"
 msgstr ""
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "GNOME desktop environment"
 msgstr "Графическая среда GNOME"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Xfce desktop environment"
 msgstr "Среда рабочего стола Xfce"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Виртуальные машины"
 
-#: apps/media/data.scm:124
-msgid "Virtual machine started with 'guix system vm'"
-msgstr ""
-
-#: apps/media/data.scm:127
-msgctxt "screenshot title"
-msgid "Sway"
-msgstr "Sway"
-
 #: apps/media/data.scm:131
-msgid "Sway window manager running wayland"
+msgid "Virtual machine started with 'guix system vm'"
 msgstr ""
 
 #: apps/media/data.scm:134
 msgctxt "screenshot title"
+msgid "Sway"
+msgstr "Sway"
+
+#: apps/media/data.scm:138
+msgid "Sway window manager running wayland"
+msgstr ""
+
+#: apps/media/data.scm:141
+msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr ""
 
-#: apps/media/data.scm:144
+#: apps/media/data.scm:151
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr ""
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:159
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr ""
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 #, fuzzy
 #| msgid "System Administration"
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Администрирование системы"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr ""

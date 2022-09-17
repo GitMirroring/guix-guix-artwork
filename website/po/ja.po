@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220109\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-07-09 07:59Z\n"
+"POT-Creation-Date: 2022-09-14 03:18Z\n"
 "PO-Revision-Date: 2022-04-10 21:36+0000\n"
 "Last-Translator: Taiju HIGASHI <higashi@taiju.info>\n"
 "Language-Team: Japanese <https://translate.fedoraproject.org/projects/guix/"
@@ -21,7 +21,7 @@ msgstr ""
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:74
+#: apps/base/utils.scm:75
 msgid "English"
 msgstr "日本語"
 
@@ -72,7 +72,7 @@ msgstr ""
 "GNU Hurd|GNU Guix パッケージマネージャ|GNU Guile|Guile Scheme|トランザクショ"
 "ンアップグレード|関数型パッケージマネージャ|再現性"
 
-#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:396
+#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 msgctxt "website menu"
 msgid "Overview"
 msgstr "概観"
@@ -256,8 +256,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "すべての問い合わせ先"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:466
-#: apps/base/templates/components.scm:469 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
+#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -283,28 +283,28 @@ msgstr ""
 "人々の手および <2>GNU Guile</2> によって <1>♥</1> 作られています。<3>ソース"
 "コード</3>は<4>GNU AGPL</4>にもとづきます。"
 
-#: apps/base/templates/components.scm:50
+#: apps/base/templates/components.scm:51
 msgid "Your location:"
 msgstr "あなたの場所："
 
-#: apps/base/templates/components.scm:52
+#: apps/base/templates/components.scm:53
 msgid "Home"
 msgstr "ホーム"
 
-#: apps/base/templates/components.scm:156
+#: apps/base/templates/components.scm:157
 msgid "archive"
 msgstr "アーカイブ"
 
-#: apps/base/templates/components.scm:386
+#: apps/base/templates/components.scm:392
 msgctxt "website menu"
 msgid "Guix"
 msgstr "Guix"
 
-#: apps/base/templates/components.scm:390
+#: apps/base/templates/components.scm:396
 msgid "website menu:"
 msgstr "ウェブサイトメニュー："
 
-#: apps/base/templates/components.scm:398
+#: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
 #: apps/download/templates/download-latest.scm:156
@@ -313,77 +313,77 @@ msgctxt "website menu"
 msgid "Download"
 msgstr "ダウンロード"
 
-#: apps/base/templates/components.scm:404
+#: apps/base/templates/components.scm:410
 msgctxt "website menu"
 msgid "Standard"
 msgstr "通常版"
 
-#: apps/base/templates/components.scm:407
+#: apps/base/templates/components.scm:413
 #: apps/download/templates/download-latest.scm:162
 msgctxt "website menu"
 msgid "Latest"
 msgstr "最新版"
 
-#: apps/base/templates/components.scm:410 apps/base/templates/help.scm:28
+#: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28
 #: apps/base/templates/help.scm:32
 msgctxt "website menu"
 msgid "Help"
 msgstr "ヘルプ"
 
-#: apps/base/templates/components.scm:416
+#: apps/base/templates/components.scm:422
 msgctxt "website menu"
 msgid "All"
 msgstr "すべて"
 
-#: apps/base/templates/components.scm:418
+#: apps/base/templates/components.scm:424
 msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "GNU Guix マニュアル<1/>"
 
-#: apps/base/templates/components.scm:423
+#: apps/base/templates/components.scm:429
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "GNU Guix マニュアル（最新版）"
 
-#: apps/base/templates/components.scm:426
+#: apps/base/templates/components.scm:432
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Guix リファレンスカード"
 
-#: apps/base/templates/components.scm:429
-#: apps/base/templates/components.scm:456 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "動画"
 
-#: apps/base/templates/components.scm:432
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "クックブック"
 
-#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:441
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "GNU マニュアル"
 
-#: apps/base/templates/components.scm:439
+#: apps/base/templates/components.scm:445
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "Wiki"
 
-#: apps/base/templates/components.scm:442
+#: apps/base/templates/components.scm:448
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "IRC チャット"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:451
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "メーリングリスト"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:454
 #: apps/packages/templates/detailed-index.scm:31
 #: apps/packages/templates/detailed-index.scm:38
 #: apps/packages/templates/detailed-package-list.scm:34
@@ -397,7 +397,7 @@ msgctxt "website menu"
 msgid "Packages"
 msgstr "パッケージ"
 
-#: apps/base/templates/components.scm:449 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -405,58 +405,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "ブログ"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:457
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "メディア"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "スクリーンショット"
 
-#: apps/base/templates/components.scm:462
+#: apps/base/templates/components.scm:468
 msgctxt "website menu"
 msgid "Publications"
 msgstr "出版物"
 
-#: apps/base/templates/components.scm:464 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "寄付"
 
-#: apps/base/templates/components.scm:471 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "問い合わせ"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "貢献する"
 
-#: apps/base/templates/components.scm:473 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "セキュリティ"
 
-#: apps/base/templates/components.scm:474 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "グラフィック"
 
-#: apps/base/templates/components.scm:496
+#: apps/base/templates/components.scm:502
 msgid "Translate"
 msgstr "翻訳"
 
-#: apps/base/templates/components.scm:516
+#: apps/base/templates/components.scm:522
 msgid " (Page <1/> of <2/>)"
 msgstr " （<2/>ページ中<1/>ページ）"
 
-#: apps/base/templates/components.scm:540
+#: apps/base/templates/components.scm:546
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "<2/>ページ中<1/>ページ。他のページへ： "
 
@@ -1348,8 +1348,8 @@ msgid ""
 msgstr "<1>Guile-Fibers</1> 非同期ライブラリを用いた高レベルな並行処理。"
 
 #: apps/base/templates/cuirass.scm:58
-msgid "Cuirass documentation is accessible <1>here</1>."
-msgstr "Cuirass のドキュメントは<1>ここ</1>からアクセスできます。"
+msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
+msgstr ""
 
 #: apps/base/templates/cuirass.scm:63
 msgid "Releases"
@@ -1364,9 +1364,13 @@ msgid "Project repository"
 msgstr "プロジェクトリポジトリ"
 
 #: apps/base/templates/cuirass.scm:86
+#, fuzzy
+#| msgid ""
+#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
+#| "cuirass.git</1>."
 msgid ""
-"Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-cuirass."
-"git</1>."
+"Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
+"cuirass.git</1>."
 msgstr ""
 "Cuirass のソースコードは <1>git://git.sv.gnu.org/guix/guix-cuirass.git</1> で"
 "ホスティングされています。"
@@ -2097,7 +2101,7 @@ msgid "Article"
 msgstr "記事"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92
+#: apps/media/data.scm:92 apps/media/data.scm:99
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "学術論文"
@@ -2107,76 +2111,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "書籍の章"
 
-#: apps/media/data.scm:99
+#: apps/media/data.scm:106
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "グラフィカルログイン"
 
-#: apps/media/data.scm:103
+#: apps/media/data.scm:110
 msgid "Graphical log-in screen"
 msgstr "グラフィカルログイン画面"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "GNOME desktop environment"
 msgstr "GNOME デスクトップ環境"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Xfce desktop environment"
 msgstr "Xfce デスクトップ環境"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "仮想マシン"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "'guix system vm' で起動した仮想マシン"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Sway window manager running wayland"
 msgstr "wayland 上で動作する Sway ウィンドウマネージャ"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment、Inkscape、そして Cyrillic text"
 
-#: apps/media/data.scm:144
+#: apps/media/data.scm:151
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL：Guix の普段使い"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:159
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "ビットコインビルドシステムセキュリティ"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "GNU Guix を使用した再現性のあるシステム管理"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "コンテナの先：GNU Guix を使用した再現性のあるソフトウェア環境"
@@ -2401,6 +2405,9 @@ msgid ""
 msgstr ""
 "<1>Lint の問題 (issues)</1><2><2.1/>。Guix のソースコードの<2.2>パッケージ定"
 "義</2.2>を参照。</2>"
+
+#~ msgid "Cuirass documentation is accessible <1>here</1>."
+#~ msgstr "Cuirass のドキュメントは<1>ここ</1>からアクセスできます。"
 
 #, fuzzy
 #~| msgid "Online conference February 19-20. <1>Learn more</1>!"

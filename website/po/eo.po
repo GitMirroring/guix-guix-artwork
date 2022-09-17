@@ -2,13 +2,13 @@
 # Copyright (C) 2021 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
 # Nicolas Bruche <nbruche@riseup.net>, 2021.
-# Julien Lepiller <fedora-account@lepiller.eu>, 2021.
+# Julien Lepiller <fedora-account@lepiller.eu>, 2021, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-07-09 07:59Z\n"
-"PO-Revision-Date: 2021-12-09 09:19+0000\n"
+"POT-Creation-Date: 2022-09-14 03:18Z\n"
+"PO-Revision-Date: 2022-07-22 02:00+0000\n"
 "Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
 "Language-Team: Esperanto <https://translate.fedoraproject.org/projects/guix/"
 "website/eo/>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 4.13\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:74
+#: apps/base/utils.scm:75
 msgid "English"
 msgstr "Esperanto"
 
@@ -72,7 +72,7 @@ msgstr ""
 "Mastrumilo|GNU Hurd|Pakadministrilo GNU Guix|GNU Guile|Guile Scheme|"
 "Transakciaj promociaj eldonoj|Funkcia pakadministrado|Reproduktebleco"
 
-#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:396
+#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 msgctxt "website menu"
 msgid "Overview"
 msgstr "Superrigardo"
@@ -256,8 +256,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "ĈIUJ EBLOJ PRI KONTAKTO"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:466
-#: apps/base/templates/components.scm:469 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
+#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -283,28 +283,28 @@ msgstr ""
 "Farita de homoj per <1>♥</1> kaj povigita de <2>GNU Guile</2>.  "
 "<3>Fontkodo</3> laŭ la <4>GNU AGPL</4>."
 
-#: apps/base/templates/components.scm:50
+#: apps/base/templates/components.scm:51
 msgid "Your location:"
 msgstr "Via loko:"
 
-#: apps/base/templates/components.scm:52
+#: apps/base/templates/components.scm:53
 msgid "Home"
 msgstr "Ĉefpaĝo"
 
-#: apps/base/templates/components.scm:156
+#: apps/base/templates/components.scm:157
 msgid "archive"
 msgstr "arkivo"
 
-#: apps/base/templates/components.scm:386
+#: apps/base/templates/components.scm:392
 msgctxt "website menu"
 msgid "Guix"
 msgstr "Guix"
 
-#: apps/base/templates/components.scm:390
+#: apps/base/templates/components.scm:396
 msgid "website menu:"
 msgstr "reteja menuo:"
 
-#: apps/base/templates/components.scm:398
+#: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
 #: apps/download/templates/download-latest.scm:156
@@ -313,79 +313,77 @@ msgctxt "website menu"
 msgid "Download"
 msgstr "Elŝuti"
 
-#: apps/base/templates/components.scm:404
+#: apps/base/templates/components.scm:410
 msgctxt "website menu"
 msgid "Standard"
-msgstr ""
+msgstr "Norma"
 
-#: apps/base/templates/components.scm:407
+#: apps/base/templates/components.scm:413
 #: apps/download/templates/download-latest.scm:162
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Lasta"
 
-#: apps/base/templates/components.scm:410 apps/base/templates/help.scm:28
+#: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28
 #: apps/base/templates/help.scm:32
 msgctxt "website menu"
 msgid "Help"
 msgstr "Helpo"
 
-#: apps/base/templates/components.scm:416
+#: apps/base/templates/components.scm:422
 msgctxt "website menu"
 msgid "All"
 msgstr "Ĉioj"
 
-#: apps/base/templates/components.scm:418
-#, fuzzy
-#| msgid "GNU Guix Manual <1/>"
+#: apps/base/templates/components.scm:424
 msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
-msgstr "Manlibro de GNU Guix <1/>"
+msgstr "Manlibro de GNU Guix <1/>"
 
-#: apps/base/templates/components.scm:423
+#: apps/base/templates/components.scm:429
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "Manlibro de GNU Guix (lasta)"
 
-#: apps/base/templates/components.scm:426
+#: apps/base/templates/components.scm:432
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Referenckarton de Guix"
 
-#: apps/base/templates/components.scm:429
-#: apps/base/templates/components.scm:456 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "Filmetoj"
 
-#: apps/base/templates/components.scm:432
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "Recepta libro"
 
-#: apps/base/templates/components.scm:435
+#: apps/base/templates/components.scm:441
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "GNUaj manlibroj"
 
-#: apps/base/templates/components.scm:439
+#: apps/base/templates/components.scm:445
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "Vikio"
 
-#: apps/base/templates/components.scm:442
+#: apps/base/templates/components.scm:448
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "Babilejo IRC"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:451
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "Dissendolistoj"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:454
 #: apps/packages/templates/detailed-index.scm:31
 #: apps/packages/templates/detailed-index.scm:38
 #: apps/packages/templates/detailed-package-list.scm:34
@@ -399,7 +397,7 @@ msgctxt "website menu"
 msgid "Packages"
 msgstr "Pakoj"
 
-#: apps/base/templates/components.scm:449 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -407,58 +405,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "Blogo"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:457
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "Aŭdvidaĵoj"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "Ekrankopioj"
 
-#: apps/base/templates/components.scm:462
+#: apps/base/templates/components.scm:468
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Eldonaĵoj"
 
-#: apps/base/templates/components.scm:464 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "Donaci"
 
-#: apps/base/templates/components.scm:471 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "Kontakto"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "Kontribui"
 
-#: apps/base/templates/components.scm:473 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "Sekureco"
 
-#: apps/base/templates/components.scm:474 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "Grafikaĵoj"
 
-#: apps/base/templates/components.scm:496
+#: apps/base/templates/components.scm:502
 msgid "Translate"
 msgstr "Traduki"
 
-#: apps/base/templates/components.scm:516
+#: apps/base/templates/components.scm:522
 msgid " (Page <1/> of <2/>)"
 msgstr " (Paĝo <1/> el <2/>)"
 
-#: apps/base/templates/components.scm:540
+#: apps/base/templates/components.scm:546
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Paĝo <1/> el <2/>. Iri al alia paĝo: "
 
@@ -567,22 +565,16 @@ msgid "Maintainers"
 msgstr "Prizorgantoj"
 
 #: apps/base/templates/about.scm:108
-#, fuzzy
-#| msgid ""
-#| "Guix is currently maintained by Ludovic Courtès, Marius Bakke, Maxim\n"
-#| "Cournoyer, Tobias Geerinckx-Rice and Mathieu Othacehe.  Please use the "
-#| "<1>mailing lists</1> for contact.  For sensitive issues, you can reach "
-#| "them using the <2/> private alias."
 msgid ""
 "Guix is currently maintained by Efraim Flashner, Mathieu Othacehe, Maxim "
 "Cournoyer and Tobias Geerinckx-Rice.  Please use the <1>mailing lists</1> "
 "for contact.  For sensitive issues, you can reach them using the <2/> "
 "private alias."
 msgstr ""
-"Guix nun estas prizorgata de Ludovic Courtès, Marius Bakke, Maxim\n"
-"Cournoyer, Tobias Geerinckx-Rice kaj Mathieu Othacehe.  Bonvolu uzi la "
-"<1>dissendolistoj</1> por kontakti ilin.  Pri konfidencaj problemoj, vi "
-"povas ekrilati kun ili uzante la privatan kromnomon <2/>."
+"Guix nun estas prizorgata de Efraim Flashner, Mathieu Othacehe, Maxim\n"
+"Cournoyer kaj Tobias Geerinckx-Rice.  Bonvolu uzi la <1>dissendolistoj</1> "
+"por kontakti ilin.  Pri konfidencaj problemoj, vi povas ekrilati kun ili "
+"uzante la privatan kromnomon <2/>."
 
 #: apps/base/templates/about.scm:116
 msgid "Licensing"
@@ -813,10 +805,8 @@ msgstr ""
 "<1>info guix</1>."
 
 #: apps/base/templates/help.scm:55
-#, fuzzy
-#| msgid "Read stable manual"
 msgid "Read manual <1/>"
-msgstr "Legi la stabilan manlibron"
+msgstr "Legi la manlibron <1/>"
 
 #: apps/base/templates/help.scm:67
 msgid "Get Guix reference card"
@@ -827,12 +817,6 @@ msgid "GNU Guix Manual (Latest)"
 msgstr "Manlibro de GNU Guix (lasta)"
 
 #: apps/base/templates/help.scm:77
-#, fuzzy
-#| msgid ""
-#| "This version of the manual is updated frequently to\n"
-#| "            include the latest changes from Guix's source files. It is\n"
-#| "            more up-to-date than the manual for the stable release of\n"
-#| "            Guix."
 msgid ""
 "This version of the manual is updated frequently to\n"
 "            include the latest changes from Guix's source files. It is\n"
@@ -840,8 +824,7 @@ msgid ""
 msgstr ""
 "Tiu versio de la manlibro estas ofte ĝisdatigita por\n"
 "inkludi la lastajn ŝanĝojn el Guixa fontdosieroj. Ĝi estas pli\n"
-"aktuala ol la manlibro de la stabila eldono de\n"
-"Guix."
+"aktuala ol la manlibro de la eldono de Guix."
 
 #: apps/base/templates/help.scm:83
 msgid "Read latest manual"
@@ -1019,6 +1002,9 @@ msgid ""
 "Participation to the project communication channels listed below\n"
 "            is subject to this code of conduct."
 msgstr ""
+"Partopreno al la communikadaj kanaloj de la projketo kiuj estas listigitaj "
+"malsupre\n"
+"            estas kondiĉita de ĉi-tie kvidlinio."
 
 #: apps/base/templates/contribute.scm:17
 msgctxt "webpage title"
@@ -1391,8 +1377,8 @@ msgstr ""
 "Alta nivelo de kunrulo uzante la nesinkronan bibliotekon <1>Guile-Fibers</1>."
 
 #: apps/base/templates/cuirass.scm:58
-msgid "Cuirass documentation is accessible <1>here</1>."
-msgstr "La dokumentado de Cuirass estas alirebla <1>tie ĉi</1>."
+msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
+msgstr ""
 
 #: apps/base/templates/cuirass.scm:63
 msgid "Releases"
@@ -1407,9 +1393,13 @@ msgid "Project repository"
 msgstr "Deponejo de la projekto"
 
 #: apps/base/templates/cuirass.scm:86
+#, fuzzy
+#| msgid ""
+#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
+#| "cuirass.git</1>."
 msgid ""
-"Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-cuirass."
-"git</1>."
+"Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
+"cuirass.git</1>."
 msgstr ""
 "La fontkodo de Cuirass estas gastigita ĉe <1>git://git.sv.gnu.org/guix/guix-"
 "cuirass.git</1>."
@@ -1542,42 +1532,26 @@ msgid "<1>machine</1><2>system</2><3>donors</3>"
 msgstr "<1>maŝino</1><2>sistemo</2><3>donacantoj</3>"
 
 #: apps/base/templates/donate.scm:118
-#, fuzzy
-#| msgid ""
-#| "<1>berlin.guixsd.org</1><2>build farm with 25 build nodes for x86_64-"
-#| "linux and\n"
-#| "i686-linux, and dedicated storage</2><3><3.1>Max Delbrück Center for "
-#| "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgid ""
 "<1>berlin.guix.gnu.org</1><2>build farm with 25 build nodes for x86_64-linux "
 "and\n"
 "i686-linux, and dedicated storage</2><3><3.1>Max Delbrück Center for "
 "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgstr ""
-"<1>berlin.guixsd.org</1><2>programtraduka servilaro kun 25 konstrunodoj por "
-"x86_64-linux kaj\n"
+"<1>berlin.guix.gnu.org</1><2>programtraduka servilaro kun 25 konstrunodoj "
+"por x86_64-linux kaj\n"
 "i686-linux, kaj dediĉita konservejo</2><3><3.1>Max Delbrück Center for "
 "Molecular Medicine</3.1> (aparataro kaj gastigo)</3>"
 
 #: apps/base/templates/donate.scm:130
-#, fuzzy
-#| msgid ""
-#| "<1>overdrive1.guixsd.org</1><2>aarch64-linux</2><3><3.1>ARM "
-#| "Holdings</3.1></3>"
 msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
-msgstr ""
-"<1>overdrive1.guixsd.org</1><2>aarch64-linux</2><3><3.1>ARM "
-"Holdings</3.1></3>"
+msgstr "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
 
 #: apps/base/templates/donate.scm:140
-#, fuzzy
-#| msgid ""
-#| "<1>bayfront.guixsd.org</1><2>new build farm front-end "
-#| "(WIP)</2><3>Igalia</3>"
 msgid "<1>bayfront</1><2>new build farm front-end (WIP)</2><3>Igalia</3>"
 msgstr ""
-"<1>bayfront.guixsd.org</1><2>nova fasado de la programtraduka servilaro "
-"(evoluanta laboro)</2><3>Igalia</3>"
+"<1>bayfront</1><2>nova fasado de la programtraduka servilaro (evoluanta "
+"laboro)</2><3>Igalia</3>"
 
 #: apps/base/templates/donate.scm:152
 msgid ""
@@ -1628,12 +1602,6 @@ msgstr ""
 "Ltd)</3.1.1> (aparataro)</3.1><3.2>Andreas Enge (gastigo)</3.2></3>"
 
 #: apps/base/templates/donate.scm:224
-#, fuzzy
-#| msgid ""
-#| "Other organizations and individuals helped Guix with hardware and\n"
-#| "hosting in the past and we thank them: <1>Free Software Foundation</1>, "
-#| "<2>GNU España</2>, <3>FSF France</3>, <4>Free Secure Network Systems "
-#| "Group</4> at the <5>Technische Universität München</5>."
 msgid ""
 "Other organizations and individuals helped Guix with hardware and\n"
 "hosting in the past and we thank them: <1>Free Software Foundation</1>, GNU "
@@ -1641,9 +1609,9 @@ msgid ""
 "<3>Technische Universität München</3>."
 msgstr ""
 "Aliaj organizaĵoj kaj personoj helpis Guix donacante aparataron kaj\n"
-"gastigon estintece kaj ni dankas ilin: <1>Free Software Foundation</1>, "
-"<2>GNU España</2>, <3>FSF France</3>, <4>Free Secure Network Systems "
-"Group</4> ĉe la <5>Technische Universität München</5>."
+"gastigon estintece kaj ni dankas ilin: <1>Free Software Foundation</1>, GNU "
+"España, <2>FSF France</2>, kaj la Free Secure Network Systems Group ĉe la "
+"<3>Technische Universität München</3>."
 
 #: apps/base/templates/graphics.scm:16
 msgctxt "webpage title"
@@ -1841,30 +1809,23 @@ msgstr "Subskriboj de la eldonoj"
 #: apps/base/templates/security.scm:67
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr ""
+"Eldonoj de Guix estas subskribitaj uzante unu el la sekvaj OpenPGP ŝlosiloj :"
 
 #: apps/base/templates/security.scm:70
 msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr ""
+msgstr "Maxim Cournoyer (ekde versio 1.3.0)"
 
 #: apps/base/templates/security.scm:72
-#, fuzzy
-#| msgid "Ludovic Courtès, Ricardo Wurmus"
 msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès, Ricardo Wurmus"
+msgstr "Ludovic Courtès (ĝis versio 1.2.0)"
 
 #: apps/base/templates/security.scm:73
-#, fuzzy
-#| msgid ""
-#| "Releases of Guix are signed using the OpenPGP key with the fingerprint <1/"
-#| ">.  Users should <2>verify<2.1>en</2.1><2.2>Binary-Installation."
-#| "html</2.2></2> their downloads before extracting or running them."
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"La eldonoj de Guix estas subskribitaj uzante la ŝlosilon OpenPGP havantan la "
-"fingropremaĵon <1/>.  Uzantoj devas <2>kontroli<2.1>en</2.1><2.2>Binary-"
-"Installation.html</2.2></2> siajn elŝutojn antaŭ ol eltiri aŭ ruli ilin."
+"Uzantoj devas <1>kontroli<1.1>en</1.1><1.2>Binary-Installation."
+"html</1.2></1> siajn elŝutojn antaŭ ol eltiri aŭ ruli ilin."
 
 #: apps/base/templates/security.scm:81
 msgid "Security updates"
@@ -2142,34 +2103,22 @@ msgid "Download latest"
 msgstr "Elŝuti la lastan programistan version"
 
 #: apps/download/templates/download-latest.scm:149
-#, fuzzy
-#| msgid ""
-#| "Download latest GNU Guix System images built by the Cuirass continuous\n"
-#| "integration system."
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
 msgstr ""
-"Elŝuti la lastajn ekzaktajn kopiojn de la sistemo GNU Guix, konstruitajn de "
-"la sistemo de daŭra\n"
-"integrado Cuirass."
+"Elŝuti la lastan disvolvan ekzaktan kopion de la sistemo GNU Guix, "
+"konstruitajn\n"
+"de la sistemo de daŭra integrado\n"
+"Cuirass."
 
 #: apps/download/templates/download-latest.scm:167
-#, fuzzy
-#| msgid "Download latest images"
 msgid "Download latest development images"
-msgstr "Elŝuti la lastajn ekzaktajn kopiojn"
+msgstr "Elŝuti la lastan disvolvan ekzaktan kopion"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
 #: apps/download/templates/download-latest.scm:170
-#, fuzzy
-#| msgid ""
-#| "Download latest GNU Guix System images built by the "
-#| "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> "
-#| "continuous integration system at <2/>. These images are <3>development "
-#| "snapshots</3>, you might prefer to use stable images that can be found "
-#| "<4>here.</4>"
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "
@@ -2180,8 +2129,8 @@ msgstr ""
 "Elŝuti la lastajn ekzaktajn kopiojn de la sistemo GNU Guix, konstruitajn de "
 "la sistemo de daŭra integrado <1>Cuirass<1.1>en</1.1><1.2>Continuous-"
 "Integration.html</1.2></1> ĉe <2/>. Tiuj kopioj estas <3>programistaj</3>, "
-"tial vi eble preferos uzi stabilajn kopiojn, kiujn oni povas trovi <4>tie ĉi."
-"</4>"
+"tial vi eble preferos uzi bone testajn eldonajn kopiojn, kiujn oni povas "
+"trovi <4>tie ĉi.</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
 msgctxt "publication type"
@@ -2198,7 +2147,7 @@ msgid "Article"
 msgstr "Artikolo"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92
+#: apps/media/data.scm:92 apps/media/data.scm:99
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "Ĵurnala artikolo"
@@ -2208,76 +2157,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Libra ĉapitro"
 
-#: apps/media/data.scm:99
+#: apps/media/data.scm:106
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Grafika ensaluto"
 
-#: apps/media/data.scm:103
+#: apps/media/data.scm:110
 msgid "Graphical log-in screen"
 msgstr "Ekrano de grafika ensaluto"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "GNOME desktop environment"
 msgstr "Fenestrilo GNOME"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Xfce desktop environment"
 msgstr "Fenestrilo Xfce"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Virtuala maŝino"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "Virtuala maŝino startigita per 'guix system vm'"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Sway window manager running wayland"
 msgstr "Fenestradministrilo Sway rulanta wayland"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape, kaj cirila teksto"
 
-#: apps/media/data.scm:144
+#: apps/media/data.scm:151
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: Ĉiutaga uzo de Guix"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:159
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Sekureco de la munta sistemo de Bitcoin"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Reproduktebla sistemadministrado kun GNU Guix"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "Trans ujoj: reprodukteblaj programaj medioj kun GNU Guix"
@@ -2503,6 +2452,9 @@ msgid ""
 msgstr ""
 "<1>Stilaj problemoj</1><2><2.1/>. Vidu la <2.2>pakdifinon</2.2> en la "
 "fontkodo de Guix.</2>"
+
+#~ msgid "Cuirass documentation is accessible <1>here</1>."
+#~ msgstr "La dokumentado de Cuirass estas alirebla <1>tie ĉi</1>."
 
 #~ msgctxt "website menu"
 #~ msgid "Stable"
