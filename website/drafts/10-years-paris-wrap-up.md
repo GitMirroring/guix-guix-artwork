@@ -19,7 +19,9 @@ page](https://10years.guix.gnu.org/program/)!
 If you weren’t there, there are things you definitely missed though:
 more than 60 participants from a diverse range of backgrounds—a rare
 opportunity for scientists and hackers to meet!—, impromptu discussions
-and encounters, and of course not one but *two* crazy birthday cakes.
+and encounters, and of course not one but *two* crazy birthday cakes
+(yup! one was vanilla/blueberry-flavored, the other one was
+chocolate/passion fruit).
 
 ![Picture of the Guix birthday cake.](https://10years.guix.gnu.org/static/images/photos/2022_0917_15530400.small.jpg)
 
