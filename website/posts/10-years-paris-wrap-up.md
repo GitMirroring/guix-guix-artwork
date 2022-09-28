@@ -1,7 +1,7 @@
 title: Wrapping up Ten Years of Guix in Paris
 author: Ludovic Courtès, Tanguy Le Carrour, Simon Tournier
 tags: Community, Conference, Talks
-date: 2022-09-28 15:00:00
+date: 2022-09-28 16:30:00
 ---
 
 Two weeks ago, some of us were in Paris, France, [to celebrate ten years
@@ -20,8 +20,8 @@ If you weren’t there, there are things you definitely missed though:
 more than 60 participants from a diverse range of backgrounds—a rare
 opportunity for scientists and hackers to meet!—, impromptu discussions
 and encounters, and of course not one but *two* crazy birthday cakes
-(yup! one was vanilla/blueberry-flavored, the other one was
-chocolate/passion fruit).
+(yup! on one day it was vanilla/blueberry-flavored, and on the other day
+it was chocolate/passion fruit, but both were equally beautiful!).
 
 ![Picture of the Guix birthday cake.](https://10years.guix.gnu.org/static/images/photos/2022_0917_15530400.small.jpg)
 
@@ -67,3 +67,21 @@ lunch—we hope it was enjoyable for all.
 For those in Europe, our next in-person meeting is probably going to be
 FOSDEM.  And maybe this will inspire some to organize events in other
 regions of the world and/or on-line meetups!
+
+#### About GNU Guix
+
+[GNU Guix](https://guix.gnu.org) is a transactional package manager and
+an advanced distribution of the GNU system that [respects user
+freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).
+Guix can be used on top of any system running the Hurd or the Linux
+kernel, or it can be used as a standalone operating system distribution
+for i686, x86_64, ARMv7, AArch64, and POWER9 machines.
+
+In addition to standard package management features, Guix supports
+transactional upgrades and roll-backs, unprivileged package management,
+per-user profiles, and garbage collection.  When used as a standalone
+GNU/Linux distribution, Guix offers a declarative, stateless approach to
+operating system configuration management.  Guix is highly customizable
+and hackable through [Guile](https://www.gnu.org/software/guile)
+programming interfaces and extensions to the
+[Scheme](http://schemers.org) language.
