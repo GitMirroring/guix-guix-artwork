@@ -97,6 +97,13 @@ Steffen Möller, Geert Smant, Joep de Ligt, Pjotr Prins"
     #:url "https://hal.inria.fr/hal-03604971"
     #:date (string->date "2022-06-30" "~Y-~m-~d")
     #:type (C_ "publication type" "Journal article")
+    #:scientific? #true)
+   (publication
+    #:title "Toward practical transparent verifiable and long-term reproducible research using Guix"
+    #:authors "Nicolas Vallet, David Michonneau, Simon Tournier"
+    #:url "https://doi.org/10.1038/s41597-022-01720-9"
+    #:date (string->date "2022-09-04" "~Y-~m-~d")
+    #:type (C_ "publication type" "Journal article")
     #:scientific? #true)))
 
 
