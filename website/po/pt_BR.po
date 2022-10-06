@@ -9,13 +9,14 @@
 # Fernando Almeida <fealme@tatuhy.org>, 2021.
 # Camila Flores Granella <cgranell@redhat.com>, 2022.
 # Arthur Soares <sheoltown@gmail.com>, 2022.
+# Julien Lepiller <fedora-account@lepiller.eu>, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-09-14 03:18Z\n"
-"PO-Revision-Date: 2022-03-29 03:09+0000\n"
-"Last-Translator: Arthur Soares <sheoltown@gmail.com>\n"
+"POT-Creation-Date: 2022-10-05 03:18Z\n"
+"PO-Revision-Date: 2022-09-30 05:56+0000\n"
+"Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
 "projects/guix/website/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -23,14 +24,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.11.2\n"
+"X-Generator: Weblate 4.14.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
 #: apps/base/utils.scm:75
 msgid "English"
-msgstr "Inglês"
+msgstr "Português (Brasil)"
 
 #: apps/base/templates/home.scm:20
 msgctxt "webpage title"
@@ -2083,7 +2084,7 @@ msgid "Article"
 msgstr "Artigo"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92 apps/media/data.scm:99
+#: apps/media/data.scm:92 apps/media/data.scm:99 apps/media/data.scm:106
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "Artigo do jornal"
@@ -2093,76 +2094,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Cápitulo do livro"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Log-in gráfico"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "Graphical log-in screen"
 msgstr "Tela gráfica de log-in"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "GNOME desktop environment"
 msgstr "Ambiente de trabalho GNOME"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Xfce desktop environment"
 msgstr "Ambiente de trabalho Xfce"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Máquina Virtual"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "Máquina virtual iniciada com 'guix system vm'"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Sway window manager running wayland"
 msgstr "Gerente de janelas Sway rodando wayland"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:152
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape, e texto Cyrillic"
 
-#: apps/media/data.scm:151
+#: apps/media/data.scm:158
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: Uso diário do Guix"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Segurança do sistema de construção Bitcoin"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Administração de sistema reproduzível com GNU Guix"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr ""

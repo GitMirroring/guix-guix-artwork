@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201005-2\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-09-14 03:18Z\n"
+"POT-Creation-Date: 2022-10-05 03:18Z\n"
 "PO-Revision-Date: 2022-08-10 13:27+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/guix/"
@@ -2157,7 +2157,7 @@ msgid "Article"
 msgstr "Artikel"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92 apps/media/data.scm:99
+#: apps/media/data.scm:92 apps/media/data.scm:99 apps/media/data.scm:106
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "Journalartikel"
@@ -2167,76 +2167,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Buchkapitel"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Grafische Anmeldung"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "Graphical log-in screen"
 msgstr "Grafischer Anmeldebildschirm"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "GNOME desktop environment"
 msgstr "GNOME-Arbeitsumgebung"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Xfce desktop environment"
 msgstr "Xfce-Arbeitsumgebung"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Virtuelle Maschine"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "Über ‚guix system vm‘ gestartete Virtuelle Maschine"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Sway window manager running wayland"
 msgstr "Sway-Fensterverwalter mit Wayland"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:152
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape und kyrillische Schrift"
 
-#: apps/media/data.scm:151
+#: apps/media/data.scm:158
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: Alltägliche Nutzung von GNU Guix"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Bitcoins Erstellungssystem absichern"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Reproduzierbare Systemadministration mit GNU Guix"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "Mehr als Container: Reproduzierbare Software-Umgebungen mit GNU Guix"

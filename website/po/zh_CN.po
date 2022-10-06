@@ -8,13 +8,14 @@
 # Whired Planck <fungdaat31@outlook.com>, 2021, 2022.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
 # chin housin <sharingfun@163.com>, 2022.
+# Yang Yulin <yylteam@icloud.com>, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-09-14 03:18Z\n"
-"PO-Revision-Date: 2022-08-27 15:19+0000\n"
-"Last-Translator: chin housin <sharingfun@163.com>\n"
+"POT-Creation-Date: 2022-10-05 03:18Z\n"
+"PO-Revision-Date: 2022-09-22 13:19+0000\n"
+"Last-Translator: Yang Yulin <yylteam@icloud.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_CN/>\n"
 "Language: zh_CN\n"
@@ -22,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.14\n"
+"X-Generator: Weblate 4.14.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -1217,7 +1218,7 @@ msgid ""
 "have a look at the styleguides and the work of other translators"
 msgstr ""
 "你可以帮助把<1>软件</1>、<2>软件包简介</2>、<3>用户手册</3>、 <4>食谱</4>以及"
-"这个<5>网站</5>翻译成您的语言。前往<4>翻译项目</4>寻找您的语言团队来查看风格"
+"这个<5>网站</5>翻译成您的语言。前往<6>翻译项目</6>寻找您的语言团队来查看风格"
 "指导以及其他译者的工作。"
 
 #: apps/base/templates/contribute.scm:291
@@ -2057,7 +2058,7 @@ msgid "Article"
 msgstr "文章"
 
 #: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79
-#: apps/media/data.scm:92 apps/media/data.scm:99
+#: apps/media/data.scm:92 apps/media/data.scm:99 apps/media/data.scm:106
 msgctxt "publication type"
 msgid "Journal article"
 msgstr "期刊文章"
@@ -2067,76 +2068,76 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "书籍章节"
 
-#: apps/media/data.scm:106
+#: apps/media/data.scm:113
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "图形登录"
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:117
 msgid "Graphical log-in screen"
 msgstr "图形登录界面"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "GNOME desktop environment"
 msgstr "GNOME 桌面环境"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "Xfce desktop environment"
 msgstr "Xfce 桌面环境"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "虚拟机"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:138
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "以“guix system vm”启动的虚拟机"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:145
 msgid "Sway window manager running wayland"
 msgstr "运行在 Wayland 上的 Sway 窗口管理器"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:152
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment、Inkscape 和 Cyrillic text"
 
-#: apps/media/data.scm:151
+#: apps/media/data.scm:158
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: 日常使用 Guix"
 
-#: apps/media/data.scm:159
+#: apps/media/data.scm:166
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "比特币构建系统安全"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:173
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "使用 GNU Guix 进行可复现的系统管理"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "超越容器：利用 GNU Guix 打造可复现的软件环境"
