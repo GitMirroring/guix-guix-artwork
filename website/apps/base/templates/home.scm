@@ -136,7 +136,7 @@ goods readily available for installing with the "
 
        ,(button-big
          #:label (C_ "button" "ALL PACKAGES")
-	 #:url (guix-url "packages/")
+	 #:url (packages-url)
 	 #:light #true))
 
       ,(horizontal-separator #:light #true)

@@ -41,7 +41,8 @@
             manual-devel-url
             manual-url-with-language
 	    number*
-	    paginate))
+	    paginate
+            packages-url))
 
 
 ;;;
@@ -171,6 +172,17 @@ manual.
      /software/guix/manual/en/html_node/System-installation.html."
   ;; The _ argument is a placeholder for an arg added by G_, cf. i18n-howto.txt.
   (manual-url subpath #:language language))
+
+(define* (packages-url #:optional (path ""))
+  "Append PATH to https://packages.guix.gnu.org/ URL.
+
+   PATH (string)
+     An optional relative URL path to a resource. For example:
+     'packages/guile/'.
+
+   RETURN VALUE (string)
+     A URL. For example: https://packages.guix.gnu.org/packages/guile/."
+  (string-append "https://packages.guix.gnu.org/" path))
 
 
 
