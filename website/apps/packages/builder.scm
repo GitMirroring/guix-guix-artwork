@@ -1,5 +1,5 @@
 ;;; GNU Guix web site
-;;; Copyright © 2017 Ludovic Courtès <ludo@gnu.org>
+;;; Copyright © 2017, 2022 Ludovic Courtès <ludo@gnu.org>
 ;;; Copyright © 2019 Ricardo Wurmus <rekado@elephly.net>
 ;;; Copyright © 2019 Nicolò Balzarotti <nicolo@nixo.xyz>
 ;;; Copyright © 2020, 2021 Simon Tournier <zimon.toutoune@gmail.com>
@@ -23,20 +23,9 @@
 ;;; along with the GNU Guix web site.  If not, see <http://www.gnu.org/licenses/>.
 
 (define-module (apps packages builder)
-  #:use-module (apps aux lists)
-  #:use-module (apps aux system)
   #:use-module (apps base utils)
   #:use-module (apps packages data)
-  #:use-module (apps packages templates detailed-index)
-  #:use-module (apps packages templates index)
-  #:use-module (apps packages templates detailed-package-list)
-  #:use-module (apps packages templates package)
-  #:use-module (apps packages templates package-list)
-  #:use-module (apps packages types)
-  #:use-module (apps packages utils)
-  #:use-module (haunt html)
   #:use-module (haunt page)
-  #:use-module (haunt utils)
   #:use-module (srfi srfi-1)
   #:use-module (srfi srfi-26)
   #:use-module (guix packages)
@@ -78,23 +67,14 @@
    RETURN (list of <page>)
      A list of page objects that represent the web resources of the
      application. See Haunt <page> objects for more information."
-  (flatten
-   (list
-    (index-builder)
-    (sources-json-builder)
-    (packages-json-builder)
-    (packages-builder)
-    (package-list-builder))))
+  (list (sources-json-builder)
+        (packages-json-builder)))
 
 
 
 ;;;
 ;;; Helper builders.
 ;;;
-
-(define %max-packages-on-index
-  ;; Maximum number of packages shown on /packages.
-  30)
 
 (define (origin->json origin)
   "Return a JSON representation (an alist) of ORIGIN."
@@ -230,79 +210,3 @@
                       (channel-commit channel))))))
              scm->json))
 
-(define (index-builder)
-  "Return a Haunt page listing some random packages."
-  (define (sample n from)
-    (map (lambda (id) (list-ref from id))
-         (list-tabulate n (lambda _ (random (length from))))))
-  (let ((context (list (cons "packages"
-                             (sample %max-packages-on-index
-                                     (all-packages)))
-		       (cons "total"
-			     (length (all-packages))))))
-    (make-page "packages/index.html" (index-t context) sxml->html)))
-
-
-(define (detailed-index-builder)
-  "Return a Haunt page listing some random packages."
-  ;; TODO: Pass ~30 random Guix packages.
-  (let ((context (list (cons "packages"
-                             (take-at-most (all-packages)
-                                           %max-packages-on-index)))))
-    (make-page "packages/index.html"
-               (detailed-index-t context (length (all-packages)))
-               sxml->html)))
-
-
-(define (detailed-package-list-builder)
-  "Return a list of grouped Haunt pages listing Guix packages.
-
-   Each group is a list of page objects corresponding to paginated
-   packages starting with a specific letter."
-  (let ((package-groups (packages/group-by-letter (all-packages))))
-    (map
-     (lambda (package-group)
-       (let* ((letter (car package-group))
-	      (context
-	       (list
-		(cons "letter" letter))))
-	 (paginate #:dataset (cdr package-group)
-		   #:limit 100
-		   #:base-path (path-join "packages" letter)
-		   #:template detailed-package-list-t
-		   #:context context
-		   #:writer sxml->html)))
-     package-groups)))
-
-
-(define (packages-builder)
-  "Return a list of Haunt pages for each Guix package."
-  (map
-   (lambda (package)
-     (let ((context (list (cons "package" package))))
-       (make-page
-	(path-join (package-url-path package) "index.html")
-	(package-t context)
-	sxml->html)))
-   (all-packages)))
-
-
-(define (package-list-builder)
-  "Return a list of grouped Haunt pages listing Guix packages.
-
-   Each group is a list of page objects corresponding to paginated
-   packages starting with a specific letter."
-  (let ((package-groups (packages/group-by-letter (all-packages))))
-    (map
-     (lambda (package-group)
-       (let* ((letter (car package-group))
-	      (context
-	       (list
-		(cons "letter" letter))))
-	 (paginate #:dataset (cdr package-group)
-		   #:limit 100
-		   #:base-path (path-join "packages" letter)
-		   #:template package-list-t
-		   #:context context
-		   #:writer sxml->html)))
-     package-groups)))

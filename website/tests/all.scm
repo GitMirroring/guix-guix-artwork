@@ -10,5 +10,4 @@
 	     (tests apps aux system)
 	     (tests apps aux web)
 	     (tests apps base types)
-	     (tests apps blog utils)
-	     (tests apps packages utils))
+	     (tests apps blog utils))
