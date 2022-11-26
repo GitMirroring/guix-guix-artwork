@@ -18,9 +18,9 @@
   "Return the Home page in SHTML using the data in CONTEXT."
   (theme
    #:title (C_ "webpage title"
-               '("GNU's advanced distro and transactional package manager"))
+               '("GNU Guix transactional package manager and distribution"))
    #:description
-   (G_ "Guix is an advanced distribution of the GNU operating system.
+   (G_ "Guix is a distribution of the GNU operating system.
    Guix is technology that respects the freedom of computer users.
    You are free to run the system for any purpose, study how it
    works, improve it, and share it with the whole world.")
@@ -45,7 +45,7 @@ management|Reproducibility") #\|)
        ,(G_
          `(li
            ,(G_ `(b "Liberating."))
-           " Guix is an advanced distribution of the "
+           " Guix is a distribution of the "
            ,(G_ (link-yellow
                  #:label "GNU operating system"
                  #:url (gnu-url "gnu/about-gnu.html")))

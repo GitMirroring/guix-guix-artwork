@@ -16,7 +16,7 @@
   (theme
    #:title (C_ "webpage title" '("About"))
    #:description
-   (G_ "Guix is an advanced distribution of the GNU operating system.
+   (G_ "Guix is a distribution of the GNU operating system.
     Guix is technology that respects the freedom of computer users.
     You are free to run the system for any purpose, study how it
     works, improve it, and share it with the whole world.")
@@ -45,7 +45,7 @@ system|GNU Hurd|GNU Guix package manager") #\|)
 
       ,(G_
         `(p
-          "Guix System is an advanced distribution of the "
+          "Guix System is a distribution of the "
           ,(G_ `(a (@ (href ,(gnu-url))) "GNU operating system"))
           ".  It uses the "
           ,(G_ `(a (@ (href ,(gnu-url "software/linux-libre"))) "Linux-libre"))
