@@ -113,7 +113,7 @@ micro-architecture**; this [enables the use of the newest
 single-instruction multiple-data (SIMD)
 instructions](https://hpc.guix.info/blog/2022/01/tuning-packages-for-a-cpu-micro-architecture/),
 such as AVX-512 on recent AMD/Intel CPUs, which can make a significant
-different for some workloads such as linear algebra computations.
+difference for some workloads such as linear algebra computations.
 
   - TODO: guix deploy --execute
 
