@@ -30,9 +30,3 @@ apps/media/templates/screenshot.scm
 apps/media/templates/screenshots-overview.scm
 apps/media/templates/video.scm
 apps/media/templates/video-list.scm
-apps/packages/templates/components.scm
-apps/packages/templates/detailed-index.scm
-apps/packages/templates/detailed-package-list.scm
-apps/packages/templates/index.scm
-apps/packages/templates/package-list.scm
-apps/packages/templates/package.scm
