@@ -33,8 +33,19 @@ structured cooperation as
 [celebrated its ten-year
 anniversary](https://guix.gnu.org/en/blog/2022/wrapping-up-ten-years-of-guix-in-paris/)!
 
-This post provides highlights from this year of hard work—and yes, these
-are probably the longest release notes of Guix’s history!
+![A happy frog sitting at a Guix-powered computer with an almighty benevolent Guix humanoid in its back.](/static/blog/img/gnu-guix-a-frogs-dream.jpg)
+
+> _Illustration by Luis Felipe, published under CC-BY-SA 4.0._
+
+This post provides highlights for all the hard work that went into this
+release—and yes, these are probably the longest release notes in Guix’s
+history, so make yourself comfortable, relax, and enjoy.
+
+> Bonus! Here’s a
+> [chiptune](https://opengameart.org/sites/default/files/Departure.ogg)
+> ([by Trevor Lentz](https://opengameart.org/content/departure), under
+> CC-BY-SA 3.0) our illustrator Luis Felipe recommends that you listen
+> to before going further, dear reader.
 
 # Improved software environment management
 
