@@ -283,7 +283,7 @@ to proceed to install the Guix binary on your system without any
 prompt!
 
 You may also be interested in trying the [Guix System demonstration VM
-image](https://ftp.gnu.org/gnu/guix/guix-system-vm-image-1.3.0.x86_64-linux.qcow2)
+image](https://ftpmirror.gnu.org/gnu/guix/guix-system-vm-image-1.3.0.x86_64-linux.qcow2)
 which now supports clipboard integration with the host and dynamic
 resizing thanks to the SPICE protocol, which we hope will improve the
 user experience.
