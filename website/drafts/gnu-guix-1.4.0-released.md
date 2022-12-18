@@ -421,6 +421,18 @@ Qt 6 is also available.  The distribution also comes with GCC 12.2.0,
 GNU libc 2.33, Xfce 4.16, Linux-libre 6.0.10, LibreOffice 7.4.3.2, and
 Emacs 28.2 (with just-in-time compilation support!).
 
+In other news, motivated by the fact that Python 2 officially reached
+“end of life” in 2020, more than 500 **Python 2 packages** were
+removed—those whose name starts with `python2-`.  This includes “big
+ones” like `python2-numpy` and `python2-scipy`.  Those who still need
+these have two options: using [`guix
+time-machine`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-time_002dmachine.html)
+to jump to an older commit that contains the packages they need, or
+using the [Guix-Past](https://gitlab.inria.fr/guix-hpc/guix-past)
+channel to build some of those old packages in today’s
+environments—scientific computing is one area where this may come in
+handy.
+
 On top of that, the Web site features a [**new package
 browser**](https://packages.guix.gnu.org)—at last!  Among other things,
 the package browse provides stable package URLs like
