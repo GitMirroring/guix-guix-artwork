@@ -54,6 +54,11 @@
 ;;; Helper builders.
 ;;;
 
+(define (sxml->xml* sxml port)                    ;from (haunt builder atom)
+  "Write SXML to PORT, preceded by an <?xml> tag."
+  (display "<?xml version=\"1.0\" encoding=\"utf-8\"?>" port)
+  (sxml->xml sxml port))
+
 (define (blog-feed-builder site posts)
   "Return a Haunt page representing the atom feed of the blog."
   (let* ((domain (site-domain site))
@@ -71,7 +76,7 @@
 		     sorted-posts)))))
     (make-page (path-join "feeds" "blog.atom")
 	       (atom-feed-t context)
-	       sxml->xml)))
+	       sxml->xml*)))
 
 
 (define (post-list-builder posts)
