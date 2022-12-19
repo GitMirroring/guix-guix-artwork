@@ -56,6 +56,7 @@
 
 (define (sxml->xml* sxml port)                    ;from (haunt builder atom)
   "Write SXML to PORT, preceded by an <?xml> tag."
+  (set-port-encoding! port "UTF-8")
   (display "<?xml version=\"1.0\" encoding=\"utf-8\"?>" port)
   (sxml->xml sxml port))
 
