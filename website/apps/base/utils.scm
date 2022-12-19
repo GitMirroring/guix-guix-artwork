@@ -66,7 +66,7 @@
            (string-append path "/"))))))
 
 (define latest-guix-version
-  (make-parameter "1.3.0"))
+  (make-parameter "1.4.0"))
 
 (define (locale-display-name)
   "Return the display name of the current locale."
