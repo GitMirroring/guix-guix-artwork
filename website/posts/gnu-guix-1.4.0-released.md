@@ -1,5 +1,5 @@
 title: GNU Guix 1.4.0 released
-date: 2022-12-19 11:00:00
+date: 2022-12-19 15:30:00
 author: Ludovic Courtès
 slug: gnu-guix-1.4.0-released
 tags: Releases
