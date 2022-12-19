@@ -4,26 +4,20 @@ author: Ludovic Courtès
 slug: gnu-guix-1.4.0-released
 tags: Releases
 ---
-# **DRAFT**
 
 We are pleased to announce the release of GNU Guix version 1.4.0!
 
-The release comes with [ISO-9660 installation
-images](https://guix.gnu.org/manual/en/html_node/System-Installation.html),
-a [virtual machine
-image](https://guix.gnu.org/manual/en/html_node/Running-Guix-in-a-VM.html),
-and with tarballs to install the package manager on top of your
-GNU/Linux distro, either [from
-source](https://guix.gnu.org/manual/en/html_node/Requirements.html) or
-[from
-binaries](https://guix.gnu.org/manual/en/html_node/Binary-Installation.html).
-Guix users can update by running `guix pull`.
+The release comes with ISO-9660 installation images, a virtual machine
+image, and with tarballs to install the package manager on top of your
+GNU/Linux distro, either from source or from binaries—check out the
+[download page](https://guix.gnu.org/en/download).  Guix users can
+update by running `guix pull`.
 
 It’s been 18 months since the [previous
-release](https://guix.gnu.org/en/blog/2021/gnu-guix-1.3.0-released/)!
+release](https://guix.gnu.org/en/blog/2021/gnu-guix-1.3.0-released/).
 That’s a lot of time, reflecting both the fact that, as a *rolling
 release*, users continuously get new features and update by running
-`guix pull`; but let’s face it, it also shows an area where we can and
+`guix pull`; but let’s face it, it also shows an area where we could and
 should collectively improve our processes.  During that time, Guix
 received about 29,000 commits by 453 people, which includes important
 new features as we’ll see; the project also [changed
@@ -45,7 +39,7 @@ history, so make yourself comfortable, relax, and enjoy.
 > [chiptune](https://opengameart.org/sites/default/files/Departure.ogg)
 > ([by Trevor Lentz](https://opengameart.org/content/departure), under
 > CC-BY-SA 3.0) our illustrator Luis Felipe recommends that you listen
-> to before going further, dear reader.
+> to before going further.
 
 # Improved software environment management
 
@@ -384,10 +378,11 @@ its bootloader.  Sky’s the limit!
 
 # Nicer packaging experience
 
-A significant change that packagers will immediately notice is **package
-simplification**, [introduced shortly after
-1.3.0](https://guix.gnu.org/en/blog/2021/the-big-change/).  The most
-visible effect is that package definitions now look clearer:
+A significant change that packagers will immediately notice is
+[**package
+simplification**](https://guix.gnu.org/en/blog/2021/the-big-change/),
+introduced shortly after 1.3.0.  The most visible effect is that package
+definitions now look clearer:
 
 ```scheme
 (package
@@ -481,3 +476,21 @@ download page](https://guix.gnu.org/en/download/) and don't hesitate
 to [get in touch with us](https://guix.gnu.org/en/contact/).
 
 Enjoy!
+
+#### About GNU Guix
+
+[GNU Guix](https://guix.gnu.org) is a transactional package manager and
+an advanced distribution of the GNU system that [respects user
+freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).
+Guix can be used on top of any system running the Hurd or the Linux
+kernel, or it can be used as a standalone operating system distribution
+for i686, x86_64, ARMv7, AArch64, and POWER9 machines.
+
+In addition to standard package management features, Guix supports
+transactional upgrades and roll-backs, unprivileged package management,
+per-user profiles, and garbage collection.  When used as a standalone
+GNU/Linux distribution, Guix offers a declarative, stateless approach to
+operating system configuration management.  Guix is highly customizable
+and hackable through [Guile](https://www.gnu.org/software/guile)
+programming interfaces and extensions to the
+[Scheme](http://schemers.org) language.
