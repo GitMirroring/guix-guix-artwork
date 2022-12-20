@@ -319,7 +319,7 @@ At the system level, the [**new `guix system image`
 command**](https://guix.gnu.org/manual/en/html_node/Invoking-guix-system.html#index-image_002c-creating-disk-images)
 supersedes previously existing `guix system` sub-commands, providing a
 single entry point to build images of all types: raw disk images, QCOW2
-virtual machine images, ISO8660 CD/DVD images, Docker images, and even
+virtual machine images, ISO9660 CD/DVD images, Docker images, and even
 [images for Microsoft’s Windows Subsystem for Linux
 (WSL2)](https://othacehe.org/wsl-images-for-guix-system.html).  This
 comes with a [high-level
