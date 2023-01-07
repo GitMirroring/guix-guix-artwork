@@ -104,10 +104,9 @@ languages (EDSLs) to "
       (div
        (@ (class "action-box centered-text"))
        ,(button-big
-         #:label (apply string-append
-                        (C_ "button" `("DOWNLOAD v" ,(latest-guix-version) "")))
-	 #:url (guix-url "download/")
-	 #:light #true)
+         #:label (C_ "button" "DOWNLOAD")
+         #:url (guix-url "download/")
+         #:light #true)
        " " ; A space for readability in non-CSS browsers.
        ,(button-big
          #:label (C_ "button" "CONTRIBUTE")
