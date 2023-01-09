@@ -9,13 +9,14 @@
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
 # chin housin <sharingfun@163.com>, 2022.
 # Yang Yulin <yylteam@icloud.com>, 2022.
+# yangyangdaji <1504305527@qq.com>, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-10-05 03:18Z\n"
-"PO-Revision-Date: 2022-09-22 13:19+0000\n"
-"Last-Translator: Yang Yulin <yylteam@icloud.com>\n"
+"POT-Creation-Date: 2023-01-08 03:18Z\n"
+"PO-Revision-Date: 2022-12-02 14:20+0000\n"
+"Last-Translator: yangyangdaji <1504305527@qq.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_CN/>\n"
 "Language: zh_CN\n"
@@ -23,23 +24,32 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.14.1\n"
+"X-Generator: Weblate 4.14.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:75
+#: apps/base/utils.scm:76
 msgid "English"
 msgstr "简体中文"
 
 #: apps/base/templates/home.scm:20
+#, fuzzy
+#| msgctxt "webpage title"
+#| msgid "GNU's advanced distro and transactional package manager"
 msgctxt "webpage title"
-msgid "GNU's advanced distro and transactional package manager"
+msgid "GNU Guix transactional package manager and distribution"
 msgstr "GNU 的高级发行版和事务性包管理器"
 
 #: apps/base/templates/home.scm:22
+#, fuzzy
+#| msgid ""
+#| "Guix is an advanced distribution of the GNU operating system.\n"
+#| "   Guix is technology that respects the freedom of computer users.\n"
+#| "   You are free to run the system for any purpose, study how it\n"
+#| "   works, improve it, and share it with the whole world."
 msgid ""
-"Guix is an advanced distribution of the GNU operating system.\n"
+"Guix is a distribution of the GNU operating system.\n"
 "   Guix is technology that respects the freedom of computer users.\n"
 "   You are free to run the system for any purpose, study how it\n"
 "   works, improve it, and share it with the whole world."
@@ -55,20 +65,10 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/home.scm:28 apps/base/templates/menu.scm:20
 #: apps/blog/templates/post-list.scm:29 apps/blog/templates/tag.scm:33
 #: apps/media/templates/screenshot.scm:24
 #: apps/media/templates/screenshots-overview.scm:21
-#: apps/packages/templates/detailed-index.scm:27
-#: apps/packages/templates/detailed-package-list.scm:30
-#: apps/packages/templates/index.scm:27
-#: apps/packages/templates/package-list.scm:30
-#: apps/packages/templates/package.scm:32
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|GNU Guile|Guile Scheme|Transactional upgrades|"
@@ -87,10 +87,15 @@ msgid "Summary"
 msgstr "概要"
 
 #: apps/base/templates/home.scm:44
+#, fuzzy
+#| msgid ""
+#| "<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU "
+#| "operating system</2> developed by the <3>GNU Project</3>—which respects "
+#| "the <4>freedom of computer users</4>. "
 msgid ""
-"<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU operating "
-"system</2> developed by the <3>GNU Project</3>—which respects the <4>freedom "
-"of computer users</4>. "
+"<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
+"developed by the <3>GNU Project</3>—which respects the <4>freedom of "
+"computer users</4>. "
 msgstr ""
 "<1>自由。</1>Guix 是 <3>GNU 项目</3>开发的 <2>GNU 操作系统</2>发行版，它尊重"
 "<4>计算机用户的自由</4>。 "
@@ -127,21 +132,24 @@ msgstr ""
 "Jian-Bao-.html</3.2></3>和<4>整个操作系统的配置<4.1>zh-cn</4.1><4.2>Xi-Tong-"
 "Pei-Zhi-.html</4.2></4>。"
 
-#: apps/base/templates/home.scm:107
+#: apps/base/templates/home.scm:106
+#, fuzzy
+#| msgctxt "button"
+#| msgid "DOWNLOAD v<1/>"
 msgctxt "button"
-msgid "DOWNLOAD v<1/>"
+msgid "DOWNLOAD"
 msgstr "下载 <1/> 版本"
 
-#: apps/base/templates/home.scm:112
+#: apps/base/templates/home.scm:111
 msgctxt "button"
 msgid "CONTRIBUTE"
 msgstr "贡献"
 
-#: apps/base/templates/home.scm:119
+#: apps/base/templates/home.scm:118
 msgid "Discover Guix"
 msgstr "发现 Guix"
 
-#: apps/base/templates/home.scm:121
+#: apps/base/templates/home.scm:120
 msgid ""
 "Guix comes with thousands of packages which include applications, system "
 "tools, documentation, fonts, and other digital goods readily available for "
@@ -150,25 +158,25 @@ msgstr ""
 "Guix 附带了数千个软件包，包括应用程序、系统工具、文档、字体和其他数字产品，您"
 "可以随时通过 <1>GNU Guix</1> 包管理器安装它们。"
 
-#: apps/base/templates/home.scm:137
+#: apps/base/templates/home.scm:136
 msgctxt "button"
 msgid "ALL PACKAGES"
 msgstr "所有软件包"
 
-#: apps/base/templates/home.scm:143
+#: apps/base/templates/home.scm:142
 msgid "Instructional videos"
 msgstr "指导视频"
 
-#: apps/base/templates/home.scm:156
+#: apps/base/templates/home.scm:155
 msgctxt "button"
 msgid "ALL VIDEOS"
 msgstr "所有视频"
 
-#: apps/base/templates/home.scm:163
+#: apps/base/templates/home.scm:162
 msgid "GNU Guix in your field"
 msgstr "GNU Guix 在您的领域中的应用"
 
-#: apps/base/templates/home.scm:165
+#: apps/base/templates/home.scm:164
 msgid ""
 "Read some stories about how people are using GNU Guix in\n"
 "their daily lives."
@@ -176,36 +184,36 @@ msgstr ""
 "看看大家在各自日常生活中\n"
 "如何使用 GNU Guix 的故事。"
 
-#: apps/base/templates/home.scm:176
+#: apps/base/templates/home.scm:175
 msgctxt "button"
 msgid "SOFTWARE DEVELOPMENT"
 msgstr "软件开发"
 
-#: apps/base/templates/home.scm:181
+#: apps/base/templates/home.scm:180
 msgctxt "button"
 msgid "BIOINFORMATICS"
 msgstr "生物信息学"
 
-#: apps/base/templates/home.scm:186
+#: apps/base/templates/home.scm:185
 msgctxt "button"
 msgid "HIGH PERFORMANCE COMPUTING"
 msgstr "高性能计算"
 
-#: apps/base/templates/home.scm:191
+#: apps/base/templates/home.scm:190
 msgctxt "button"
 msgid "RESEARCH"
 msgstr "科研"
 
-#: apps/base/templates/home.scm:196
+#: apps/base/templates/home.scm:195
 msgctxt "button"
 msgid "ALL FIELDS..."
 msgstr "其它领域…"
 
-#: apps/base/templates/home.scm:203
+#: apps/base/templates/home.scm:202
 msgid "GNU Guix in other GNU/Linux distros"
 msgstr "在其它 GNU/Linux 发行中使用 GNU Guix"
 
-#: apps/base/templates/home.scm:214
+#: apps/base/templates/home.scm:213
 msgid ""
 "Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://audio-"
 "video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minute, 30 "
@@ -214,7 +222,7 @@ msgstr ""
 "视频：<1>在其它 GNU/Linux 发行版里使用 Guix 的演示<1.1/>https://audio-video."
 "gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1>（1 分 30 秒）。"
 
-#: apps/base/templates/home.scm:225
+#: apps/base/templates/home.scm:224
 msgid ""
 "If you don't use GNU Guix as a standalone GNU/Linux distribution, you still "
 "can use it as a package manager on top of any GNU/Linux distribution. This "
@@ -223,37 +231,37 @@ msgstr ""
 "如果不想把 GNU Guix 作为独立的 GNU/Linux 发行版使用，您仍然可以把它当作其它任"
 "意 GNU/Linux 发行版之上的包管理器。这样，您仍可以享受它的全部便利。"
 
-#: apps/base/templates/home.scm:230
+#: apps/base/templates/home.scm:229
 msgid ""
 "Guix won't interfere with the package manager that comes with your "
 "distribution. They can live together."
 msgstr "Guix 不会和其他发行版自带的包管理器冲突，它们可以共存。"
 
-#: apps/base/templates/home.scm:237
+#: apps/base/templates/home.scm:236
 msgctxt "button"
 msgid "TRY IT OUT!"
 msgstr "不妨一试！"
 
-#: apps/base/templates/home.scm:244 apps/blog/templates/post-list.scm:50
+#: apps/base/templates/home.scm:243 apps/blog/templates/post-list.scm:50
 msgid "Blog"
 msgstr "博客"
 
-#: apps/base/templates/home.scm:251
+#: apps/base/templates/home.scm:250
 msgctxt "button"
 msgid "ALL POSTS"
 msgstr "所有博客文章"
 
-#: apps/base/templates/home.scm:257 apps/base/templates/contact.scm:36
+#: apps/base/templates/home.scm:256 apps/base/templates/contact.scm:36
 msgid "Contact"
 msgstr "联系"
 
-#: apps/base/templates/home.scm:264
+#: apps/base/templates/home.scm:263
 msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "所有联系方式"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
-#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:474
+#: apps/base/templates/components.scm:477 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -347,7 +355,7 @@ msgid "Guix Reference Card"
 msgstr "Guix 参考卡"
 
 #: apps/base/templates/components.scm:435
-#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:464 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
@@ -379,21 +387,12 @@ msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "邮件列表"
 
-#: apps/base/templates/components.scm:454
-#: apps/packages/templates/detailed-index.scm:31
-#: apps/packages/templates/detailed-index.scm:38
-#: apps/packages/templates/detailed-package-list.scm:34
-#: apps/packages/templates/detailed-package-list.scm:43
-#: apps/packages/templates/index.scm:31 apps/packages/templates/index.scm:37
-#: apps/packages/templates/package-list.scm:35
-#: apps/packages/templates/package-list.scm:41
-#: apps/packages/templates/package.scm:36
-#: apps/packages/templates/package.scm:41
+#: apps/base/templates/components.scm:456
 msgctxt "website menu"
 msgid "Packages"
 msgstr "软件包"
 
-#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -401,58 +400,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "博客"
 
-#: apps/base/templates/components.scm:457
+#: apps/base/templates/components.scm:459
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "媒体"
 
-#: apps/base/templates/components.scm:465
+#: apps/base/templates/components.scm:467
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "截图"
 
-#: apps/base/templates/components.scm:468
+#: apps/base/templates/components.scm:470
 msgctxt "website menu"
 msgid "Publications"
 msgstr "著作"
 
-#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:472 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "捐赠"
 
-#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "联系"
 
-#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:480 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "贡献"
 
-#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:481 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "安全"
 
-#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:482 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "图片"
 
-#: apps/base/templates/components.scm:502
+#: apps/base/templates/components.scm:504
 msgid "Translate"
 msgstr "翻译"
 
-#: apps/base/templates/components.scm:522
+#: apps/base/templates/components.scm:524
 msgid " (Page <1/> of <2/>)"
 msgstr " （第 <1/> 页，共 <2/> 页）"
 
-#: apps/base/templates/components.scm:546
+#: apps/base/templates/components.scm:548
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "第 <1/> 页，共 <2/> 页。转到其它页： "
 
@@ -462,8 +461,14 @@ msgid "About"
 msgstr "关于"
 
 #: apps/base/templates/about.scm:19
+#, fuzzy
+#| msgid ""
+#| "Guix is an advanced distribution of the GNU operating system.\n"
+#| "    Guix is technology that respects the freedom of computer users.\n"
+#| "    You are free to run the system for any purpose, study how it\n"
+#| "    works, improve it, and share it with the whole world."
 msgid ""
-"Guix is an advanced distribution of the GNU operating system.\n"
+"Guix is a distribution of the GNU operating system.\n"
 "    Guix is technology that respects the freedom of computer users.\n"
 "    You are free to run the system for any purpose, study how it\n"
 "    works, improve it, and share it with the whole world."
@@ -496,10 +501,18 @@ msgstr ""
 " 它是 <3>GNU 项目</3>的一部分。 "
 
 #: apps/base/templates/about.scm:46
+#, fuzzy
+#| msgid ""
+#| "Guix System is an advanced distribution of the <1>GNU operating "
+#| "system</1>.  It uses the <2>Linux-libre</2> kernel, and support for "
+#| "<3>the Hurd</3> is being worked on.  As a GNU distribution, it is "
+#| "committed\n"
+#| "            to respecting and enhancing <4>the freedom of its users</4>.  "
+#| "As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgid ""
-"Guix System is an advanced distribution of the <1>GNU operating system</1>.  "
-"It uses the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is "
-"being worked on.  As a GNU distribution, it is committed\n"
+"Guix System is a distribution of the <1>GNU operating system</1>.  It uses "
+"the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being "
+"worked on.  As a GNU distribution, it is committed\n"
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
@@ -1086,8 +1099,6 @@ msgid "Start writing"
 msgstr "开始编辑"
 
 #: apps/base/templates/contribute.scm:138
-#: apps/packages/templates/detailed-index.scm:43
-#: apps/packages/templates/index.scm:42
 msgid "Packages"
 msgstr "软件包"
 
@@ -1316,9 +1327,8 @@ msgid ""
 msgstr "使用 <1>Guile-Fibers</1> 异步库实现的高并发。"
 
 #: apps/base/templates/cuirass.scm:58
-#, fuzzy
 msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
-msgstr "请从《Cuirass用户手册》了解更多相关信息"
+msgstr "从 <1>Cuirass 手册</1>了解有关 Cuirass 的更多信息。"
 
 #: apps/base/templates/cuirass.scm:63
 msgid "Releases"
@@ -1333,15 +1343,12 @@ msgid "Project repository"
 msgstr "项目仓库"
 
 #: apps/base/templates/cuirass.scm:86
-#, fuzzy
-#| msgid ""
-#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
-#| "cuirass.git</1>."
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
 msgstr ""
-"Cuirass 的源代码托管于<1>git://git.sv.gnu.org/guix/guix-cuirass.git</1>。"
+"Cuirass 的源代码托管于<1>https://git.sv.gnu.org/git/guix/guix-cuirass."
+"git</1>。"
 
 #: apps/base/templates/donate.scm:17
 msgctxt "webpage title"
@@ -1814,10 +1821,6 @@ msgstr "GNU Guix"
 
 #: apps/blog/templates/post-list.scm:23 apps/blog/templates/post-list.scm:41
 #: apps/blog/templates/tag.scm:25 apps/blog/templates/tag.scm:46
-#: apps/packages/templates/detailed-package-list.scm:24
-#: apps/packages/templates/detailed-package-list.scm:47
-#: apps/packages/templates/package-list.scm:24
-#: apps/packages/templates/package-list.scm:45
 msgid "Page <1/>"
 msgstr "第<1/>页"
 
@@ -1834,6 +1837,15 @@ msgstr "关于 GNU Guix 的博客文章。"
 #: apps/blog/templates/post.scm:53
 msgid "Related topics:"
 msgstr "相关话题："
+
+#: apps/blog/templates/post.scm:66
+msgid ""
+"Unless otherwise stated, blog posts on this site are\n"
+"copyrighted by their respective authors and published under the terms of\n"
+"the <1>CC-BY-SA 4.0</1> license and those of the <2>GNU Free Documentation "
+"License</2> (version 1.3 or later, with no Invariant Sections, no\n"
+"Front-Cover Texts, and no Back-Cover Texts)."
+msgstr ""
 
 #: apps/blog/templates/tag.scm:28
 msgid "Blog posts about <1/> on GNU Guix."
@@ -2247,119 +2259,86 @@ msgstr ""
 "来源，一些来自项目本身，另一些来自社区的用户，还有一些来自独立的评测者和组"
 "织。"
 
-#: apps/packages/templates/components.scm:61
-#: apps/packages/templates/package.scm:56
-msgid "This is a GNU package.  "
-msgstr "这是一个 GNU 软件包。  "
+#~ msgid "This is a GNU package.  "
+#~ msgstr "这是一个 GNU 软件包。  "
 
-#: apps/packages/templates/components.scm:68
-msgid "<1>License:</1> <2/>."
-msgstr "<1>许可证：</1> <2/>。"
+#~ msgid "<1>License:</1> <2/>."
+#~ msgstr "<1>许可证：</1> <2/>。"
 
-#: apps/packages/templates/components.scm:72
-msgid "<1>Website:</1> <2/>."
-msgstr "<1>网站：</1> <2/>。"
+#~ msgid "<1>Website:</1> <2/>."
+#~ msgstr "<1>网站：</1> <2/>。"
 
-#: apps/packages/templates/components.scm:76
-msgid "<1>Package source:</1> <2/>."
-msgstr "<1>软件包源代码：</1> <2/>。"
+#~ msgid "<1>Package source:</1> <2/>."
+#~ msgstr "<1>软件包源代码：</1> <2/>。"
 
-#: apps/packages/templates/components.scm:80
-msgid "<1>Patches:</1> <2/>."
-msgstr "<1>补丁：</1> <2/>。"
+#~ msgid "<1>Patches:</1> <2/>."
+#~ msgstr "<1>补丁：</1> <2/>。"
 
-#: apps/packages/templates/components.scm:84
-msgid "<1>Lint issues:</1> <2/>."
-msgstr "<1>检查出的问题：</1> <2/>。"
+#~ msgid "<1>Lint issues:</1> <2/>."
+#~ msgstr "<1>检查出的问题：</1> <2/>。"
 
-#: apps/packages/templates/components.scm:91
-msgid "<1>Builds:</1> <2/>."
-msgstr "<1>构建：</1> <2/>。"
+#~ msgid "<1>Builds:</1> <2/>."
+#~ msgstr "<1>构建：</1> <2/>。"
 
-#: apps/packages/templates/components.scm:106
-msgid " issue"
-msgid_plural " issues"
-msgstr[0] " 问题"
+#~ msgid " issue"
+#~ msgid_plural " issues"
+#~ msgstr[0] " 问题"
 
-#: apps/packages/templates/components.scm:117
-#: apps/packages/templates/components.scm:224
-msgid "Packages menu: "
-msgstr "软件包菜单： "
+#~ msgid "Packages menu: "
+#~ msgstr "软件包菜单： "
 
-#: apps/packages/templates/components.scm:119
-#: apps/packages/templates/components.scm:226
-msgid "Browse alphabetically"
-msgstr "按字母顺序浏览"
+#~ msgid "Browse alphabetically"
+#~ msgstr "按字母顺序浏览"
 
-#: apps/packages/templates/components.scm:207
-msgctxt "patches"
-msgid "None"
-msgstr "无"
+#~ msgctxt "patches"
+#~ msgid "None"
+#~ msgstr "无"
 
-#: apps/packages/templates/components.scm:271
-msgctxt "systems"
-msgid "None"
-msgstr "无"
+#~ msgctxt "systems"
+#~ msgid "None"
+#~ msgstr "无"
 
-#: apps/packages/templates/detailed-index.scm:22
-#: apps/packages/templates/detailed-package-list.scm:25
-#: apps/packages/templates/index.scm:22
-#: apps/packages/templates/package-list.scm:25
-#: apps/packages/templates/package.scm:28
-msgctxt "webpage title"
-msgid "Packages"
-msgstr "软件包"
+#~ msgctxt "webpage title"
+#~ msgid "Packages"
+#~ msgstr "软件包"
 
-#: apps/packages/templates/detailed-index.scm:24
-#: apps/packages/templates/detailed-package-list.scm:27
-#: apps/packages/templates/index.scm:24
-msgid "List of packages available through GNU Guix."
-msgstr "GNU Guix 提供的软件包列表。"
+#~ msgid "List of packages available through GNU Guix."
+#~ msgstr "GNU Guix 提供的软件包列表。"
 
-#: apps/packages/templates/detailed-index.scm:45
-#: apps/packages/templates/index.scm:44
-msgid ""
-"GNU Guix provides <1/> packages transparently <2>available as pre-built "
-"binaries</2>. These pages provide a complete list of the packages.  Our "
-"<3>continuous integration system</3> shows their current build status "
-"(updated <4/>)."
-msgstr ""
-"GNU Guix 提供 <1/> 个软件包，这些软件包可以通过下载<2>预编译二进制文件</2>获"
-"得。下面这些页面列举了全部的软件包。我们的<3>持续集成系统</3>可以查看软件包当"
-"前构建状态（更新时间：<4/>）。"
+#~ msgid ""
+#~ "GNU Guix provides <1/> packages transparently <2>available as pre-built "
+#~ "binaries</2>. These pages provide a complete list of the packages.  Our "
+#~ "<3>continuous integration system</3> shows their current build status "
+#~ "(updated <4/>)."
+#~ msgstr ""
+#~ "GNU Guix 提供 <1/> 个软件包，这些软件包可以通过下载<2>预编译二进制文件</2>"
+#~ "获得。下面这些页面列举了全部的软件包。我们的<3>持续集成系统</3>可以查看软"
+#~ "件包当前构建状态（更新时间：<4/>）。"
 
-#: apps/packages/templates/detailed-package-list.scm:56
-#: apps/packages/templates/package-list.scm:54
-msgid "Packages — "
-msgstr "软件包 - "
+#~ msgid "Packages — "
+#~ msgstr "软件包 - "
 
-#: apps/packages/templates/package.scm:62
-msgid "<1>Website: </1>"
-msgstr "<1>网站：</1>"
+#~ msgid "<1>Website: </1>"
+#~ msgstr "<1>网站：</1>"
 
-#: apps/packages/templates/package.scm:65
-msgid "<1>License: </1>"
-msgstr "<1>许可证：</1>"
+#~ msgid "<1>License: </1>"
+#~ msgstr "<1>许可证：</1>"
 
-#: apps/packages/templates/package.scm:67
-msgid "<1>Package source: </1>"
-msgstr "<1>软件包源代码：</1>"
+#~ msgid "<1>Package source: </1>"
+#~ msgstr "<1>软件包源代码：</1>"
 
-#: apps/packages/templates/package.scm:69
-msgid "<1>Patches: </1>"
-msgstr "<1>补丁：</1>"
+#~ msgid "<1>Patches: </1>"
+#~ msgstr "<1>补丁：</1>"
 
-#: apps/packages/templates/package.scm:71
-msgid "<1>Builds: </1>"
-msgstr "<1>构建：</1>"
+#~ msgid "<1>Builds: </1>"
+#~ msgstr "<1>构建：</1>"
 
-#: apps/packages/templates/package.scm:77
-msgid ""
-"<1>Lint issues</1><2><2.1/>. See <2.2>package definition</2.2> in Guix "
-"source code.</2>"
-msgstr ""
-"<1>检查出的问题：</1><2><2.1/>。参见 Guix 源代码里的<2.2>软件包定义</2.2>。"
-"</2>"
+#~ msgid ""
+#~ "<1>Lint issues</1><2><2.1/>. See <2.2>package definition</2.2> in Guix "
+#~ "source code.</2>"
+#~ msgstr ""
+#~ "<1>检查出的问题：</1><2><2.1/>。参见 Guix 源代码里的<2.2>软件包定义"
+#~ "</2.2>。</2>"
 
 #~ msgid "Cuirass documentation is accessible <1>here</1>."
 #~ msgstr "Cuirass 的文档可参见<1>这里</1>。"

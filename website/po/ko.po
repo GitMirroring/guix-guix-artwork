@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2022-10-05 03:18Z\n"
-"PO-Revision-Date: 2022-05-03 22:18+0000\n"
+"POT-Creation-Date: 2023-01-08 03:18Z\n"
+"PO-Revision-Date: 2022-12-10 12:08+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/guix/"
 "website/ko/>\n"
@@ -19,23 +19,32 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.12.1\n"
+"X-Generator: Weblate 4.14.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:75
+#: apps/base/utils.scm:76
 msgid "English"
 msgstr "한국어"
 
 #: apps/base/templates/home.scm:20
+#, fuzzy
+#| msgctxt "webpage title"
+#| msgid "GNU's advanced distro and transactional package manager"
 msgctxt "webpage title"
-msgid "GNU's advanced distro and transactional package manager"
+msgid "GNU Guix transactional package manager and distribution"
 msgstr "GNU의 첨단 배포판과 연결 꾸러미 관리자"
 
 #: apps/base/templates/home.scm:22
+#, fuzzy
+#| msgid ""
+#| "Guix is an advanced distribution of the GNU operating system.\n"
+#| "   Guix is technology that respects the freedom of computer users.\n"
+#| "   You are free to run the system for any purpose, study how it\n"
+#| "   works, improve it, and share it with the whole world."
 msgid ""
-"Guix is an advanced distribution of the GNU operating system.\n"
+"Guix is a distribution of the GNU operating system.\n"
 "   Guix is technology that respects the freedom of computer users.\n"
 "   You are free to run the system for any purpose, study how it\n"
 "   works, improve it, and share it with the whole world."
@@ -51,20 +60,10 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/home.scm:28 apps/base/templates/menu.scm:20
 #: apps/blog/templates/post-list.scm:29 apps/blog/templates/tag.scm:33
 #: apps/media/templates/screenshot.scm:24
 #: apps/media/templates/screenshots-overview.scm:21
-#: apps/packages/templates/detailed-index.scm:27
-#: apps/packages/templates/detailed-package-list.scm:30
-#: apps/packages/templates/index.scm:27
-#: apps/packages/templates/package-list.scm:30
-#: apps/packages/templates/package.scm:32
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|GNU Guile|Guile Scheme|Transactional upgrades|"
@@ -83,10 +82,15 @@ msgid "Summary"
 msgstr "요약"
 
 #: apps/base/templates/home.scm:44
+#, fuzzy
+#| msgid ""
+#| "<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU "
+#| "operating system</2> developed by the <3>GNU Project</3>—which respects "
+#| "the <4>freedom of computer users</4>. "
 msgid ""
-"<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU operating "
-"system</2> developed by the <3>GNU Project</3>—which respects the <4>freedom "
-"of computer users</4>. "
+"<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
+"developed by the <3>GNU Project</3>—which respects the <4>freedom of "
+"computer users</4>. "
 msgstr ""
 "<1>자유.</1> Guix는 <3>GNU 프로젝트</3>를 중심으로 개발된 <4>컴퓨터 사용자의 "
 "자유를 존중</4>하는 <2>GNU 운영 체제의 </2>첨단 배포판입니다. "
@@ -123,21 +127,24 @@ msgstr ""
 "Configuration.html</4.2></4>할 수 있도록 고수준 임베디드 도메인 특화 언어"
 "(EDSLs)를 포함한 <2>Guile Scheme</2> API를 제공합니다."
 
-#: apps/base/templates/home.scm:107
+#: apps/base/templates/home.scm:106
+#, fuzzy
+#| msgctxt "button"
+#| msgid "DOWNLOAD v<1/>"
 msgctxt "button"
-msgid "DOWNLOAD v<1/>"
+msgid "DOWNLOAD"
 msgstr "내려받기 v<1/>"
 
-#: apps/base/templates/home.scm:112
+#: apps/base/templates/home.scm:111
 msgctxt "button"
 msgid "CONTRIBUTE"
 msgstr "기여"
 
-#: apps/base/templates/home.scm:119
+#: apps/base/templates/home.scm:118
 msgid "Discover Guix"
 msgstr "Guix 알아보기"
 
-#: apps/base/templates/home.scm:121
+#: apps/base/templates/home.scm:120
 msgid ""
 "Guix comes with thousands of packages which include applications, system "
 "tools, documentation, fonts, and other digital goods readily available for "
@@ -146,25 +153,25 @@ msgstr ""
 "Guix에는 <1>GNU Guix</1>꾸러미 관리자와 함께 쉽게 설치 할 수 있는 응용 프로그"
 "램, 시스템 도구, 문서, 글꼴 등의 수 많은 꾸러미가 포함되어 있습니다."
 
-#: apps/base/templates/home.scm:137
+#: apps/base/templates/home.scm:136
 msgctxt "button"
 msgid "ALL PACKAGES"
 msgstr "모든 꾸러미"
 
-#: apps/base/templates/home.scm:143
+#: apps/base/templates/home.scm:142
 msgid "Instructional videos"
 msgstr "교육용 비디오"
 
-#: apps/base/templates/home.scm:156
+#: apps/base/templates/home.scm:155
 msgctxt "button"
 msgid "ALL VIDEOS"
 msgstr "모든 비디오"
 
-#: apps/base/templates/home.scm:163
+#: apps/base/templates/home.scm:162
 msgid "GNU Guix in your field"
 msgstr "당신의 분야에서의 GNU Guix"
 
-#: apps/base/templates/home.scm:165
+#: apps/base/templates/home.scm:164
 msgid ""
 "Read some stories about how people are using GNU Guix in\n"
 "their daily lives."
@@ -172,36 +179,36 @@ msgstr ""
 "사람들이 일상 생활에서 GNU Guix를 어떻게 사용하는 지에\n"
 "대한 이야기를 읽어보세요."
 
-#: apps/base/templates/home.scm:176
+#: apps/base/templates/home.scm:175
 msgctxt "button"
 msgid "SOFTWARE DEVELOPMENT"
 msgstr "소프트웨어 개발"
 
-#: apps/base/templates/home.scm:181
+#: apps/base/templates/home.scm:180
 msgctxt "button"
 msgid "BIOINFORMATICS"
 msgstr "생물 정보학"
 
-#: apps/base/templates/home.scm:186
+#: apps/base/templates/home.scm:185
 msgctxt "button"
 msgid "HIGH PERFORMANCE COMPUTING"
 msgstr "고성능 컴퓨팅"
 
-#: apps/base/templates/home.scm:191
+#: apps/base/templates/home.scm:190
 msgctxt "button"
 msgid "RESEARCH"
 msgstr "연구"
 
-#: apps/base/templates/home.scm:196
+#: apps/base/templates/home.scm:195
 msgctxt "button"
 msgid "ALL FIELDS..."
 msgstr "모든 분야..."
 
-#: apps/base/templates/home.scm:203
+#: apps/base/templates/home.scm:202
 msgid "GNU Guix in other GNU/Linux distros"
 msgstr "다른 GNU/Linux 배포판에서 GNU Guix 사용하기"
 
-#: apps/base/templates/home.scm:214
+#: apps/base/templates/home.scm:213
 msgid ""
 "Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://audio-"
 "video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minute, 30 "
@@ -210,7 +217,7 @@ msgstr ""
 "비디오: <1>다른 GNU/Linux 배포판에서의 Guix 시연<1.1/>https://audio-video."
 "gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1분 30초)."
 
-#: apps/base/templates/home.scm:225
+#: apps/base/templates/home.scm:224
 msgid ""
 "If you don't use GNU Guix as a standalone GNU/Linux distribution, you still "
 "can use it as a package manager on top of any GNU/Linux distribution. This "
@@ -219,7 +226,7 @@ msgstr ""
 "GNU/Linux 꾸러미으로써 GNU Guix를 사용하지 않아도, 다른 GNU/Linux 꾸러미에서"
 "도 꾸러미 관리자로써 사용함으로써 여전히 모든 편리함을 누릴 수 있습니다."
 
-#: apps/base/templates/home.scm:230
+#: apps/base/templates/home.scm:229
 msgid ""
 "Guix won't interfere with the package manager that comes with your "
 "distribution. They can live together."
@@ -227,31 +234,31 @@ msgstr ""
 "Guix는 당신의 배포판과 동봉된 꾸러미 관리자를 방해하지 않습니다. 따라서 함께 "
 "사용하실 수 있습니다."
 
-#: apps/base/templates/home.scm:237
+#: apps/base/templates/home.scm:236
 msgctxt "button"
 msgid "TRY IT OUT!"
 msgstr "시도해보기!"
 
-#: apps/base/templates/home.scm:244 apps/blog/templates/post-list.scm:50
+#: apps/base/templates/home.scm:243 apps/blog/templates/post-list.scm:50
 msgid "Blog"
 msgstr "블로그"
 
-#: apps/base/templates/home.scm:251
+#: apps/base/templates/home.scm:250
 msgctxt "button"
 msgid "ALL POSTS"
 msgstr "모든 게시물"
 
-#: apps/base/templates/home.scm:257 apps/base/templates/contact.scm:36
+#: apps/base/templates/home.scm:256 apps/base/templates/contact.scm:36
 msgid "Contact"
 msgstr "연락처"
 
-#: apps/base/templates/home.scm:264
+#: apps/base/templates/home.scm:263
 msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "모든 연락 미디어"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:472
-#: apps/base/templates/components.scm:475 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:474
+#: apps/base/templates/components.scm:477 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -345,7 +352,7 @@ msgid "Guix Reference Card"
 msgstr "Guix 참조 카드"
 
 #: apps/base/templates/components.scm:435
-#: apps/base/templates/components.scm:462 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:464 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
@@ -377,21 +384,12 @@ msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "전자우편 목록"
 
-#: apps/base/templates/components.scm:454
-#: apps/packages/templates/detailed-index.scm:31
-#: apps/packages/templates/detailed-index.scm:38
-#: apps/packages/templates/detailed-package-list.scm:34
-#: apps/packages/templates/detailed-package-list.scm:43
-#: apps/packages/templates/index.scm:31 apps/packages/templates/index.scm:37
-#: apps/packages/templates/package-list.scm:35
-#: apps/packages/templates/package-list.scm:41
-#: apps/packages/templates/package.scm:36
-#: apps/packages/templates/package.scm:41
+#: apps/base/templates/components.scm:456
 msgctxt "website menu"
 msgid "Packages"
 msgstr "꾸러미"
 
-#: apps/base/templates/components.scm:455 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
 #: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -399,58 +397,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "블로그"
 
-#: apps/base/templates/components.scm:457
+#: apps/base/templates/components.scm:459
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "미디어"
 
-#: apps/base/templates/components.scm:465
+#: apps/base/templates/components.scm:467
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "스크린샷"
 
-#: apps/base/templates/components.scm:468
+#: apps/base/templates/components.scm:470
 msgctxt "website menu"
 msgid "Publications"
 msgstr "간행물"
 
-#: apps/base/templates/components.scm:470 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:472 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "기부"
 
-#: apps/base/templates/components.scm:477 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "연락처"
 
-#: apps/base/templates/components.scm:478 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:480 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "기여"
 
-#: apps/base/templates/components.scm:479 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:481 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "보안"
 
-#: apps/base/templates/components.scm:480 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:482 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "그래픽"
 
-#: apps/base/templates/components.scm:502
+#: apps/base/templates/components.scm:504
 msgid "Translate"
 msgstr "번역"
 
-#: apps/base/templates/components.scm:522
+#: apps/base/templates/components.scm:524
 msgid " (Page <1/> of <2/>)"
 msgstr " (<2/>쪽 중 <1/>쪽)"
 
-#: apps/base/templates/components.scm:546
+#: apps/base/templates/components.scm:548
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "<2/>쪽 중 <1/>쪽. 다른 쪽으로 갑니다: "
 
@@ -460,8 +458,14 @@ msgid "About"
 msgstr "정보"
 
 #: apps/base/templates/about.scm:19
+#, fuzzy
+#| msgid ""
+#| "Guix is an advanced distribution of the GNU operating system.\n"
+#| "    Guix is technology that respects the freedom of computer users.\n"
+#| "    You are free to run the system for any purpose, study how it\n"
+#| "    works, improve it, and share it with the whole world."
 msgid ""
-"Guix is an advanced distribution of the GNU operating system.\n"
+"Guix is a distribution of the GNU operating system.\n"
 "    Guix is technology that respects the freedom of computer users.\n"
 "    You are free to run the system for any purpose, study how it\n"
 "    works, improve it, and share it with the whole world."
@@ -495,10 +499,18 @@ msgstr ""
 " 개발된 <2>자유 소프트웨어</2>입니다. "
 
 #: apps/base/templates/about.scm:46
+#, fuzzy
+#| msgid ""
+#| "Guix System is an advanced distribution of the <1>GNU operating "
+#| "system</1>.  It uses the <2>Linux-libre</2> kernel, and support for "
+#| "<3>the Hurd</3> is being worked on.  As a GNU distribution, it is "
+#| "committed\n"
+#| "            to respecting and enhancing <4>the freedom of its users</4>.  "
+#| "As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgid ""
-"Guix System is an advanced distribution of the <1>GNU operating system</1>.  "
-"It uses the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is "
-"being worked on.  As a GNU distribution, it is committed\n"
+"Guix System is a distribution of the <1>GNU operating system</1>.  It uses "
+"the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being "
+"worked on.  As a GNU distribution, it is committed\n"
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
@@ -981,6 +993,8 @@ msgid ""
 "Participation to the project communication channels listed below\n"
 "            is subject to this code of conduct."
 msgstr ""
+"아래 나열된 커뮤니케이션 채널 참여는 \n"
+"            이와 같은 행동 강령에 적용 받습니다."
 
 #: apps/base/templates/contribute.scm:17
 msgctxt "webpage title"
@@ -1103,8 +1117,6 @@ msgid "Start writing"
 msgstr "쓰기 시작하기"
 
 #: apps/base/templates/contribute.scm:138
-#: apps/packages/templates/detailed-index.scm:43
-#: apps/packages/templates/index.scm:42
 msgid "Packages"
 msgstr "꾸러미"
 
@@ -1347,7 +1359,7 @@ msgstr ""
 
 #: apps/base/templates/cuirass.scm:58
 msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
-msgstr ""
+msgstr "<1>Cuirass 설명서</1>에서 Cuirass에 대해 더 알아보기."
 
 #: apps/base/templates/cuirass.scm:63
 msgid "Releases"
@@ -1362,16 +1374,12 @@ msgid "Project repository"
 msgstr "프로젝트 저장소"
 
 #: apps/base/templates/cuirass.scm:86
-#, fuzzy
-#| msgid ""
-#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
-#| "cuirass.git</1>."
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
 msgstr ""
-"Cuirass의 소스 코드는 <1>git://git.sv.gnu.org/guix/guix-cuirass.git</1>에서 "
-"호스팅됩니다."
+"Cuirass의 소스 원천은 <1>https://git.sv.gnu.org/git/guix/guix-cuirass.git</1>"
+"에서 호스팅됩니다."
 
 #: apps/base/templates/donate.scm:17
 msgctxt "webpage title"
@@ -1510,24 +1518,12 @@ msgstr ""
 "웨어와 호스팅)</3>"
 
 #: apps/base/templates/donate.scm:130
-#, fuzzy
-#| msgid ""
-#| "<1>overdrive1.guixsd.org</1><2>aarch64-linux</2><3><3.1>ARM "
-#| "Holdings</3.1></3>"
 msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
-msgstr ""
-"<1>overdrive1.guixsd.org</1><2>aarch64-linux</2><3><3.1>ARM "
-"Holdings</3.1></3>"
+msgstr "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM 홀딩스</3.1></3>"
 
 #: apps/base/templates/donate.scm:140
-#, fuzzy
-#| msgid ""
-#| "<1>bayfront.guixsd.org</1><2>new build farm front-end "
-#| "(WIP)</2><3>Igalia</3>"
 msgid "<1>bayfront</1><2>new build farm front-end (WIP)</2><3>Igalia</3>"
-msgstr ""
-"<1>bayfront.guixsd.org</1><2>새로운 빌드 팜 프론트-엔드 "
-"(WIP)</2><3>Igalia</3>"
+msgstr "<1>bayfront</1><2>신규 빌드 팜 프론트-엔드(WIP)</2><3>Igalia</3>"
 
 #: apps/base/templates/donate.scm:152
 msgid ""
@@ -1578,22 +1574,15 @@ msgstr ""
 "Ltd)</3.1.1> (하드웨어)</3.1><3.2>Andreas Enge (호스팅)</3.2></3>"
 
 #: apps/base/templates/donate.scm:224
-#, fuzzy
-#| msgid ""
-#| "Other organizations and individuals helped Guix with hardware and\n"
-#| "hosting in the past and we thank them: <1>Free Software Foundation</1>, "
-#| "<2>GNU España</2>, <3>FSF France</3>, <4>Free Secure Network Systems "
-#| "Group</4> at the <5>Technische Universität München</5>."
 msgid ""
 "Other organizations and individuals helped Guix with hardware and\n"
 "hosting in the past and we thank them: <1>Free Software Foundation</1>, GNU "
 "España, <2>FSF France</2>, and the Free Secure Network Systems Group at the "
 "<3>Technische Universität München</3>."
 msgstr ""
-"다른 커뮤니티와 개인이 과거에 하드웨어와 호스팅에 도움을 주었습니다. 우리는\n"
-"그들에게 감사를 전합니다: <1>자유 소프트웨어 재단</1>, <2>GNU 스페인</2>, "
-"<3>FSF 프랑스</3>,<5>뮌헨 공과대학교</5>에서 <4>무료 보안 네트워크 시스템 그"
-"룹</4>."
+"다른 협회와 개인이 과거에 하드웨어와 호스팅에 도움을 주었습니다. 우리는\n"
+"그 들에게 감사를 전합니다: <1>자유 소프트웨어 재단</1>, GNU 스페인, <2>FSF 프"
+"랑스</2>, <3>뮌헨 공과대학교</3>에서 자유 보안 네트워크 시스템 그룹."
 
 #: apps/base/templates/graphics.scm:16
 msgctxt "webpage title"
@@ -1699,12 +1688,18 @@ msgid ""
 "browser</1>, or use one of many <2>other clients</2> to join the <3/> "
 "channel on the <4>Libera Chat IRC network.</4>"
 msgstr ""
+"GNU  Guix 커뮤니티와 함께 대화 또는 실시간에서 \n"
+"          도움 얻기. <1>자신의 웹 검색기에서 IRC 클라이언트</1>에서 참여하거"
+"나, <4>Libera  대화 IRC 네트워크</4>의 <3/> 채널에 참여하려면 수많은 <2>다른 "
+"클라이언트</2> 중에 하나를 사용하세요"
 
 #: apps/base/templates/irc.scm:49
 msgid ""
 " Note that the conversations that happen\n"
 "          on the <1/> channel are logged (<2>browse the log</2>)."
 msgstr ""
+" <1/> 채널에서 발생하는 대화는 기록된다는 것을\n"
+"          유의하세요 (<2>기록을 찾아보기</2>)."
 
 #: apps/base/templates/menu.scm:16
 msgctxt "webpage title"
@@ -1782,31 +1777,23 @@ msgstr "출시 서명"
 
 #: apps/base/templates/security.scm:67
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
-msgstr ""
+msgstr "Guix의 출시는 다음 OpenPGP 키 중에 하나를 사용하여 서명됩니다:"
 
 #: apps/base/templates/security.scm:70
 msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr ""
+msgstr "Maxim Cournoyer (버전 1.3.0에서)"
 
 #: apps/base/templates/security.scm:72
-#, fuzzy
-#| msgid "Ludovic Courtès, Ricardo Wurmus"
 msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès, Ricardo Wurmus"
+msgstr "Ludovic Courtès (버전 1.2.0까지)"
 
 #: apps/base/templates/security.scm:73
-#, fuzzy
-#| msgid ""
-#| "Releases of Guix are signed using the OpenPGP key with the fingerprint <1/"
-#| ">.  Users should <2>verify<2.1>en</2.1><2.2>Binary-Installation."
-#| "html</2.2></2> their downloads before extracting or running them."
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"Guix 출시는 지문과 함께 OpenPGP 키를 사용하여 서명됩니다. 사용자는 압축을 풀"
-"기 또는 이를 동작 하기 전에 <2>검증<2.1>en</2.1><2.2>Binary-Installation."
-"html</2.2></2>을 내려받기 하여야 합니다."
+"사용자는 압축을 풀거나 동작하기 전에 이들 내려받기를 <1>검증"
+"<1.1>ko</1.1><1.2>Binary-Installation.html</1.2></1>합니다."
 
 #: apps/base/templates/security.scm:81
 msgid "Security updates"
@@ -1875,10 +1862,6 @@ msgstr "GNU Guix"
 
 #: apps/blog/templates/post-list.scm:23 apps/blog/templates/post-list.scm:41
 #: apps/blog/templates/tag.scm:25 apps/blog/templates/tag.scm:46
-#: apps/packages/templates/detailed-package-list.scm:24
-#: apps/packages/templates/detailed-package-list.scm:47
-#: apps/packages/templates/package-list.scm:24
-#: apps/packages/templates/package-list.scm:45
 msgid "Page <1/>"
 msgstr "<1/>쪽"
 
@@ -1895,6 +1878,20 @@ msgstr "GNU Guix에 관한 블로그 게시물."
 #: apps/blog/templates/post.scm:53
 msgid "Related topics:"
 msgstr "연관된 주제:"
+
+#: apps/blog/templates/post.scm:66
+msgid ""
+"Unless otherwise stated, blog posts on this site are\n"
+"copyrighted by their respective authors and published under the terms of\n"
+"the <1>CC-BY-SA 4.0</1> license and those of the <2>GNU Free Documentation "
+"License</2> (version 1.3 or later, with no Invariant Sections, no\n"
+"Front-Cover Texts, and no Back-Cover Texts)."
+msgstr ""
+"달리 명시되지 않는 한, 이와 같은 사이트의 블로그 게시물은\n"
+"해당 작성자에게 저작권이 있고\n"
+"<1>CC-BY-SA 4.0</1> 라이선스 및 <2>GNU 자유 문서 라이선스</2> (버전 1.3 이"
+"상, 고정 부분 없음, 앞-표지 텍스트 없음, 뒤-표지 텍스트 없음)의\n"
+"조건에 따라 게시됩니다."
 
 #: apps/blog/templates/tag.scm:28
 msgid "Blog posts about <1/> on GNU Guix."
@@ -2080,33 +2077,20 @@ msgid "Download latest"
 msgstr "최신판 내려받기"
 
 #: apps/download/templates/download-latest.scm:149
-#, fuzzy
-#| msgid ""
-#| "Download latest GNU Guix System images built by the Cuirass continuous\n"
-#| "integration system."
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
 msgstr ""
-"Cuirass 지속적 통합 시스템으로 생성된\n"
-"최신 GNU Guix 시스템 이미지를 내려받습니다."
+"Cuirass 지속적 통합 시스템으로 제작된 \n"
+"최신 개발 GNU Guix 시스템 이미지를 내려받습니다."
 
 #: apps/download/templates/download-latest.scm:167
-#, fuzzy
-#| msgid "Download latest images"
 msgid "Download latest development images"
-msgstr "최신 이미지를 내려받기"
+msgstr "최신 개발 이미지를 내려받기"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
 #: apps/download/templates/download-latest.scm:170
-#, fuzzy
-#| msgid ""
-#| "Download latest GNU Guix System images built by the "
-#| "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> "
-#| "continuous integration system at <2/>. These images are <3>development "
-#| "snapshots</3>, you might prefer to use stable images that can be found "
-#| "<4>here.</4>"
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "
@@ -2114,10 +2098,10 @@ msgid ""
 "you might prefer to use well-tested released images\n"
 "that can be found <4>here.</4>"
 msgstr ""
-"<2/>에서 연속된 통합 시스템 <1>Cuirass<1.1>en</1.1><1.2>Continuous-"
-"Integration.html</1.2></1>에서 구성된 최신 GNU Guix 시스템 이미지를 내려받습"
-"니다. 이 이미지는 <4> 여기</4>에서 찾을 수 있는 안정적인 이미지 사용을 언급 "
-"할 것과 같이 <3>개발 순간찍기</3>입니다"
+"<2/>에서 연속된 통합 시스템 <1>Cuirass<1.1>ko</1.1><1.2>Continuous-"
+"Integration.html</1.2></1>에서 제작된 최신 GNU Guix 시스템 이미지를 내려받습"
+"니다. 이들 이미지는 <4>이 곳.</4>에서 찾을 수 있는 잘 시험된 출시 이미지를 사"
+"용하는 것이 좋은 <3>개발 스냡샷</3>입니다"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
 msgctxt "publication type"
@@ -2324,119 +2308,86 @@ msgstr ""
 "부는 프로젝트 자체에서, 일부는 사용자 커뮤니티에서, 그리도 일부는 독립 검토자"
 "와 및 조직에서 제공된 것입니다."
 
-#: apps/packages/templates/components.scm:61
-#: apps/packages/templates/package.scm:56
-msgid "This is a GNU package.  "
-msgstr "이 것은 GNU 꾸러미입니다.  "
+#~ msgid "This is a GNU package.  "
+#~ msgstr "이 것은 GNU 꾸러미입니다.  "
 
-#: apps/packages/templates/components.scm:68
-msgid "<1>License:</1> <2/>."
-msgstr "<1>저작권:</1> <2/>."
+#~ msgid "<1>License:</1> <2/>."
+#~ msgstr "<1>저작권:</1> <2/>."
 
-#: apps/packages/templates/components.scm:72
-msgid "<1>Website:</1> <2/>."
-msgstr "<1>웹사이트:</1> <2/>."
+#~ msgid "<1>Website:</1> <2/>."
+#~ msgstr "<1>웹사이트:</1> <2/>."
 
-#: apps/packages/templates/components.scm:76
-msgid "<1>Package source:</1> <2/>."
-msgstr "<1>꾸러미 소스:</1> <2/>."
+#~ msgid "<1>Package source:</1> <2/>."
+#~ msgstr "<1>꾸러미 소스:</1> <2/>."
 
-#: apps/packages/templates/components.scm:80
-msgid "<1>Patches:</1> <2/>."
-msgstr "<1>패치:</1> <2/>."
+#~ msgid "<1>Patches:</1> <2/>."
+#~ msgstr "<1>패치:</1> <2/>."
 
-#: apps/packages/templates/components.scm:84
-msgid "<1>Lint issues:</1> <2/>."
-msgstr "<1>Lint 사건:</1> <2/>."
+#~ msgid "<1>Lint issues:</1> <2/>."
+#~ msgstr "<1>Lint 사건:</1> <2/>."
 
-#: apps/packages/templates/components.scm:91
-msgid "<1>Builds:</1> <2/>."
-msgstr "<1>구성(builds):</1> <2/>."
+#~ msgid "<1>Builds:</1> <2/>."
+#~ msgstr "<1>구성(builds):</1> <2/>."
 
-#: apps/packages/templates/components.scm:106
-msgid " issue"
-msgid_plural " issues"
-msgstr[0] " 사건"
+#~ msgid " issue"
+#~ msgid_plural " issues"
+#~ msgstr[0] " 사건"
 
-#: apps/packages/templates/components.scm:117
-#: apps/packages/templates/components.scm:224
-msgid "Packages menu: "
-msgstr "꾸러미 메뉴: "
+#~ msgid "Packages menu: "
+#~ msgstr "꾸러미 메뉴: "
 
-#: apps/packages/templates/components.scm:119
-#: apps/packages/templates/components.scm:226
-msgid "Browse alphabetically"
-msgstr "알파벳으로 검색하기"
+#~ msgid "Browse alphabetically"
+#~ msgstr "알파벳으로 검색하기"
 
-#: apps/packages/templates/components.scm:207
-msgctxt "patches"
-msgid "None"
-msgstr "없음"
+#~ msgctxt "patches"
+#~ msgid "None"
+#~ msgstr "없음"
 
-#: apps/packages/templates/components.scm:271
-msgctxt "systems"
-msgid "None"
-msgstr "없음"
+#~ msgctxt "systems"
+#~ msgid "None"
+#~ msgstr "없음"
 
-#: apps/packages/templates/detailed-index.scm:22
-#: apps/packages/templates/detailed-package-list.scm:25
-#: apps/packages/templates/index.scm:22
-#: apps/packages/templates/package-list.scm:25
-#: apps/packages/templates/package.scm:28
-msgctxt "webpage title"
-msgid "Packages"
-msgstr "꾸러미"
+#~ msgctxt "webpage title"
+#~ msgid "Packages"
+#~ msgstr "꾸러미"
 
-#: apps/packages/templates/detailed-index.scm:24
-#: apps/packages/templates/detailed-package-list.scm:27
-#: apps/packages/templates/index.scm:24
-msgid "List of packages available through GNU Guix."
-msgstr "GNU Guix에서 이용 가능한 꾸러미 목록."
+#~ msgid "List of packages available through GNU Guix."
+#~ msgstr "GNU Guix에서 이용 가능한 꾸러미 목록."
 
-#: apps/packages/templates/detailed-index.scm:45
-#: apps/packages/templates/index.scm:44
-msgid ""
-"GNU Guix provides <1/> packages transparently <2>available as pre-built "
-"binaries</2>. These pages provide a complete list of the packages.  Our "
-"<3>continuous integration system</3> shows their current build status "
-"(updated <4/>)."
-msgstr ""
-"GNU Guix는 <1/> 개의 꾸러미의 <2> 미리 생성된 투명한 바이너리</2>들을 제공합"
-"니다. 이 페이지들에서는 전체 꾸러미의 목록을 제공합니다.  <3>지속적 통합 시스"
-"템</3>에서 빌드 현황(<4/>에 갱신된)을 볼 수 있습니다."
+#~ msgid ""
+#~ "GNU Guix provides <1/> packages transparently <2>available as pre-built "
+#~ "binaries</2>. These pages provide a complete list of the packages.  Our "
+#~ "<3>continuous integration system</3> shows their current build status "
+#~ "(updated <4/>)."
+#~ msgstr ""
+#~ "GNU Guix는 <1/> 개의 꾸러미의 <2> 미리 생성된 투명한 바이너리</2>들을 제공"
+#~ "합니다. 이 페이지들에서는 전체 꾸러미의 목록을 제공합니다.  <3>지속적 통"
+#~ "합 시스템</3>에서 빌드 현황(<4/>에 갱신된)을 볼 수 있습니다."
 
-#: apps/packages/templates/detailed-package-list.scm:56
-#: apps/packages/templates/package-list.scm:54
-msgid "Packages — "
-msgstr "꾸러미— "
+#~ msgid "Packages — "
+#~ msgstr "꾸러미— "
 
-#: apps/packages/templates/package.scm:62
-msgid "<1>Website: </1>"
-msgstr "<1>웹사이트: </1>"
+#~ msgid "<1>Website: </1>"
+#~ msgstr "<1>웹사이트: </1>"
 
-#: apps/packages/templates/package.scm:65
-msgid "<1>License: </1>"
-msgstr "<1>저작권: </1>"
+#~ msgid "<1>License: </1>"
+#~ msgstr "<1>저작권: </1>"
 
-#: apps/packages/templates/package.scm:67
-msgid "<1>Package source: </1>"
-msgstr "<1>꾸러미 소스: </1>"
+#~ msgid "<1>Package source: </1>"
+#~ msgstr "<1>꾸러미 소스: </1>"
 
-#: apps/packages/templates/package.scm:69
-msgid "<1>Patches: </1>"
-msgstr "<1>패치: </1>"
+#~ msgid "<1>Patches: </1>"
+#~ msgstr "<1>패치: </1>"
 
-#: apps/packages/templates/package.scm:71
-msgid "<1>Builds: </1>"
-msgstr "<1>구성(builds): </1>"
+#~ msgid "<1>Builds: </1>"
+#~ msgstr "<1>구성(builds): </1>"
 
-#: apps/packages/templates/package.scm:77
-msgid ""
-"<1>Lint issues</1><2><2.1/>. See <2.2>package definition</2.2> in Guix "
-"source code.</2>"
-msgstr ""
-"<1>Lint issues</1><2><2.1/>. See <2.2>꾸러미 정의</2.2> in Guix source code."
-"</2>"
+#~ msgid ""
+#~ "<1>Lint issues</1><2><2.1/>. See <2.2>package definition</2.2> in Guix "
+#~ "source code.</2>"
+#~ msgstr ""
+#~ "<1>Lint issues</1><2><2.1/>. See <2.2>꾸러미 정의</2.2> in Guix source "
+#~ "code.</2>"
 
 #~ msgid "Cuirass documentation is accessible <1>here</1>."
 #~ msgstr "<1>여기서</1> Cuirass의 문서를 이용하실 수 있습니다."
