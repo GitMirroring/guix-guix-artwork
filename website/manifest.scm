@@ -1,20 +1,10 @@
 (use-modules (guix packages)
              ((gnu packages package-management) #:select (guix))
              ((gnu packages guile-xyz)          #:select (haunt))
+             ((gnu packages guile)              #:select (guile-3.0-latest))
              (gnu system locale)
              (ice-9 rdelim)
              (srfi srfi-1))
-
-(define the-good-guile
-  (car (assoc-ref (package-native-inputs guix) "guile")))
-
-(define haunt-the-ghost
-  (package
-    (inherit haunt)
-    (name "haunt-for-guix-website")
-    (inputs
-     `(("guile" ,the-good-guile)
-       ,@(alist-delete "guile" (package-inputs haunt))))))
 
 (define locales
   (locale-directory
@@ -55,10 +45,7 @@
    (packages->manifest
     (append
      ;; Guile needs to be compatible
-     (list
-      guix
-      the-good-guile
-      haunt-the-ghost)
+     (list guix guile-3.0-latest haunt)
 
      ;; Other packages
      (map specification->package
