@@ -1,6 +1,6 @@
 title: Meet Guix at FOSDEM
 slug: meet-guix-at-fosdem-2023
-date: 2023-01-20 15:00:00
+date: 2023-01-23 15:00:00
 author: Ludovic Courtès
 tags: FOSDEM, Guix Days, Talks, Community
 ---
