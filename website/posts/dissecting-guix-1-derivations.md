@@ -383,7 +383,7 @@ and `read-derivation-from-file`:
     (derivation %store "manual"
                 "/bin/sh" '())))
 
-(write-derivation drv (current-output-port))
+(write-derivation manual-drv (current-output-port))
 ;;; -| Derive([("out","/gnu/store/kh7fais2zab22fd8ar0ywa4767y6xyak-example","","")],[],[],"x86_64-linux","/bin/sh",[],[("out","/gnu/store/kh7fais2zab22fd8ar0ywa4767y6xyak-example")])
 
 (pk (read-derivation-from-file (derivation-file-name irssi-drv)))
