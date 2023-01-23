@@ -79,8 +79,7 @@ You can also discover Guix in other tracks:
     [“_Reproducibility and performance: why
     choose?_”](https://fosdem.org/2023/schedule/event/cpu_tuning_gnu_guix/).
 
-**FIXME: update logo!**
-![Guix Days logo](/static/blog/img/Guix-Days-online-2022.png)
+![Guix Days logo](/static/blog/img/Guix-Days-2023.png)
 
 As was the case pre-pandemic, we are also organizing the Guix Days as a
 [FOSDEM fringe event](https://fosdem.org/2023/fringe/), a two-day Guix
