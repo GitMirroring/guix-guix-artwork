@@ -440,6 +440,13 @@ $ guix build -L guix-zephyr arm-zephyr-eabi-toolchain
 /gnu/store/...-arm-zephyr-eabi-toolchain-0.15.0
 ```
 
+> Note: Guix now includes a [mechanism to describe
+> _platforms_](https://guix.gnu.org/manual/en/html_node/Platforms.html)
+> at a high level, and which the [`--system` and `--target` build
+> options](https://guix.gnu.org/manual/en/html_node/Additional-Build-Options.html)
+> build upon.  It is not used here but could be a way to better
+> integrate Zephyr support in the future.
+
 # Integrating with Zephyr Build System
 
 Zephyr uses CMake as its build system. It contains numerous CMake files in both the so-called `ZEPHYR_BASE`,
