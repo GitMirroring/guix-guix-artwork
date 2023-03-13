@@ -217,15 +217,7 @@ commits to use for each of the tools).
                        ;; Add additional dependencies that xgcc doesn't have
                        ;; including our special ISL
                        (prepend flex
-                                perl
-                                python-3
-                                gmp
-                                isl-0.15
-                                texinfo
-                                python
-                                mpc
-                                mpfr
-                                zlib)))
+                                isl-0.15)))
       (arguments
        (substitute-keyword-arguments (package-arguments xgcc)
          ((#:phases phases)
