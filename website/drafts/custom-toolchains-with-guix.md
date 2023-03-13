@@ -455,7 +455,7 @@ for a given board.
 
 There are standard locations the build system will look for the SDK. We are not using any of them.
 Our SDK lives in the store, immutable forever.
-According to [the Zephyr documentation](https://docs.zephyrproject.org/latest/develop/west/without-west.html), the variable `ZEPHYR_SDK_INSTALL_DIR` needs to point to our custom spot.
+According to [the Zephyr documentation](https://docs.zephyrproject.org/3.1.0/develop/west/without-west.html), the variable `ZEPHYR_SDK_INSTALL_DIR` needs to point to our custom spot.
 
 We also need to grab the CMake files from the
 [repository](https://github.com/zephyrproject-rtos/sdk-ng)
