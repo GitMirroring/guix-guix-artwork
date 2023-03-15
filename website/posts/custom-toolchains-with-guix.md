@@ -1,7 +1,7 @@
 title: Building Toolchains with Guix
 author: Mitchell Schmeisser
 date: 2023-03-15 16:00
-tags: Software Development, Embedded, Scheme API
+tags: Software Development, Cross-compilation, Embedded, Scheme API
 ---
 
 In order to deploy embedded software using Guix we first need to teach Guix
