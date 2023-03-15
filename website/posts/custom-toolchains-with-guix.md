@@ -1,5 +1,5 @@
 title: Building Toolchains with Guix
-author: Mitchell Schmeisser <mitchellschmeisser@librem.one>
+author: Mitchell Schmeisser
 date: 2023-03-15 16:00
 tags: Software Development, Embedded, Scheme API
 ---
