@@ -7,7 +7,7 @@ date: 2023-04-01 11:00:00
 Software development is a social process.  What might be a “bug” for
 someone might well be a “feature” for someone else.  The Guix project
 rediscovered it the hard way when, after “fixing a bug” that had been
-present in Guix System for years, was confronted with an uproar in its
+present in Guix System for years, it was confronted with an uproar in its
 user base.
 
 In this post we look at why developers considered the initial behavior a
