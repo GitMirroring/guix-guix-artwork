@@ -1,5 +1,5 @@
 title: The Full-Source Bootstrap: Building from source all the way down
-date: 2023-04-26 18:00
+date: 2023-04-26 16:00
 author: Janneke Nieuwenhuizen, Ludovic Courtès
 tags: Bootstrapping, Reproducible builds, Security
 ---
