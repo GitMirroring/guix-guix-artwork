@@ -66,7 +66,7 @@ $ guix build glib
 
 `glib` produces five `/gnu/store` items, because it's possible for a package to
 produce multiple [outputs](https://guix.gnu.org/manual/en/html_node/Packages-with-Multiple-Outputs.html).
-Each output can be referred to separately, by prefixing a package's name with
+Each output can be referred to separately, by suffixing a package's name with
 `:OUTPUT` where supported.  For example, this
 [`guix install`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-package.html)
 invocation will add `glib`'s `bin` output to your profile:
