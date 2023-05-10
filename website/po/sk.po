@@ -1,15 +1,15 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2021 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
-# Marek Felšöci <marek@felsoci.sk>, 2021, 2022.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2022.
+# Marek Felšöci <marek@felsoci.sk>, 2021, 2022, 2023.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2022, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-01-08 03:18Z\n"
-"PO-Revision-Date: 2022-12-15 23:21+0000\n"
-"Last-Translator: Marek Felšöci <marek@felsoci.sk>\n"
+"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"PO-Revision-Date: 2023-03-17 13:20+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/guix/"
 "website/sk/>\n"
 "Language: sk\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 4.14.2\n"
+"X-Generator: Weblate 4.15.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -27,27 +27,18 @@ msgid "English"
 msgstr "Slovenčina"
 
 #: apps/base/templates/home.scm:20
-#, fuzzy
-#| msgctxt "webpage title"
-#| msgid "GNU's advanced distro and transactional package manager"
 msgctxt "webpage title"
 msgid "GNU Guix transactional package manager and distribution"
-msgstr "Pokročilá GNU distribúcia a transakčný správca balíkov"
+msgstr "Transakčný správca balíkov a distribúcia GNU Guix"
 
 #: apps/base/templates/home.scm:22
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "   Guix is technology that respects the freedom of computer users.\n"
-#| "   You are free to run the system for any purpose, study how it\n"
-#| "   works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "   Guix is technology that respects the freedom of computer users.\n"
 "   You are free to run the system for any purpose, study how it\n"
 "   works, improve it, and share it with the whole world."
 msgstr ""
-"Guix je pokročilá distribúcia operačného systému GNU.\n"
+"Guix je distribúcia operačného systému GNU.\n"
 "   Guix je technológia, ktorá si váži slobodu svojich používateľov.\n"
 "   Systém môžete slobodne používať na akékoľvek účely, zisťovať ako\n"
 "   funguje, zlepšovať ho, a zdieľať ho so zvyškom sveta."
@@ -81,18 +72,13 @@ msgid "Summary"
 msgstr "Súhrn"
 
 #: apps/base/templates/home.scm:44
-#, fuzzy
-#| msgid ""
-#| "<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU "
-#| "operating system</2> developed by the <3>GNU Project</3>—which respects "
-#| "the <4>freedom of computer users</4>. "
 msgid ""
 "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
 "developed by the <3>GNU Project</3>—which respects the <4>freedom of "
 "computer users</4>. "
 msgstr ""
-"<1>Oslobodzujúci.</1> Guix je pokročilá distribúcia <2>operačného systému "
-"GNU</2> vyvíjaného <3>projektom GNU</3>, ktorý si váži <4>slobodu svojich "
+"<1>Oslobodzujúci.</1> Guix je distribúcia <2>operačného systému GNU</2> "
+"vyvíjaného <3>projektom GNU</3>, ktorý si váži <4>slobodu svojich "
 "používateľov</4>. "
 
 #. TRANSLATORS: Package Management, Features and Using the
@@ -131,12 +117,9 @@ msgstr ""
 "Configuration.html</4.2></4>."
 
 #: apps/base/templates/home.scm:106
-#, fuzzy
-#| msgctxt "button"
-#| msgid "DOWNLOAD v<1/>"
 msgctxt "button"
 msgid "DOWNLOAD"
-msgstr "STIAHNUŤ v<1/>"
+msgstr "STIAHNUŤ"
 
 #: apps/base/templates/home.scm:111
 msgctxt "button"
@@ -464,19 +447,13 @@ msgid "About"
 msgstr "O systéme Guix"
 
 #: apps/base/templates/about.scm:19
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "    Guix is technology that respects the freedom of computer users.\n"
-#| "    You are free to run the system for any purpose, study how it\n"
-#| "    works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "    Guix is technology that respects the freedom of computer users.\n"
 "    You are free to run the system for any purpose, study how it\n"
 "    works, improve it, and share it with the whole world."
 msgstr ""
-"Guix je pokročilá distribúcia operačného systému GNU.\n"
+"Guix je distribúcia operačného systému GNU.\n"
 "   Guix je technológia, ktorá si váži slobodu svojich používateľov.\n"
 "   Systém môžete slobodne používať na akékoľvek účely, zisťovať ako\n"
 "   funguje, zlepšovať ho a zdieľať ho so zvyškom sveta."
@@ -505,14 +482,6 @@ msgstr ""
 "            pod záštitou <3>projektu GNU</3>. "
 
 #: apps/base/templates/about.scm:46
-#, fuzzy
-#| msgid ""
-#| "Guix System is an advanced distribution of the <1>GNU operating "
-#| "system</1>.  It uses the <2>Linux-libre</2> kernel, and support for "
-#| "<3>the Hurd</3> is being worked on.  As a GNU distribution, it is "
-#| "committed\n"
-#| "            to respecting and enhancing <4>the freedom of its users</4>.  "
-#| "As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgid ""
 "Guix System is a distribution of the <1>GNU operating system</1>.  It uses "
 "the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being "
@@ -520,9 +489,9 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"Systém Guix je pokročilou distribúciou <1>operačného systému GNU</1>.  "
-"Používa jadro <2>Linux-libre</2> a pracuje sa na podpore <3>Hurd</3>.  Ako "
-"GNU distribúcia sa zaväzuje\n"
+"Systém Guix je distribúcia <1>operačného systému GNU</1>.  Používa jadro "
+"<2>Linux-libre</2> a pracuje sa na podpore <3>Hurd</3>.  Ako GNU distribúcia "
+"sa zaväzuje\n"
 "            vážiť si a rozširovať <4>slobodu svojich používateľov</4>.  Ako "
 "taká sa hlási ku <5>smernici slobodných distribúcií systému GNU</5>."
 
@@ -1053,9 +1022,9 @@ msgid ""
 msgstr ""
 "GNU Guix je široký projekt vyvíjaný\n"
 "           hlavne dobrovoľníkmi z celého sveta. Budeme radi, ak\n"
-"           sa k nám pridáte cez <1>elektronickú konferenciu pre "
-"vývojárov</1> alebo prostredníctvom kanála <2>#guix channel</2> v IRC sieti "
-"Libera Chat. Povedzte, s čím\n"
+"           sa k nám pridáte cez <1>elektronickú konferenciu pre vývojárov</"
+"1> alebo prostredníctvom kanála <2>#guix channel</2> v IRC sieti Libera "
+"Chat. Povedzte, s čím\n"
 "           by ste nám chceli pomôcť a my vám radi ukážeme ako na to. "
 
 #: apps/base/templates/contribute.scm:72
@@ -2064,11 +2033,10 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
-"Od verzie <1/> môžete samostatný systém Guix "
-"<2>nainštalovať<2.1>en</2.1><2.2>System-Installation.html</2.2></2> na "
-"počítače s architektúrou i686, x86_64, ARMv7 alebo AArch64.  Používa jadro "
-"<3>Linux-Libre</3> a spúšťací systém <4>GNU Shepherd</4>. Okrem toho môžete "
-"GNU Guix\n"
+"Od verzie <1/> môžete samostatný systém Guix <2>nainštalovať<2.1>en</2.1><2.2"
+">System-Installation.html</2.2></2> na počítače s architektúrou i686, "
+"x86_64, ARMv7 alebo AArch64.  Používa jadro <3>Linux-Libre</3> a spúšťací "
+"systém <4>GNU Shepherd</4>. Okrem toho môžete GNU Guix\n"
 "          nainštalovať ako podružného správcu balíkov na existujúcu\n"
 "          inštaláciu Linuxového systému."
 

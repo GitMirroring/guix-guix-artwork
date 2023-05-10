@@ -10,13 +10,14 @@
 # Camila Flores Granella <cgranell@redhat.com>, 2022.
 # Arthur Soares <sheoltown@gmail.com>, 2022.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-01-08 03:18Z\n"
-"PO-Revision-Date: 2022-09-30 05:56+0000\n"
-"Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
+"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"PO-Revision-Date: 2023-03-19 08:20+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
 "projects/guix/website/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -24,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.14.1\n"
+"X-Generator: Weblate 4.15.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -42,19 +43,13 @@ msgid "GNU Guix transactional package manager and distribution"
 msgstr "O gerenciador de pacotes transacionais e distro avançados do GNU"
 
 #: apps/base/templates/home.scm:22
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "   Guix is technology that respects the freedom of computer users.\n"
-#| "   You are free to run the system for any purpose, study how it\n"
-#| "   works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "   Guix is technology that respects the freedom of computer users.\n"
 "   You are free to run the system for any purpose, study how it\n"
 "   works, improve it, and share it with the whole world."
 msgstr ""
-"Guix é uma distribuição avançada do sistema operacional GNU.\n"
+"Guix é uma distribuição do sistema operacional GNU.\n"
 "    Guix é uma tecnologia que respeita a liberdade dos usuários de "
 "computador.\n"
 "    Você é livre para executar o sistema para qualquer propósito, estude "
@@ -90,19 +85,14 @@ msgid "Summary"
 msgstr "Resumo"
 
 #: apps/base/templates/home.scm:44
-#, fuzzy
-#| msgid ""
-#| "<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU "
-#| "operating system</2> developed by the <3>GNU Project</3>—which respects "
-#| "the <4>freedom of computer users</4>. "
 msgid ""
 "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
 "developed by the <3>GNU Project</3>—which respects the <4>freedom of "
 "computer users</4>. "
 msgstr ""
-"<1>Libertação.</1> Guix é uma distribuição avançada do <2>sistema "
-"operacional GNU</2> desenvolvido pelo <3>GNU Project</3> —que respeita a "
-"<4>liberdade dos usuários de computador</4>. "
+"<1>Libertação.</1> Guix é uma distribuição do <2>sistema operacional GNU</2> "
+"desenvolvido pelo <3>GNU Project</3> —que respeita a <4>liberdade dos "
+"usuários de computador</4>. "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -140,12 +130,9 @@ msgstr ""
 "Sistema.html</4.2></4>."
 
 #: apps/base/templates/home.scm:106
-#, fuzzy
-#| msgctxt "button"
-#| msgid "DOWNLOAD v<1/>"
 msgctxt "button"
 msgid "DOWNLOAD"
-msgstr "DOWNLOAD v<1/>"
+msgstr "DOWNLOAD"
 
 #: apps/base/templates/home.scm:111
 msgctxt "button"
@@ -297,8 +284,8 @@ msgid ""
 "Made with <1>♥</1> by humans and powered by <2>GNU Guile</2>.  <3>Source "
 "code</3> under the <4>GNU AGPL</4>."
 msgstr ""
-"Feito com <1>♥</1> por humanos e com tecnologia do <2>GNU Guile</2>. "
-"<3>Código-fonte</3> sob a <4>GNU AGPL</4>."
+"Feito com <1>♥</1> por humanos e com tecnologia do <2>GNU Guile</2>. <3"
+">Código-fonte</3> sob a <4>GNU AGPL</4>."
 
 #: apps/base/templates/components.scm:51
 msgid "Your location:"
@@ -474,19 +461,13 @@ msgid "About"
 msgstr "Sobre"
 
 #: apps/base/templates/about.scm:19
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "    Guix is technology that respects the freedom of computer users.\n"
-#| "    You are free to run the system for any purpose, study how it\n"
-#| "    works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "    Guix is technology that respects the freedom of computer users.\n"
 "    You are free to run the system for any purpose, study how it\n"
 "    works, improve it, and share it with the whole world."
 msgstr ""
-"Guix é uma distribuição avançada do sistema operacional GNU.\n"
+"Guix é uma distribuição do sistema operacional GNU.\n"
 "     Guix é uma tecnologia que respeita a liberdade dos usuários de "
 "computador.\n"
 "     Você é livre para executar o sistema para qualquer propósito, estude "
@@ -517,14 +498,6 @@ msgstr ""
 "             guarda-chuva do <3>Projeto GNU</3>. "
 
 #: apps/base/templates/about.scm:46
-#, fuzzy
-#| msgid ""
-#| "Guix System is an advanced distribution of the <1>GNU operating "
-#| "system</1>.  It uses the <2>Linux-libre</2> kernel, and support for "
-#| "<3>the Hurd</3> is being worked on.  As a GNU distribution, it is "
-#| "committed\n"
-#| "            to respecting and enhancing <4>the freedom of its users</4>.  "
-#| "As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgid ""
 "Guix System is a distribution of the <1>GNU operating system</1>.  It uses "
 "the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being "
@@ -532,9 +505,9 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"Sistema Guix é uma distribuição avançada do <1>sistema operacional GNU</1>. "
-"Ele usa o kernel <2>Linux-libre </2> e o suporte para o <3>Hurd</3> está "
-"sendo trabalhado. Como uma distribuição GNU, está comprometida\n"
+"Sistema Guix é uma distribuição do <1>sistema operacional GNU</1>. Ele usa o "
+"kernel <2>Linux-libre </2> e o suporte para o <3>Hurd</3> está sendo "
+"trabalhado. Como uma distribuição GNU, está comprometida\n"
 "             respeitar e aumentar <4>a liberdade de seus usuários</4>. Como "
 "tal, ele segue as <5>Diretrizes de Distribuição do Sistema Livre GNU</5>."
 
@@ -552,16 +525,16 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix fornece <1>recursos de gerenciamento de pacotes de última geração "
-"<1.1>pt_BR</1.1><1.2>Caracteristicas.html</1.2></1>como atualizações "
+"GNU Guix fornece <1>recursos de gerenciamento de pacotes de última geração <1"
+".1>pt_BR</1.1><1.2>Caracteristicas.html</1.2></1>como atualizações "
 "transacionais e reversões, reproduzíveis\n"
 "             ambientes de construção, gerenciamento de pacotes sem "
 "privilégios e\n"
 "             perfis por usuário. Ele usa mecanismos de baixo nível do "
-"gerenciador de pacotes <2>Nix</2>, mas os pacotes são "
-"<3>definidos<3.1>pt_BR</3.1><3.2>Definindo-Pacotes.html</3.2></3>como "
-"módulos nativos do <4>Guile</4>, usando extensões para a linguagem "
-"<5>Scheme</5> - o que o torna perfeitamente hackeável."
+"gerenciador de pacotes <2>Nix</2>, mas os pacotes são <3>definidos<3."
+"1>pt_BR</3.1><3.2>Definindo-Pacotes.html</3.2></3>como módulos nativos do "
+"<4>Guile</4>, usando extensões para a linguagem <5>Scheme</5> - o que o "
+"torna perfeitamente hackeável."
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -616,8 +589,8 @@ msgstr ""
 "          de acordo com os termos da <1>GNU General Public License</1> "
 "conforme publicado pela Free Software Foundation; pode ser utilizada como "
 "referência a\n"
-"          versão 3 da Licença, ou (conforme preferir) qualquer outra "
-"versão \n"
+"          versão 3 da Licença, ou (conforme preferir) qualquer outra versão "
+"\n"
 "          posterior. "
 
 #: apps/base/data.scm:24
@@ -659,8 +632,8 @@ msgid ""
 "though we also accept other languages."
 msgstr ""
 "Inscreva-se na lista de email \"Help\" para obter suporte \n"
-"da comunidade do GNU Guix via email. É possível enviar mensagens em "
-"inglês, \n"
+"da comunidade do GNU Guix via email. É possível enviar mensagens em inglês, "
+"\n"
 "porém também aceitamos outros idiomas."
 
 #: apps/base/data.scm:54
@@ -1405,16 +1378,12 @@ msgid "Project repository"
 msgstr "Repositório do projeto"
 
 #: apps/base/templates/cuirass.scm:86
-#, fuzzy
-#| msgid ""
-#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
-#| "cuirass.git</1>."
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
 msgstr ""
-"Código fonte do Cuirass é hospedado em <1>git://git.sv.gnu.org/guix/guix-"
-"cuirass.git</1>."
+"Código fonte do Cuirass é hospedado em <1>https://git.sv.gnu.org/git/guix/"
+"guix-cuirass.git</1>."
 
 #: apps/base/templates/donate.scm:17
 msgctxt "webpage title"

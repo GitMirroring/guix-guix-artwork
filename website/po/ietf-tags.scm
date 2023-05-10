@@ -7,12 +7,14 @@
 ;;; be used for the Azerbaijani language (not az-Latn) and zh-CN would
 ;;; be used for mainland Chinese (not zh-Hans-CN).
 (("en_US" . "en")
+ ("cs_CZ" . "cs")
  ("de_DE" . "de")
  ("eo" . "eo")
  ("es_ES" . "es")
  ("fr_FR" . "fr")
  ("ja_JP" . "ja")
  ("ko_KR" . "ko")
+ ("lt_LT" . "lt")
  ("nb_NO" . "nb-NO")
  ("pt_BR" . "pt-BR")
  ("ru_RU" . "ru")

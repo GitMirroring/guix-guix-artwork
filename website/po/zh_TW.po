@@ -2,13 +2,14 @@
 # Copyright (C) YEAR the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
 # Whired Planck <fungdaat31@outlook.com>, 2021.
-# Ray Sun <raysun96.ray@gmail.com>, 2022.
+# Ray Sun <raysun96.ray@gmail.com>, 2022, 2023.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210527\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-01-08 03:18Z\n"
-"PO-Revision-Date: 2022-06-23 03:18+0000\n"
+"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"PO-Revision-Date: 2023-05-09 17:21+0000\n"
 "Last-Translator: Ray Sun <raysun96.ray@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_Hant/>\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.13\n"
+"X-Generator: Weblate 4.15.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -35,19 +36,13 @@ msgid "GNU Guix transactional package manager and distribution"
 msgstr "GNU 的高階發行版和事務性包管理器"
 
 #: apps/base/templates/home.scm:22
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "   Guix is technology that respects the freedom of computer users.\n"
-#| "   You are free to run the system for any purpose, study how it\n"
-#| "   works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "   Guix is technology that respects the freedom of computer users.\n"
 "   You are free to run the system for any purpose, study how it\n"
 "   works, improve it, and share it with the whole world."
 msgstr ""
-"Guix 是 GNU 作業系統的一個高階發行版。\n"
+"Guix 是 GNU 作業系統的一個發行版。\n"
 " Guix 尊重計算機使用者的自由。\n"
 " 您可以為任何目的自由地執行這個系統，研究它\n"
 " 怎樣工作、改進它，並和全世界分享。"
@@ -80,18 +75,13 @@ msgid "Summary"
 msgstr "概要"
 
 #: apps/base/templates/home.scm:44
-#, fuzzy
-#| msgid ""
-#| "<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU "
-#| "operating system</2> developed by the <3>GNU Project</3>—which respects "
-#| "the <4>freedom of computer users</4>. "
 msgid ""
 "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
 "developed by the <3>GNU Project</3>—which respects the <4>freedom of "
 "computer users</4>. "
 msgstr ""
-"<1>自由。</1>Guix 是 <3>GNU 專案</3>開發的 <2>GNU 作業系統</2>發行版，它尊重"
-"<4>計算機使用者的自由</4>。 "
+"<1>自由。</1>Guix 是 <3>GNU 專案</3>開發的 <2>GNU "
+"作業系統</2>發行版，它尊重<4>電腦使用者的自由</4>。 "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -126,12 +116,9 @@ msgstr ""
 "Pei-Zhi-.html</4.2></4>。"
 
 #: apps/base/templates/home.scm:106
-#, fuzzy
-#| msgctxt "button"
-#| msgid "DOWNLOAD v<1/>"
 msgctxt "button"
 msgid "DOWNLOAD"
-msgstr "下載 <1/> 版本"
+msgstr "下載"
 
 #: apps/base/templates/home.scm:111
 msgctxt "button"
@@ -221,8 +208,9 @@ msgid ""
 "can use it as a package manager on top of any GNU/Linux distribution. This "
 "way, you can benefit from all its conveniences."
 msgstr ""
-"如果不想把 GNU Guix 作為獨立的 GNU/Linux 發行版使用，您仍然可以把它當作其它任"
-"意 GNU/Linux 發行版之上的包管理器。這樣，您仍可以享受它的全部便利。"
+"如果不想把 GNU Guix 作為獨立的 GNU/Linux 發行版使用，"
+"您仍然可以把它當作其它任意 GNU/Linux "
+"發行版之上的包管理器。這樣，您仍可以享受它的全部便利。"
 
 #: apps/base/templates/home.scm:229
 msgid ""
@@ -454,19 +442,13 @@ msgid "About"
 msgstr "關於"
 
 #: apps/base/templates/about.scm:19
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "    Guix is technology that respects the freedom of computer users.\n"
-#| "    You are free to run the system for any purpose, study how it\n"
-#| "    works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "    Guix is technology that respects the freedom of computer users.\n"
 "    You are free to run the system for any purpose, study how it\n"
 "    works, improve it, and share it with the whole world."
 msgstr ""
-"Guix 是 GNU 作業系統的一個高階發行版。\n"
+"Guix 是 GNU 作業系統的一個發行版。\n"
 " Guix 尊重計算機使用者的自由。\n"
 " 您可以自由地為任何目的執行這個系統，研究它怎樣工作，\n"
 " 改進它，並和全世界分享。"
@@ -494,14 +476,6 @@ msgstr ""
 " 它是 <3>GNU 專案</3>的一部分。 "
 
 #: apps/base/templates/about.scm:46
-#, fuzzy
-#| msgid ""
-#| "Guix System is an advanced distribution of the <1>GNU operating "
-#| "system</1>.  It uses the <2>Linux-libre</2> kernel, and support for "
-#| "<3>the Hurd</3> is being worked on.  As a GNU distribution, it is "
-#| "committed\n"
-#| "            to respecting and enhancing <4>the freedom of its users</4>.  "
-#| "As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgid ""
 "Guix System is a distribution of the <1>GNU operating system</1>.  It uses "
 "the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being "
@@ -509,7 +483,7 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"Guix 系統是 <1>GNU 作業系統</1>的一個高階發行版。 它使用 <2>Linux-libre</2> "
+"Guix 系統是 <1>GNU 作業系統</1>的一個發行版。 它使用 <2>Linux-libre</2> "
 "核心，對 <3>Hurd 核心</3>的支援也在開發中。\n"
 "作為一個 GNU 發行版，它致力於尊重和保護<4>使用者的自由</4>。 因此，它遵守 "
 "<5>GNU 自由作業系統發行版準則</5>。"
@@ -528,13 +502,13 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix 提供<1>最先進的軟體包管理功能<1.1>zh-cn</1.1><1.2>Gong-Neng-."
-"html</1.2></1>，例如事務性的升級和回滾、可再現的\n"
+"GNU Guix 提供<1>最先進的軟體包管理功能<1.1>zh-cn</1.1><1.2>Gong-Neng-.html</1"
+".2></1>，例如事務性的升級和回滾、可再現的\n"
 " 構建環境、無特權的包管理和\n"
-" 每個使用者獨立的配置檔案。 它使用了 <2>Nix</2> 包管理器的底層機制，但軟體包"
-"是用擴充套件的 <5>Scheme</5> 語言和原生的 <4>Guile</4> 模組<3>定義<3.1>zh-"
-"cn</3.1><3.2>Ding-Yi-Ruan-Jian-Bao-.html</3.2></3>的，因此提供了充足的折騰空"
-"間。"
+" 每個使用者獨立的配置檔案。 它使用了 <2>Nix</2> 包管理器的底層機制，"
+"但軟體包是用擴充套件的 <5>Scheme</5> 語言和原生的 <4>Guile</4> 模組<3>定義<3."
+"1>zh-cn</3.1><3.2>Ding-Yi-Ruan-Jian-Bao-.html</3."
+"2></3>的，因此提供了充足的折騰空間。"
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -560,20 +534,14 @@ msgid "Maintainers"
 msgstr "維護者"
 
 #: apps/base/templates/about.scm:108
-#, fuzzy
-#| msgid ""
-#| "Guix is currently maintained by Ludovic Courtès, Marius Bakke, Maxim\n"
-#| "Cournoyer, Tobias Geerinckx-Rice and Mathieu Othacehe.  Please use the "
-#| "<1>mailing lists</1> for contact.  For sensitive issues, you can reach "
-#| "them using the <2/> private alias."
 msgid ""
 "Guix is currently maintained by Efraim Flashner, Mathieu Othacehe, Maxim "
 "Cournoyer and Tobias Geerinckx-Rice.  Please use the <1>mailing lists</1> "
 "for contact.  For sensitive issues, you can reach them using the <2/> "
 "private alias."
 msgstr ""
-"Guix 現由 Ludovic Courtès、Marius Bakke、Maxim Cournoyer、Tobias Geerinckx-"
-"Rice 及 Mathieu Othacehe 等人維護。\n"
+"Guix 現由Efraim Flashner、Mathieu Othacehe、Maxim Cournoyer及Tobias "
+"Geerinckx-Rice  等人維護。\n"
 "請用<1>郵件列表</1>聯絡我們。 對於敏感問題，可以使用私密地址 <2/> 聯絡我們。"
 
 #: apps/base/templates/about.scm:116
@@ -688,8 +656,7 @@ msgstr "「Science」郵件列表"
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
-msgstr ""
-"應用討論 GNU Guix 在科學領域的應用：可再現的研究、高效能計算（HPC）等。"
+msgstr "應用討論 GNU Guix 在科學領域的應用：可再現的研究、高效能計算（HPC）等。"
 
 #: apps/base/data.scm:175
 msgid "Commits Mailing List"
@@ -794,10 +761,8 @@ msgstr ""
 "您也可以透過執行 <1>info guix</1> 來查詢更多關於 Guix 的資訊。"
 
 #: apps/base/templates/help.scm:55
-#, fuzzy
-#| msgid "Read stable manual"
 msgid "Read manual <1/>"
-msgstr "閱讀穩定版使用者手冊"
+msgstr "閱讀使用者手冊<1/>"
 
 #: apps/base/templates/help.scm:67
 msgid "Get Guix reference card"
@@ -978,8 +943,8 @@ msgid ""
 "           from <1>https://contributor-covenant.org/</1>.  You can find the "
 "full pledge in the <2>CODE-OF-CONDUCT</2> file."
 msgstr ""
-"我們希望提供一個溫馨、友好且沒有騷擾的環境，這樣任何人都可以盡己所能做出貢"
-"獻。\n"
+"我們希望提供一個溫馨、友好且沒有騷擾的環境，這樣任何人都可以盡己所能做出貢獻"
+"。\n"
 "為此，我們的專案使用了「貢獻者契約」，改編自 <1>https://contributor-covenant."
 "org/</1>。\n"
 "您可以從《<2>行為準則</2>》中找到契約全文。"
@@ -1347,15 +1312,11 @@ msgid "Project repository"
 msgstr "專案倉庫"
 
 #: apps/base/templates/cuirass.scm:86
-#, fuzzy
-#| msgid ""
-#| "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-"
-#| "cuirass.git</1>."
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
-msgstr ""
-"Cuirass 的原始碼託管於<1>git://git.sv.gnu.org/guix/guix-cuirass.git</1>。"
+msgstr "Cuirass 的原始碼託管於<1>https://git.sv.gnu.org/git/guix/guix-cuirass."
+"git</1>。"
 
 #: apps/base/templates/donate.scm:17
 msgctxt "webpage title"
@@ -1477,40 +1438,23 @@ msgid "<1>machine</1><2>system</2><3>donors</3>"
 msgstr "<1>機器</1><2>系統</2><3>捐贈者</3>"
 
 #: apps/base/templates/donate.scm:118
-#, fuzzy
-#| msgid ""
-#| "<1>berlin.guixsd.org</1><2>build farm with 25 build nodes for x86_64-"
-#| "linux and\n"
-#| "i686-linux, and dedicated storage</2><3><3.1>Max Delbrück Center for "
-#| "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgid ""
 "<1>berlin.guix.gnu.org</1><2>build farm with 25 build nodes for x86_64-linux "
 "and\n"
 "i686-linux, and dedicated storage</2><3><3.1>Max Delbrück Center for "
 "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgstr ""
-"<1>berlin.guixsd.org</1><2>有 25 個 x86_64-linux 和 i686-linux 構建節點，\n"
-"並有專用儲存設施的構建叢集</2><3><3.1>Max Delbrück 分子醫學中心</3.1>（硬體和"
-"託管）</3>"
+"<1>berlin.guix.gnu.org</1><2>有 25 個 x86_64-linux 和 i686-linux 構建節點，\n"
+"並有專用儲存設施的構建叢集</2><3><3.1>Max Delbrück 分子醫學中心</3."
+"1>（硬體和託管）</3>"
 
 #: apps/base/templates/donate.scm:130
-#, fuzzy
-#| msgid ""
-#| "<1>overdrive1.guixsd.org</1><2>aarch64-linux</2><3><3.1>ARM "
-#| "Holdings</3.1></3>"
 msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
-msgstr ""
-"<1>overdrive1.guixsd.org</1><2>aarch64-linux</2><3><3.1>ARM 公司託管"
-"</3.1></3>"
+msgstr "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM 公司託管</3.1></3>"
 
 #: apps/base/templates/donate.scm:140
-#, fuzzy
-#| msgid ""
-#| "<1>bayfront.guixsd.org</1><2>new build farm front-end "
-#| "(WIP)</2><3>Igalia</3>"
 msgid "<1>bayfront</1><2>new build farm front-end (WIP)</2><3>Igalia</3>"
-msgstr ""
-"<1>bayfront.guixsd.org</1><2>新構建叢集的前端（正在建設中）</2><3>Igalia</3>"
+msgstr "<1>bayfront</1><2>新構建叢集的前端（正在建設中）</2><3>Igalia</3>"
 
 #: apps/base/templates/donate.scm:152
 msgid ""
@@ -1561,12 +1505,6 @@ msgstr ""
 "Ltd）</3.1.1>（硬體）</3.1><3.2>Andreas Enge（託管）</3.2></3>"
 
 #: apps/base/templates/donate.scm:224
-#, fuzzy
-#| msgid ""
-#| "Other organizations and individuals helped Guix with hardware and\n"
-#| "hosting in the past and we thank them: <1>Free Software Foundation</1>, "
-#| "<2>GNU España</2>, <3>FSF France</3>, <4>Free Secure Network Systems "
-#| "Group</4> at the <5>Technische Universität München</5>."
 msgid ""
 "Other organizations and individuals helped Guix with hardware and\n"
 "hosting in the past and we thank them: <1>Free Software Foundation</1>, GNU "
@@ -1574,8 +1512,8 @@ msgid ""
 "<3>Technische Universität München</3>."
 msgstr ""
 "感謝其他在過去為 Guix 提供過硬體和託管服務的組織和個人：\n"
-"<1>自由軟體基金會</1>，<2>GNU 西班牙 </2>，<3>法國自由軟體基金會</3>，<5>慕尼"
-"黑工業大學</5>的<4>自由安全網路系統小組</4>。"
+"<1>自由軟體基金會</1>，GNU 西班牙，<2>法國自由軟體基金會</2>，<3>慕尼黑工業大"
+"學</3>的自由安全網路系統小組。"
 
 #: apps/base/templates/graphics.scm:16
 msgctxt "webpage title"
@@ -1631,8 +1569,8 @@ msgid ""
 "          (a.k.a. sirgazil).  They are available under the following\n"
 "          terms:"
 msgstr ""
-"GNU Guix 和 GuixSD 的圖示是由 Luis Felipe López Acevedo（即 sirgazil）設計"
-"的。\n"
+"GNU Guix 和 GuixSD 的圖示是由 Luis Felipe López Acevedo（即 "
+"sirgazil）設計的。\n"
 " 它們以如下條款授權釋出："
 
 #: apps/base/templates/graphics.scm:65
@@ -1770,18 +1708,12 @@ msgid "Ludovic Courtès (until version 1.2.0)"
 msgstr "Ludovic Courtès、Ricardo Wurmus"
 
 #: apps/base/templates/security.scm:73
-#, fuzzy
-#| msgid ""
-#| "Releases of Guix are signed using the OpenPGP key with the fingerprint <1/"
-#| ">.  Users should <2>verify<2.1>en</2.1><2.2>Binary-Installation."
-#| "html</2.2></2> their downloads before extracting or running them."
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"Guix釋出的版本使用這個OpenPGP私鑰簽名：<1/>。使用者應該在解壓和執行之前<2>驗"
-"證<2.1>zh-cn</2.1><2.2>Er-Jin-Zhi-WenJian-An-Zhuang-.html</2.2></2>壓縮包的籤"
-"名。"
+"使用者應該在解壓和執行之前<1>驗證<1.1>zh-cn</1.1><1.2>Er-Jin-Zhi-WenJian-An-"
+"Zhuang-.html</1.2></1>壓縮包的籤名。"
 
 #: apps/base/templates/security.scm:81
 msgid "Security updates"
@@ -1806,8 +1738,7 @@ msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
 "receives security fixes."
-msgstr ""
-"Guix使用“滾動發行”模式。所有的安全更新都直接推到主分支上。我們沒有隻接受安全"
+msgstr "Guix使用“滾動發行”模式。所有的安全更新都直接推到主分支上。我們沒有隻接受安全"
 "更新的“穩定”分支。"
 
 #: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
@@ -2274,10 +2205,8 @@ msgid "It seems your browser can't read this video."
 msgstr ""
 
 #: apps/media/templates/video.scm:76
-#, fuzzy
-#| msgid "Download video: "
 msgid "Download video"
-msgstr "下載影片："
+msgstr "下載影片"
 
 #. TRANSLATORS: <1/> is a date, <2/> is a list of authors.
 #: apps/media/templates/video.scm:87
@@ -2292,8 +2221,6 @@ msgid "Videos"
 msgstr "影片"
 
 #: apps/media/templates/video-list.scm:29
-#, fuzzy
-#| msgid "Video about GNU Guix."
 msgid "Videos about GNU Guix."
 msgstr "關於 GNU Guix 的影片。"
 

@@ -1,5 +1,6 @@
 # Translation with sexp-xgettext requires the full LL_CC locale name
 # to be specified.
+cs_CZ
 de_DE
 en_US
 eo
@@ -7,6 +8,7 @@ es_ES
 fr_FR
 ja_JP
 ko_KR
+lt_LT
 nb_NO
 pt_BR
 ru_RU
