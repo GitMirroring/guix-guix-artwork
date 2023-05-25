@@ -309,6 +309,12 @@ label[for=all-dropdowns-hidden] {
     font-weight: bold;
     font-style: normal;
 }
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../fonts/FiraSans-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
 
 /* In title and node titles, use Fira Sans as it is more pleasant and
    more compact than Helvetica.  */
