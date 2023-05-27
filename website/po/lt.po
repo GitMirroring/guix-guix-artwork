@@ -1,15 +1,15 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
-# Tautvydas Žukauskas <tautzuk@tutanota.com>, 2022.
+# Tautvydas Žukauskas <tautzuk@tutanota.com>, 2022, 2023.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220914\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2023-03-15 18:17Z\n"
-"PO-Revision-Date: 2023-03-19 08:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"PO-Revision-Date: 2023-05-15 17:18+0000\n"
+"Last-Translator: Tautvydas Žukauskas <tautzuk@tutanota.com>\n"
 "Language-Team: Lithuanian <https://translate.fedoraproject.org/projects/guix/"
 "website/lt/>\n"
 "Language: lt\n"
@@ -28,27 +28,18 @@ msgid "English"
 msgstr "Lietuvių"
 
 #: apps/base/templates/home.scm:20
-#, fuzzy
-#| msgctxt "webpage title"
-#| msgid "GNU's advanced distro and transactional package manager"
 msgctxt "webpage title"
 msgid "GNU Guix transactional package manager and distribution"
-msgstr "Pažangi GNU distribucija ir transakcinė paketų tvarkyklė"
+msgstr "GNU Guix distribucija ir transakcinė paketų tvarkyklė"
 
 #: apps/base/templates/home.scm:22
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "   Guix is technology that respects the freedom of computer users.\n"
-#| "   You are free to run the system for any purpose, study how it\n"
-#| "   works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "   Guix is technology that respects the freedom of computer users.\n"
 "   You are free to run the system for any purpose, study how it\n"
 "   works, improve it, and share it with the whole world."
 msgstr ""
-"Guix yra pažangi GNU operacinės sistemos distribucija.\n"
+"Guix yra GNU operacinės sistemos distribucija.\n"
 "   Guix yra kompiuterių naudotojų laisvę gerbianti technologija.\n"
 "   Galite laisvai naudoti sistemą bet kokiam tikslui, studijuoti\n"
 "   kaip ji veikia, tobulinti ją, ir dalintis ja su visu pasauliu."
@@ -82,19 +73,13 @@ msgid "Summary"
 msgstr "Santrauka"
 
 #: apps/base/templates/home.scm:44
-#, fuzzy
-#| msgid ""
-#| "<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU "
-#| "operating system</2> developed by the <3>GNU Project</3>—which respects "
-#| "the <4>freedom of computer users</4>. "
 msgid ""
 "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
 "developed by the <3>GNU Project</3>—which respects the <4>freedom of "
 "computer users</4>. "
 msgstr ""
-"<1>Išlaisvinanti.</1> Guix yra pažangi <2>GNU operacinės sistemos</2> "
-"distribucija, sukurta <3>GNU Projekto</3>—kuri gerbia <4>kompiuterių "
-"naudotojų laisvę</4>. "
+"<1>Išlaisvinanti.</1> Guix yra <2>GNU operacinės sistemos</2> distribucija, "
+"sukurta <3>GNU Projekto</3>—kuri gerbia <4>kompiuterių naudotojų laisvę</4>. "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -131,12 +116,9 @@ msgstr ""
 "html</4.2></4>."
 
 #: apps/base/templates/home.scm:106
-#, fuzzy
-#| msgctxt "button"
-#| msgid "DOWNLOAD v<1/>"
 msgctxt "button"
 msgid "DOWNLOAD"
-msgstr "ATSISIŲSTI v<1/>"
+msgstr "ATSISIŲSTI"
 
 #: apps/base/templates/home.scm:111
 msgctxt "button"
@@ -464,19 +446,13 @@ msgid "About"
 msgstr "Apie"
 
 #: apps/base/templates/about.scm:19
-#, fuzzy
-#| msgid ""
-#| "Guix is an advanced distribution of the GNU operating system.\n"
-#| "    Guix is technology that respects the freedom of computer users.\n"
-#| "    You are free to run the system for any purpose, study how it\n"
-#| "    works, improve it, and share it with the whole world."
 msgid ""
 "Guix is a distribution of the GNU operating system.\n"
 "    Guix is technology that respects the freedom of computer users.\n"
 "    You are free to run the system for any purpose, study how it\n"
 "    works, improve it, and share it with the whole world."
 msgstr ""
-"Guix yra pažangi GNU operacinės sistemos distribucija.\n"
+"Guix yra GNU operacinės sistemos distribucija.\n"
 "   Guix yra kompiuterių naudotojų laisvę gerbianti technologija.\n"
 "   Galite laisvai naudoti sistemą bet kokiam tikslui, studijuoti\n"
 "   kaip ji veikia, tobulinti ją, ir dalintis ja su visu pasauliu."
@@ -505,14 +481,6 @@ msgstr ""
 "             <3>GNU Projekto</3> skėčiu. "
 
 #: apps/base/templates/about.scm:46
-#, fuzzy
-#| msgid ""
-#| "Guix System is an advanced distribution of the <1>GNU operating "
-#| "system</1>.  It uses the <2>Linux-libre</2> kernel, and support for "
-#| "<3>the Hurd</3> is being worked on.  As a GNU distribution, it is "
-#| "committed\n"
-#| "            to respecting and enhancing <4>the freedom of its users</4>.  "
-#| "As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgid ""
 "Guix System is a distribution of the <1>GNU operating system</1>.  It uses "
 "the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being "
@@ -520,8 +488,8 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"\"Guix System\" yra pažangi <1>GNU operacinės sistemos</1> distribucija.  Ji "
-"naudoja <2>Linux-libre</2> branduolį, bei yra dirbama dėl <3>the Hurd</3> "
+"\"Guix System\" yra <1>GNU operacinės sistemos</1> distribucija.  Ji naudoja "
+"<2>Linux-libre</2> branduolį, bei yra dirbama dėl <3>the Hurd</3> "
 "palaikymo.  Kaip GNU distribucija, ji yra įsipareigojusi\n"
 "            gerbti ir didinti <4>savo naudotojų laisvę</4>.  Taigi ji "
 "laikosi <5>GNU Free System Distribution Guidelines</5>."
@@ -1934,6 +1902,11 @@ msgid ""
 "License</2> (version 1.3 or later, with no Invariant Sections, no\n"
 "Front-Cover Texts, and no Back-Cover Texts)."
 msgstr ""
+"Jei nenurodyta kitaip, tinklaraščio įrašai šioje svetainėje yra\n"
+"autorių teisių saugomi atitinkami jų autoriai ir paskelbti pagal sąlygas\n"
+"<1>CC-BY-SA 4.0</1> ir <2>GNU nemokamos dokumentacijos licencijos</2> (1.3 "
+"ar naujesnės versijos, be nekintamų sekcijų, ne\n"
+"Priekinio viršelio tekstai ir jokių galinių viršelių tekstų)."
 
 #: apps/blog/templates/tag.scm:28
 msgid "Blog posts about <1/> on GNU Guix."

@@ -6,13 +6,14 @@
 # MY NAME <wonasal634@iconzap.com>, 2022.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# solymr f <onurfidangul@gmail.com>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210124\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2023-03-15 18:17Z\n"
-"PO-Revision-Date: 2023-03-19 08:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"PO-Revision-Date: 2023-05-17 15:20+0000\n"
+"Last-Translator: solymr f <onurfidangul@gmail.com>\n"
 "Language-Team: Turkish <https://translate.fedoraproject.org/projects/guix/"
 "website/tr/>\n"
 "Language: tr\n"
@@ -30,12 +31,9 @@ msgid "English"
 msgstr "Türkçe"
 
 #: apps/base/templates/home.scm:20
-#, fuzzy
-#| msgctxt "webpage title"
-#| msgid "GNU's advanced distro and transactional package manager"
 msgctxt "webpage title"
 msgid "GNU Guix transactional package manager and distribution"
-msgstr "GNU'nun gelişmiş dağıtımı ve etkileşimsel paket yöneticisi"
+msgstr "GNU'nun gelişmiş dağıtım ve etkileşimsel paket yöneticisi"
 
 #: apps/base/templates/home.scm:22
 msgid ""
