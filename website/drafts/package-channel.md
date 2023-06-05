@@ -575,7 +575,7 @@ With a couple of files, we get support for:
   - development environments (`guix shell`);
   - pristine test builds, including for package variants and for
     cross-compilation (`guix build`);
-  - continuous integration;
+  - continuous integration (with Cuirass or with some other tool);
   - continuous delivery to users (*via* the channel and with pre-built
     binaries);
   - generation of derivative build artifacts such as Docker images or
