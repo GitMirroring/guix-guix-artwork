@@ -2,7 +2,7 @@ title: From development environments to continuous integration—the ultimate gu
 alttitle: Continuous integration, continuous delivery, and development environments, all at once
 author: Ludovic Courtès
 tags: Software development, Continuous integration, Cuirass
-date: 2023-06-02 15:00:00
+date: 2023-06-05 16:30:00
 ---
 
 Guix is a handy tool for developers; [`guix
