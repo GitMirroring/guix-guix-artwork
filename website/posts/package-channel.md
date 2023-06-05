@@ -402,7 +402,7 @@ integration](https://en.wikipedia.org/wiki/Continuous_integration) (CI).
 There are several ways to do that.
 
 You can use one of the mainstream continuous integration tools, such as
-GitLab-CI.  To do that, you need to make sure you run jobs	n a Docker
+GitLab-CI.  To do that, you need to make sure you run jobs in a Docker
 image or virtual machine that has Guix installed.  If we were to do that
 in the case of Guile, we’d have a job that runs a shell command like
 this one:
