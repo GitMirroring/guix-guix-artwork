@@ -1,5 +1,6 @@
 ;;; GNU Guix web site
 ;;; Copyright © 2016, 2017, 2020, 2021 Ludovic Courtès <ludo@gnu.org>
+;;; Copyright © 2023 Florian Pelz <pelzflorian@pelzflorian.de>
 ;;;
 ;;; This file is part of the GNU Guix web site.
 ;;;
@@ -54,9 +55,12 @@
 
    POST (<post>)
      A post object as defined in (haunt post) module."
+  ;; Note: End the path with a slash so 'localized-root-path' down the road
+  ;; prepends the language tag.
   (url-path-join "blog"
 		 (date->string (post-date post) "~Y")
-		 (post-slug post)))
+                 (post-slug post)
+                 ""))
 
 
 (define (posts/latest posts n)
