@@ -1,4 +1,5 @@
 ;;; GNU Guix web site
+;;; Copyright © 2023 Florian Pelz <pelzflorian@pelzflorian.de>
 ;;; Initially written by sirgazil who waives all
 ;;; copyright interest on this file.
 
@@ -27,13 +28,15 @@
   `(a
     (@ (class "item-preview")
        (href ,(guix-url (url-path-join (post-url-path post) ""))))
-    (h3 ,(post-ref post 'title))
+    (h3
+     (@ (lang "en"))
+     ,(post-ref post 'title))
     (p
      (@ (class "item-date"))
      ,(date->string (post-date post) (C_ "SRFI-19 date->string format"
                                          "~B ~e, ~Y")))
     (p
-     (@ (class "item-summary"))
+     (@ (class "item-summary") (lang "en"))
      ,(string-summarize (sxml->string* (post-sxml post)) 30)
      ,(C_ "blog post summary ellipsis" "…"))))
 
