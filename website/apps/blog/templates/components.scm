@@ -27,7 +27,7 @@
      A post object (see Haunt's manual for more information)."
   `(a
     (@ (class "item-preview")
-       (href ,(guix-url (url-path-join (post-url-path post) ""))))
+       (href ,(guix-url (post-url-path post))))
     (h3
      (@ (lang "en"))
      ,(post-ref post 'title))
