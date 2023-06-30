@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220709\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
 "PO-Revision-Date: 2023-03-19 08:20+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Norwegian Bokmål <https://translate.fedoraproject.org/"
@@ -271,8 +271,8 @@ msgid ""
 "Made with <1>♥</1> by humans and powered by <2>GNU Guile</2>.  <3>Source "
 "code</3> under the <4>GNU AGPL</4>."
 msgstr ""
-"Lagd med <1>♥</1> av mennesker og drevet av <2>GNU Guile</2>.  <3>Kildekode</"
-"3> under lisensen <4>GNU AGPL</4>."
+"Lagd med <1>♥</1> av mennesker og drevet av <2>GNU Guile</2>.  "
+"<3>Kildekode</3> under lisensen <4>GNU AGPL</4>."
 
 #: apps/base/templates/components.scm:51
 msgid "Your location:"
@@ -380,8 +380,8 @@ msgid "Packages"
 msgstr "Pakker"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -430,15 +430,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "Grafikk"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "Oversett"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " (Side <1/> av <2/>)"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Side <1/> av <2/>. Gå til en annen side: "
 
@@ -510,13 +510,14 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix tilbyr <1>toppmoderne pakkebehandlingsfunksjoner<1.1>en</1.1><1."
-"2>Features.html</1.2></1> som transaksjonelle oppgraderinger og "
-"tilbakerulling, reproduserbare byggemiljø, uprivilegert pakkebehandling, og "
-"separate profiler for hver bruker. Guix bruker lavnivå mekanismer fra "
-"pakkebehandleren <2>Nix</2>, men pakker er<3>definert<3.1>en</3.1><3.2"
-">Defining-Packages.html</3.2></3> som native <4>Guile</4>-moduler, med "
-"utvidelser til <5>Scheme</5>-språket—som gjør Guix herlig hackbart."
+"GNU Guix tilbyr <1>toppmoderne "
+"pakkebehandlingsfunksjoner<1.1>en</1.1><1.2>Features.html</1.2></1> som "
+"transaksjonelle oppgraderinger og tilbakerulling, reproduserbare byggemiljø, "
+"uprivilegert pakkebehandling, og separate profiler for hver bruker. Guix "
+"bruker lavnivå mekanismer fra pakkebehandleren <2>Nix</2>, men pakker "
+"er<3>definert<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> som native "
+"<4>Guile</4>-moduler, med utvidelser til <5>Scheme</5>-språket—som gjør Guix "
+"herlig hackbart."
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -538,7 +539,7 @@ msgstr ""
 "til hele <3>init-systemet</3>, og til "
 "<4>systemtjenester<4.1>en</4.1><4.2>Defining-Services.html</4.2></4>."
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "Vedlikeholdere"
 
@@ -600,7 +601,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "Hjelp Epostliste"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -609,16 +610,11 @@ msgstr ""
 "Abonner på Hjelp-epostlisten for å få støtte fra GNU Guix-miljøet via epost. "
 "Du kan sende meldinger på engelsk, men andre språk er også godtatt."
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "en"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "Bugrapporter"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -627,11 +623,11 @@ msgstr ""
 "Hvis du fant en bug i Guix, se om bugen allerede finnes i <1>bug-"
 "databasen</1>. Hvis ikke, vennligst <2>rapporter den.</2>"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "Utvikling Epostliste"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -639,11 +635,11 @@ msgstr ""
 "Diskusjon om utvikling av GNU Guix. <1> Inntil Juli 2013</1> så fylte listen "
 "bug-Guix den rollen. "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "Patcher Epostliste"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -659,11 +655,11 @@ msgstr ""
 "informasjon om hvordan å sende en patch. <4>Inntil Februar 2017</4> så fylte "
 "listen guix-devel den rollen."
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "Vitenskap Epostliste"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
@@ -671,19 +667,19 @@ msgstr ""
 "Diskusjon om bruk av GNU Guix i forskningsøyemed: reproduserbar forskning, "
 "høy-ytelse databehandling (HPC), og mer."
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "Commits Epostliste"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "Meldinger om commits i <1>Git-repositoriene</1>."
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "Sikkerhet Epostliste"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -695,15 +691,15 @@ msgstr ""
 "poste hit så kan utviklere av Guix addressere problemet før det blir viden "
 "kjent."
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "Sysadmin Epostliste"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr "Privat epostliste for administrasjon av <1>byggefarmen</1>."
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -711,27 +707,27 @@ msgstr ""
 "Privat alias for å nå <1>vedlikeholderkollektivet</1>. Denne skal generelt "
 "ikke brukes til å diskutere tekniske problemer."
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "GNU System Discuss Epostliste"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "Diskusjon om utvikling av det bredere GNU-systemet."
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "GNU/Linux-libre Epostliste"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr "Arbeidsgruppe for fullstending frie GNU/Linux-distribusjoner."
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "GNU Info Epostliste"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "GNU programvarekunngjøringer."
 
@@ -887,8 +883,8 @@ msgid ""
 "            to the <1/> channel on irc.libera.chat. There\n"
 "            you can get help about anything related to GNU Guix."
 msgstr ""
-"For sanntids brukerstøtte fra miljøet kan du koble på kanalen <1/> på "
-"irc.libera.chat. Der kan du få hjelp til hva som helst relatert til GNU Guix."
+"For sanntids brukerstøtte fra miljøet kan du koble på kanalen <1/> på irc."
+"libera.chat. Der kan du få hjelp til hva som helst relatert til GNU Guix."
 
 #: apps/base/templates/help.scm:166
 msgid ""
@@ -954,8 +950,8 @@ msgid ""
 "full pledge in the <2>CODE-OF-CONDUCT</2> file."
 msgstr ""
 "Vi ønsker å tilby et varmt, vennlig, og trakasseringsfritt miljø slik at "
-"alle kan bidra etter deres beste evner. I dette øyemed bruker Guix en “"
-"Contributor Covenant” som var tilpasset fra <1>https://contributor-covenant."
+"alle kan bidra etter deres beste evner. I dette øyemed bruker Guix en "
+"“Contributor Covenant” som var tilpasset fra <1>https://contributor-covenant."
 "org/</1>. Du kan finne hele løftet i filen <2>CODE-OF-CONDUCT</2>."
 
 #: apps/base/templates/contact.scm:54
@@ -1003,8 +999,8 @@ msgid ""
 "           and we will do our best to guide you. "
 msgstr ""
 "GNU Guix er et stort prosjekt utviklet hovedsaklig av frivillige verden "
-"over. Du er velkommen til å bli med oss i <1>utviklingslisten</1> eller på <2"
-">#guix-kanalen</2> på Libera Chat IRC-nettverket. Fortell oss hvordan du "
+"over. Du er velkommen til å bli med oss i <1>utviklingslisten</1> eller på "
+"<2>#guix-kanalen</2> på Libera Chat IRC-nettverket. Fortell oss hvordan du "
 "ønsker å bidra og vi vil gjøre vårt beste for å veilede deg. "
 
 #: apps/base/templates/contribute.scm:72
@@ -1578,8 +1574,8 @@ msgid ""
 "          (a.k.a. sirgazil).  They are available under the following\n"
 "          terms:"
 msgstr ""
-"GNU Guix og GuixSD logotypene var designet av Luis Felipe López Acevedo ("
-"også kjent som sirgazil). De er tilgjengelige under følgende vilkår:"
+"GNU Guix og GuixSD logotypene var designet av Luis Felipe López Acevedo "
+"(også kjent som sirgazil). De er tilgjengelige under følgende vilkår:"
 
 #: apps/base/templates/graphics.scm:65
 msgid ""
@@ -1757,34 +1753,34 @@ msgstr ""
 "direkte på “master-branchen”. Det finnes ingen “stable” branch som kun får "
 "sikkerhetsfikser."
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~e. ~B, ~Y"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "Bloggmeny: "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "Få emneoppdateringer"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "Få bloggoppdateringer"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "Atom-strøm"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "Poster etter emne"
 
@@ -1798,21 +1794,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "Side <1/>"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "Blogg"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "Bloggposter om GNU Guix."
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "Relaterte emner:"
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -1945,11 +1941,12 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
-"Fra versjon <1/> kan den egenrådige Guix System <2>installeres<2.1>en</2.1><2"
-".2>System-Installation.html</2.2></2> på i686, x86_64, ARMv7, og AArch64-"
-"maskiner. Den bruker kjernen <3>Linux-Libre</3> og initsystemet <4>GNU "
-"Shepherd</4>. Alternativt kan GNU Guix installeres som en ekstra "
-"pakkebehandler på toppen av et allerede installert Linux-basert system."
+"Fra versjon <1/> kan den egenrådige Guix System "
+"<2>installeres<2.1>en</2.1><2.2>System-Installation.html</2.2></2> på i686, "
+"x86_64, ARMv7, og AArch64-maskiner. Den bruker kjernen <3>Linux-Libre</3> og "
+"initsystemet <4>GNU Shepherd</4>. Alternativt kan GNU Guix installeres som "
+"en ekstra pakkebehandler på toppen av et allerede installert Linux-basert "
+"system."
 
 #: apps/download/templates/download.scm:74
 msgid ""
@@ -2236,6 +2233,10 @@ msgstr ""
 "videoene kommer fra forskjellige kilder; noen fra selve prosjektet, noen fra "
 "det bredere miljøet av brukere, og noen fra uavhengige anmeldere og "
 "organisasjoner."
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "en"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "Dette er en GNU-pakke.  "

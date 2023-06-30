@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
 "PO-Revision-Date: 2023-03-17 13:20+0000\n"
 "Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
 "Language-Team: French <https://translate.fedoraproject.org/projects/guix/"
@@ -385,8 +385,8 @@ msgid "Packages"
 msgstr "Paquets"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -435,15 +435,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "Graphiques"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "Traduire"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " (Page <1/> sur <2/>)"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Page <1/> sur <2/>. Aller à une autre page : "
 
@@ -519,9 +519,9 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix fournit <1>des fonctionnalités de gestion des paquets innovantes<1."
-"1>fr</1.1><1.2>Fonctionnalites.html</1.2></1> comme les mises à jours et les "
-"retours transactionnels,\n"
+"GNU Guix fournit <1>des fonctionnalités de gestion des paquets "
+"innovantes<1.1>fr</1.1><1.2>Fonctionnalites.html</1.2></1> comme les mises à "
+"jours et les retours transactionnels,\n"
 "            les environnements de construction reproductibles, la gestion "
 "des paquets non provilégiée et\n"
 "            les profils par utilisateur.  Il utilise des mécanismes de bas "
@@ -551,7 +551,7 @@ msgstr ""
 "<3>système d'initialisation</3>, en passant par les <4>services "
 "systèmes<4.1>fr</4.1><4.2>Definir-des-services.html</4.2></4>."
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "Mainteneurs"
 
@@ -617,7 +617,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "Liste de diffusion pour l'aide"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -628,16 +628,11 @@ msgstr ""
 "messages en\n"
 "anglais, et nous acceptons n'importe quelle autre langue."
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "fr"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "Rapporter des bogues"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -646,11 +641,11 @@ msgstr ""
 "Si vous trouvez un bogue dans Guix, vérifier s'il n'est pas\n"
 "       déjà dans la <1>base</1>. Sinon, <2>rapportez-le</2>."
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "Liste de diffusion de développement"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -658,11 +653,11 @@ msgstr ""
 "Les discussions sur le développement de GNU Guix. <1>Jusqu'en juillet "
 "2013</1>, la liste bug-Guix remplissait ce rôle. "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "Liste de diffusion pour les correctifs"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -678,11 +673,11 @@ msgstr ""
 "plus d'informations sur la soumission d'un correctif. <4>Jusqu'en février "
 "2017</4>, la liste guix-devel remplissait ce rôle."
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "Liste de diffusion pour scientifiques"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
@@ -690,19 +685,19 @@ msgstr ""
 "Discussions à propos de l'utilisation de GNU Guix pour la science : la "
 "recherche reproductible, le calcul haute-performance (HPC) et bien plus."
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "Liste de diffusion des commits"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "Notifications des commits introduits dans les <1>dépôts Git</1>."
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "Liste de diffusion pour la sécurité"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -715,17 +710,17 @@ msgstr ""
 "développeurs de Guix de s'occuper\n"
 "du problème avant qu'il ne soit connu publiquement."
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "Liste de diffusion des administrateurs systèmes"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr ""
 "Liste de diffusion privée pour l'administration système de la <1>ferme de "
 "construction</1>."
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -733,28 +728,28 @@ msgstr ""
 "Alias privé pour contacter le <1>collectif des mainteneurs</1>. Cette "
 "adresse n'est pas faite pour discuter de problèmes techniques."
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "Liste de diffusion de discussion du système GNU"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "Discussions sur le développement du système GNU dans son ensemble."
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "Liste de diffusion de GNU/Linux-libre"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr ""
 "Groupe de travail pour créer des distributions GNU/Linux totalement libres."
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "Liste de diffusion d'informations sur GNU"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "Annonces sur les logiciels de GNU."
 
@@ -1613,8 +1608,8 @@ msgid ""
 "España, <2>FSF France</2>, and the Free Secure Network Systems Group at the "
 "<3>Technische Universität München</3>."
 msgstr ""
-"D'autres organisations et personnes ont aidé Guix avec du matériel et de l'"
-"hébergement\n"
+"D'autres organisations et personnes ont aidé Guix avec du matériel et de "
+"l'hébergement\n"
 "dans le passé et nos les en remercions : <1>Free Software Foundation</1>, "
 "GNU España, <2>FSF France</2>, et le Free Secure Network Systems Group à la "
 "<3>Technische Universität München</3>."
@@ -1863,34 +1858,34 @@ msgstr ""
 "de sécurité sont envoyées directement sur la branche principale. Il n'y a "
 "pas de branche « stable » qui ne recevrait que des corrections de sécurité."
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~e ~B ~Y"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "Menu du blog : "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "Recevoir des mises à jour sur des sujets particuliers"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "Recevoir les mises à jour du blog"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "Flux atom"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "Billets par sujet"
 
@@ -1904,21 +1899,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "Page <1/>"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "Blog"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "Billets de blog sur GNU Guix."
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "Sujets liés :"
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -2057,10 +2052,11 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
-"À la version <1/>, le système Guix indépendant <2>peut s'installer<2.1>fr</2."
-"1><2.2>Installation-du-systeme.html</2.2></2> sur une machine i686, x86_64, "
-"ARMv7 et AArch64. Il utilise le noyau <3>Linux-Libre</3> et le système "
-"d'initialisation <4>GNU Shepherd</4>. Autrement, GNU Guix\n"
+"À la version <1/>, le système Guix indépendant <2>peut "
+"s'installer<2.1>fr</2.1><2.2>Installation-du-systeme.html</2.2></2> sur une "
+"machine i686, x86_64, ARMv7 et AArch64. Il utilise le noyau <3>Linux-"
+"Libre</3> et le système d'initialisation <4>GNU Shepherd</4>. Autrement, GNU "
+"Guix\n"
 "peut s'installer en tant que gestionnaire de paquets sur un\n"
 "système basé sur Linux déjà installé."
 
@@ -2356,6 +2352,10 @@ msgstr ""
 "domaines. Ces vidéos proviennent de différentes sources ; certaines viennent "
 "du projet lui-même, certaines de sa communauté, d'autres de commentateurs et "
 "d'organisation indépendantes."
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "fr"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "C'est un paquet GNU.  "

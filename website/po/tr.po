@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210124\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
 "PO-Revision-Date: 2023-05-17 15:20+0000\n"
 "Last-Translator: solymr f <onurfidangul@gmail.com>\n"
 "Language-Team: Turkish <https://translate.fedoraproject.org/projects/guix/"
@@ -100,11 +100,11 @@ msgid ""
 msgstr ""
 "<1>Güvenilir.</1> Guix; etkileşimsel yükseltmeleri ve geri almaları, "
 "ayrıcalıksız paket yönetimini ve <3>daha fazlasını<3.1>en</3.1><3.2>Features."
-"html</3.2></3> <2>destekler<2.1>en</2.1><2.2>Package-Management.html</2.2></"
-"2>. Bağımsız bir dağıtım olarak kullanıldığında Guix; şeffaf ve yeniden "
-"kullanılabilen işletim sistemleri için <4>bildirimsel sistem "
-"yapılandırmasını<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></"
-"4> destekler."
+"html</3.2></3> <2>destekler<2.1>en</2.1><2.2>Package-Management."
+"html</2.2></2>. Bağımsız bir dağıtım olarak kullanıldığında Guix; şeffaf ve "
+"yeniden kullanılabilen işletim sistemleri için <4>bildirimsel sistem "
+"yapılandırmasını<4.1>en</4.1><4.2>Using-the-Configuration-System."
+"html</4.2></4> destekler."
 
 #. TRANSLATORS: Defining Packages and System Configuration are
 #. section names in the English (en) manual.
@@ -385,8 +385,8 @@ msgid "Packages"
 msgstr "Paketler"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -435,15 +435,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "Görseller"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "Çevir"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " (Sayfa <1/> <2/>)"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Sayfa <1/> <2/>. Başka bir sayfaya git: "
 
@@ -460,8 +460,8 @@ msgid ""
 "    works, improve it, and share it with the whole world."
 msgstr ""
 "Guix, GNU işletim sisteminin bir dağıtımıdır.\n"
-" Guix, bilgisayar kullanıcılarının özgürlüğüne saygı duyan bir teknolojidir."
-"\n"
+" Guix, bilgisayar kullanıcılarının özgürlüğüne saygı duyan bir "
+"teknolojidir.\n"
 " Sistemi herhangi bir amaç için çalıştırmakta, nasıl çalıştığını anlamakta,\n"
 " geliştirmekte ve onu tüm dünyayla paylaşmakta özgürsünüz."
 
@@ -496,8 +496,8 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"Guix System, <1>GNU işletim sisteminin</1> bir dağıtımıdır. <2>Linux-libre</"
-"2> çekirdeğini kullanıyor ve <3>Hurd</3> desteklemek için üzerinde "
+"Guix System, <1>GNU işletim sisteminin</1> bir dağıtımıdır. <2>Linux-"
+"libre</2> çekirdeğini kullanıyor ve <3>Hurd</3> desteklemek için üzerinde "
 "çalışılıyor. Bir GNU dağıtımı olarak,\n"
 " <4>kullanıcılarının özgürlüğüne</4> saygı duymayı ve bunları geliştirmeyi "
 "taahhüt eder. Bu nedenle, <5>GNU Özgür Sistem Dağıtım Yönergelerine</5> "
@@ -519,8 +519,8 @@ msgid ""
 msgstr ""
 "GNU Guix, işlem yükseltmeleri ve geri alma işlemleri, yeniden üretilebilir "
 "derleme ortamları, ayrıcalıksız paket yönetimi ve kullanıcı başına profiller "
-"gibi <1>son teknoloji ürünü paket yönetimi özellikleri<1.1>en</1.1><1."
-"2>Features.html</1.2></1> sağlar.\n"
+"gibi <1>son teknoloji ürünü paket yönetimi "
+"özellikleri<1.1>en</1.1><1.2>Features.html</1.2></1> sağlar.\n"
 " <2>Nix</2> paket yöneticisinden düşük seviyeli mekanizmaları kullanır,\n"
 " ancak paketler, <5>Scheme</5> dilinin uzantıları kullanılarak yerel "
 "<4>Guile</4> modülleri olarak <3>tanımlanır<3.1>en</3.1><3.2>Defining-"
@@ -548,7 +548,7 @@ msgstr ""
 "hizmetlerine<4.1>en</4.1><4.2>Defining-Services.html</4.2></4> kadar tüm "
 "sistem Scheme'de hacklenebilir."
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "Bakımcılar"
 
@@ -613,7 +613,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "Yardım Posta Listesi"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -623,16 +623,11 @@ msgstr ""
 "Yardım posta listesine abone olun. İngilizce öncelikli olmak üzere\n"
 "diğer dillerde de mesaj gönderebilirsiniz."
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "en"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "Hata Raporlama"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -642,11 +637,11 @@ msgstr ""
 " hatanın zaten <1>hata veritabanında</1> olup olmadığını kontrol edin. Yoksa "
 "lütfen <2>bildirin.</2>"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "Geliştirme Posta Listesi"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -654,11 +649,11 @@ msgstr ""
 "GNU Guix'in gelişimi hakkında tartışma. <1>Temmuz 2013'e<2> kadar bug-Guix "
 "posta listesi bu rolü üstlendi. "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "Yama Posta Listesi"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -674,11 +669,11 @@ msgstr ""
 "<3>kılavuza<3.1>en</3.1><3.2>Submitting-Patches.html</3.2></3> bakın. "
 "<4>Şubat 2017'ye</4> kadar guix-devel posta listesi bu rolü üstlendi."
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "Bilim Posta Listesi"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
@@ -687,19 +682,19 @@ msgstr ""
 "üretilebilir araştırma, yüksek performanslı bilgi işlem (HPC) ve daha "
 "fazlası."
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "Commit Posta Listesi"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "<1>Git depolarına</1> yapılan commit bildirimleri."
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "Güvenlik Posta Listesi"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -712,15 +707,15 @@ msgstr ""
 "Burada yayınlamak, Guix geliştiricilerinin sorunu geniş çapta yayınlanmadan "
 "önce ele almasına olanak tanır."
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "Sysadmin Posta Listesi"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr "<1>İnşa grubu</1> sistem yönetimi için özel posta listesi."
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -728,27 +723,27 @@ msgstr ""
 "<1>Bakım kolektifine</1> ulaşmak için özel diğer ad.  Bu genellikle teknik "
 "sorunları tartışmak için kullanılmamalıdır."
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "GNU Sistem Tartışma Posta Listesi"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "GNU sisteminin gelişimi hakkında daha geniş tartışma."
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "GNU/Linux-libre Posta Listesi"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr "Tamamen özgür GNU/Linux dağıtımları için çalışma grubu."
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "GNU Bilgilendirme Posta Listesi"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "GNU yazılım duyuruları."
 
@@ -1033,8 +1028,8 @@ msgid ""
 msgstr ""
 "GNU Guix, dünyanın her yerinden katılan gönüllüler tarafından geliştirilen "
 "büyük bir projedir.\n"
-" Bize <1>Geliştirici Posta Listesinden</1> veya Libera Chat IRC ağındaki <2>#"
-"guix kanalından</2> katılabilirsiniz.\n"
+" Bize <1>Geliştirici Posta Listesinden</1> veya Libera Chat IRC ağındaki "
+"<2>#guix kanalından</2> katılabilirsiniz.\n"
 " Bize nasıl yardım etmek istediğinizi söyleyin,\n"
 "size rehberlik etmek için elimizden geleni yapacağız. "
 
@@ -1184,8 +1179,8 @@ msgid ""
 msgstr ""
 "<1>Guile kılavuzuna</1> veya diğer <2>Şema hakkında tanıtım materyaline</2> "
 "göz atmayı faydalı bulacaksınız. Ayrıca, geliştirme hakkında daha fazla "
-"ayrıntı için kılavuzun <3>Contributing<3.1>en</3.1><3.2>Contributing.html</3."
-"2></3> bölümünü okuduğunuzdan emin olun.\n"
+"ayrıntı için kılavuzun <3>Contributing<3.1>en</3.1><3.2>Contributing."
+"html</3.2></3> bölümünü okuduğunuzdan emin olun.\n"
 "            kurulum ve kullanılan kodlama ve işbirliği kuralları\n"
 "            Projede. "
 
@@ -1229,8 +1224,8 @@ msgid ""
 "can also get started by <1>picking an “easy” bug</1> to work on."
 msgstr ""
 "Yazılımı yükleyin ve deneyiminiz hakkında topluluğa geri bildirim gönderin.\n"
-" Hataları bildirerek projeye yardımcı olun. Üzerinde çalışmak için <1>“basit”"
-" bir hata</1> seçerek de başlayabilirsiniz."
+" Hataları bildirerek projeye yardımcı olun. Üzerinde çalışmak için "
+"<1>“basit” bir hata</1> seçerek de başlayabilirsiniz."
 
 #: apps/base/templates/contribute.scm:245
 msgid ""
@@ -1832,37 +1827,37 @@ msgid ""
 "receives security fixes."
 msgstr ""
 "Guix, “yuvarlanan sürüm” modelini takip eder. Tüm güvenlik hata düzeltmeleri "
-"doğrudan ana dala gönderilir. Yalnızca güvenlik düzeltmelerini alan “kararlı”"
-" bir dal yoktur."
+"doğrudan ana dala gönderilir. Yalnızca güvenlik düzeltmelerini alan "
+"“kararlı” bir dal yoktur."
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~B ~e, ~Y"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "Blog menüsü: "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "Konu güncellemelerini al"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "Blog güncellemelerini al"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "Atom yayını"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "Konuya göre gönderiler"
 
@@ -1876,21 +1871,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "Sayfa <1/>"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "Blog"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "GNU Guix hakkında blog gönderileri."
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "İlgili konular:"
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -2316,6 +2311,10 @@ msgstr ""
 "videolar farklı kaynaklardan geliyor; bazısı projenin kendisinden, bazısı "
 "kullanıcı topluluğundan ve bazısı bağımsız eleştirmenlerden ve kuruluşlardan "
 "gelmektedir."
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "en"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "Bu bir GNU paketidir.  "

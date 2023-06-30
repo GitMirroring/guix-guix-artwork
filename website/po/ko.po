@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
 "PO-Revision-Date: 2023-04-19 05:29+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/guix/"
@@ -207,9 +207,8 @@ msgid ""
 "can use it as a package manager on top of any GNU/Linux distribution. This "
 "way, you can benefit from all its conveniences."
 msgstr ""
-"GNU/Linux 꾸러미으로써 GNU Guix를 사용하지 않아도, 다른 GNU/Linux "
-"꾸러미에서도 꾸러미 관리자로써 사용함으로써 여전히 모든 편리함을 누릴 수 "
-"있습니다."
+"GNU/Linux 꾸러미으로써 GNU Guix를 사용하지 않아도, 다른 GNU/Linux 꾸러미에서"
+"도 꾸러미 관리자로써 사용함으로써 여전히 모든 편리함을 누릴 수 있습니다."
 
 #: apps/base/templates/home.scm:229
 msgid ""
@@ -266,8 +265,8 @@ msgid ""
 "Made with <1>♥</1> by humans and powered by <2>GNU Guile</2>.  <3>Source "
 "code</3> under the <4>GNU AGPL</4>."
 msgstr ""
-"사람들의 <1>♥</1>으로 만들어졌으며, <2>GNU Guile</2>로 구동됩니다. <3>소스 "
-"코드</3>는 <4>GNU AGPL</4>을 따릅니다."
+"사람들의 <1>♥</1>으로 만들어졌으며, <2>GNU Guile</2>로 구동됩니다. <3>소스 코"
+"드</3>는 <4>GNU AGPL</4>을 따릅니다."
 
 #: apps/base/templates/components.scm:51
 msgid "Your location:"
@@ -375,8 +374,8 @@ msgid "Packages"
 msgstr "꾸러미"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -425,15 +424,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "그래픽"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "번역"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " (<2/>쪽 중 <1/>쪽)"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "<2/>쪽 중 <1/>쪽. 다른 쪽으로 갑니다: "
 
@@ -504,14 +503,14 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix는 연결 업그레이드, 롤백, 재현 가능한 빌드 환경, 권한 없는 꾸러미 "
-"관리, 사용자별 프로필과 같은\n"
-"<1>최신 꾸러미 관리 기능<1.1>en</1.1><1.2>Features.html</1.2></1>을 "
-"제공합니다.\n"
-"이러한 기능들은 <2>Nix</2> 꾸러미 매니저에서 쓰이는 저수준 원리를 "
-"이용합니다. 그렇지만 꾸러미들은 <5>Scheme</5> 언어에서 확장된 네이티브 "
-"<4>Guile</4> 모듈로 <3>정의<3.1>en</3.1><3.2>Defining-Packages.html</3.2></"
-"3>되어 있어서, 사용자가 해킹하기 좋습니다."
+"GNU Guix는 연결 업그레이드, 롤백, 재현 가능한 빌드 환경, 권한 없는 꾸러미 관"
+"리, 사용자별 프로필과 같은\n"
+"<1>최신 꾸러미 관리 기능<1.1>en</1.1><1.2>Features.html</1.2></1>을 제공합니"
+"다.\n"
+"이러한 기능들은 <2>Nix</2> 꾸러미 매니저에서 쓰이는 저수준 원리를 이용합니"
+"다. 그렇지만 꾸러미들은 <5>Scheme</5> 언어에서 확장된 네이티브 <4>Guile</4> "
+"모듈로 <3>정의<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3>되어 있어서, "
+"사용자가 해킹하기 좋습니다."
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -533,7 +532,7 @@ msgstr ""
 "</3>, 그리고 <4>시스템 서비스<4.1>en</4.1><4.2>Defining-Services."
 "html</4.2></4>까지 Scheme으로 시스템 전체를 해킹할 수 있습니다."
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "관리자"
 
@@ -596,7 +595,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "도움 메일링 리스트"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -606,16 +605,11 @@ msgstr ""
 "GNU Guix 공동체로부터 이메일로 도움을 받으세요. 다른 언어로도 메일을 받지만\n"
 "가능한 한 영어로 보내주세요."
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "ko"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "버그 보고"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -624,11 +618,11 @@ msgstr ""
 "Guix의 결점을 찾았다면, 결점이 이미 <1>결점 데이타베이스</1>에\n"
 " 있는지 확인해주세요. 없는 경우, 부디 <2>보고</2>해주세요"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "개발 메일링 리스트"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -636,11 +630,11 @@ msgstr ""
 "GNU Guix의 개발에 대해 논의하세요. <1>2013년 7월까지</1>는 버그 메일링 리스트"
 "가 이 역할을 맡았습니다. "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "패치 메일링 리스트"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -655,30 +649,31 @@ msgstr ""
 "설명서<3.1>en</3.1><3.2>Submitting-Patches.html</3.2></3>를 참고하세요. "
 "<4>2017년 2월까지는</4> 개발 메일링 리스트가 이 역할을 맡았습니다."
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "과학 메일링 리스트"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
-msgstr "GNU Guix를 재현 가능한 연구, 고성능 컴퓨팅(HPC) 등의 과학적 목적으로 "
-"사용하는 법에 대해 토의해보세요."
+msgstr ""
+"GNU Guix를 재현 가능한 연구, 고성능 컴퓨팅(HPC) 등의 과학적 목적으로 사용하"
+"는 법에 대해 토의해보세요."
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "커밋 메일링 리스트"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "<1>Git 저장소</1>에서 이루어진 커밋의 알림을 받으세요."
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "보안 메일링 리스트"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -689,15 +684,15 @@ msgstr ""
 "있는 비공개 메일링 리스트입니다. 이 곳에 게시하시면\n"
 " 문제가 널리 알려지기 전에 Guix 개발자들이 해결할 수 있습니다."
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "시스템 관리자 메일링 리스트"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr "<1>빌드 팜</1> 시스템 관리자의 비공개 메일링 리스트입니다."
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -705,27 +700,27 @@ msgstr ""
 "<1>메인테이너들</1>에 연락하기 위한 사적 별칭입니다. 보통, 기술적인 문제를 논"
 "의하는데 사용해서는 안 됩니다."
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "GNU 시스템 논의용 메일링 리스트"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "광범위한 GNU 시스템의 개발에 대해 논의해보세요."
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "GNU/Linux-libre 전자우편 목록"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr "완전한 자유 GNU/Linux 배포판을 위한 작업 그룹."
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "GNU 소식 메일링 리스트"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "GNU 소프트웨어 소식."
 
@@ -955,8 +950,8 @@ msgstr ""
 "우리는 누구나 능력을 최대한 발휘해 기여할 수 있도록\n"
 "따뜻하고, 친절하고, 괴롭힘 없는 공간을 제공하고 싶습니다. 이를 위해\n"
 " 우리 프로젝트는 <1>https://contributor-covenant.org/</1>를 차용한\n"
-" “기여자 계약”을 사용합니다. <2>CODE-OF-CONDUCT</2> 파일에서 모든 규칙을 "
-"찾아 볼 수 있습니다."
+" “기여자 계약”을 사용합니다. <2>CODE-OF-CONDUCT</2> 파일에서 모든 규칙을 찾"
+"아 볼 수 있습니다."
 
 #: apps/base/templates/contact.scm:54
 msgid ""
@@ -1003,8 +998,8 @@ msgid ""
 "           and we will do our best to guide you. "
 msgstr ""
 "GNU Guix는 전 세계 지원자에 의해 대부분 개발되는\n"
-" 큰 프로젝트입니다. 리베라 대화 IRC 네트워크에서 <1>개발 전자우편 목록</1> "
-"또는 <2>#guix 채널</2>에서 우리와 함께하는 것을 환영합니다.\n"
+" 큰 프로젝트입니다. 리베라 대화 IRC 네트워크에서 <1>개발 전자우편 목록</1> 또"
+"는 <2>#guix 채널</2>에서 우리와 함께하는 것을 환영합니다.\n"
 " 어떻게 돕고 싶은지 우리에게 알려주면,\n"
 " 우리는 최선을 다해 당신을 안내해드리겠습니다. "
 
@@ -1197,8 +1192,8 @@ msgid ""
 "can also get started by <1>picking an “easy” bug</1> to work on."
 msgstr ""
 "소프트웨어를 설치하고 겪은 경험을 공동체에\n"
-" 피드백해주세요. 버그를 보고해 프로젝트를 도우세요. 아니면 <1>”easy”(쉬운) "
-"버그를 선택 </1>해서 작업을 시작하실 수도 있습니다."
+" 피드백해주세요. 버그를 보고해 프로젝트를 도우세요. 아니면 <1>”easy”(쉬운) 버"
+"그를 선택 </1>해서 작업을 시작하실 수도 있습니다."
 
 #: apps/base/templates/contribute.scm:245
 msgid ""
@@ -1484,8 +1479,8 @@ msgid ""
 "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgstr ""
 "<1>berlin.guix.gnu.org</1><2>x86_64-linux와 i686-linux용 빌드 노드 25개와\n"
-"전용 저장소가 있는 빌드 팜</2><3><3.1>Max Delbrück 분자 의학 센타</3.1> ("
-"하드웨어와 호스팅)</3>"
+"전용 저장소가 있는 빌드 팜</2><3><3.1>Max Delbrück 분자 의학 센타</3.1> (하드"
+"웨어와 호스팅)</3>"
 
 #: apps/base/templates/donate.scm:130
 msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
@@ -1551,8 +1546,8 @@ msgid ""
 "<3>Technische Universität München</3>."
 msgstr ""
 "다른 협회와 개인이 과거에 하드웨어와 호스팅에 도움을 주었습니다. 우리는\n"
-"그 들에게 감사를 전합니다: <1>자유 소프트웨어 재단</1>, GNU 스페인, <2>FSF "
-"프랑스</2>, <3>뮌헨 공과대학교</3>에서 자유 보안 네트워크 시스템 그룹."
+"그 들에게 감사를 전합니다: <1>자유 소프트웨어 재단</1>, GNU 스페인, <2>FSF 프"
+"랑스</2>, <3>뮌헨 공과대학교</3>에서 자유 보안 네트워크 시스템 그룹."
 
 #: apps/base/templates/graphics.scm:16
 msgctxt "webpage title"
@@ -1659,9 +1654,9 @@ msgid ""
 "channel on the <4>Libera Chat IRC network.</4>"
 msgstr ""
 "GNU  Guix 커뮤니티와 함께 대화 또는 실시간에서 \n"
-"          도움 얻기. <1>자신의 웹 검색기에서 IRC 클라이언트</1>에서 "
-"참여하거나, <4>Libera  대화 IRC 네트워크</4>의 <3/> 채널에 참여하려면 수많은 "
-"<2>다른 클라이언트</2> 중에 하나를 사용하세요"
+"          도움 얻기. <1>자신의 웹 검색기에서 IRC 클라이언트</1>에서 참여하거"
+"나, <4>Libera  대화 IRC 네트워크</4>의 <3/> 채널에 참여하려면 수많은 <2>다른 "
+"클라이언트</2> 중에 하나를 사용하세요"
 
 #: apps/base/templates/irc.scm:49
 msgid ""
@@ -1790,38 +1785,38 @@ msgid ""
 "directly to the master branch.  There is no “stable” branch that only "
 "receives security fixes."
 msgstr ""
-"Guix는 “롤링 릴리즈” 모델을 사용합니다. 모든 보안 버그 수정들은 곧바로 "
-"마스터 브랜치에 적용됩니다. 보안 버그 수정만이 적용되는 소위 “안정판\"은 "
-"따로 존재하지 않습니다."
+"Guix는 “롤링 릴리즈” 모델을 사용합니다. 모든 보안 버그 수정들은 곧바로 마스"
+"터 브랜치에 적용됩니다. 보안 버그 수정만이 적용되는 소위 “안정판\"은 따로 존"
+"재하지 않습니다."
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~Y-~m-~e"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "블로그 메뉴: "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "주제 업데이트 가져오기"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "블로그 업데이트 가져오기"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "아톰 피드"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "주제별 게시물"
 
@@ -1835,21 +1830,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "<1/>쪽"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "블로그"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "GNU Guix에 관한 블로그 게시물."
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "연관된 주제:"
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -1987,8 +1982,8 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
-"버전<1/>로써, Guix 시스템 단독은 686, x86_64, ARMv7, or AArch64 장비에서 <2."
-"1>en</2.1><2.2>System-Installation.html</2.2></2>에 설치 될 수 있습니다. "
+"버전<1/>로써, Guix 시스템 단독은 686, x86_64, ARMv7, or AArch64 장비에서 "
+"<2.1>en</2.1><2.2>System-Installation.html</2.2></2>에 설치 될 수 있습니다. "
 "이는 <3>리눅스-Libre</3> 커널과 <4>GNU 쉐퍼드</4> 초기 시스템을 사용합니다. "
 "상대적으로, GNU Guix는\n"
 " 설치된 Linux 기반 시스템의 상단에서 추가적인 꾸러미\n"
@@ -2277,6 +2272,10 @@ msgstr ""
 "지를 보여주는 동영상 목록입니다. 이 비디오는 다른 출처(원천)에서 왔습니다; 일"
 "부는 프로젝트 자체에서, 일부는 사용자 커뮤니티에서, 그리도 일부는 독립 검토자"
 "와 및 조직에서 제공된 것입니다."
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "ko"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "이 것은 GNU 꾸러미입니다.  "

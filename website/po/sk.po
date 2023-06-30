@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
 "PO-Revision-Date: 2023-03-17 13:20+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/guix/"
@@ -379,8 +379,8 @@ msgid "Packages"
 msgstr "Balíky"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -429,15 +429,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "Grafika"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "Prekladať"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " (Strana <1/> z <2/>)"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Strana <1/> z <2/>. Prejsť na inú stranu: "
 
@@ -540,7 +540,7 @@ msgstr ""
 "systému</3> až po <4>systémové služby<4.1>en</4.1><4.2>Defining-Services."
 "html</4.2></4>."
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "Správcovia"
 
@@ -605,7 +605,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "Elektronická konferencia pomoci"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -616,16 +616,11 @@ msgstr ""
 "môžete\n"
 "posielať v angličtine ale prijímame správy aj v iných jazykoch."
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "sk"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "Hlásenie chýb"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -634,11 +629,11 @@ msgstr ""
 "Ak v systéme Guix nájdete chybu, uistite sa, či už nie je uvedená\n"
 "       v <1>databáze</1>. Ak nie, <2>ohláste ju.</2>"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "Elektronická konferencia pre vývojárov"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -646,11 +641,11 @@ msgstr ""
 "Rozhovory o vývoji systému GNU Guix. Úlohu tejto konferencie zohrávala až "
 "<1>do júla 2013</1> elektronická konferencia bug-Guix. "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "Elektronická konferencia pre záplaty"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -666,11 +661,11 @@ msgstr ""
 "chcete dozvedieť viac o tom, ako odovzdávať záplaty. Úlohu tejto konferencie "
 "<4>do februára 2017</4> zohrávala elektronická konferencia guix-devel."
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "Vedecká elektronická konferencia"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
@@ -678,19 +673,19 @@ msgstr ""
 "Rozhovory o používaní systému Guix na vedecké účely: opakovateľný výskum, "
 "vysokovýkonné počítanie (HPC) a omnoho viac."
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "Elektronická konferencia pre oznamy o úpravách"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "Upozornenia na úpravy v <1>Git repozitároch</1>."
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "Elektronická konferencia o bezpečnosti"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -703,15 +698,15 @@ msgstr ""
 "Takto umožníte vývojárom systému Guix, aby nedostatky odstránili ešte pred "
 "ich zverejnením."
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "Elektronická konferencia pre systémových správcov"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr "Súkromná elektronická konferencia o správe <1>zostavovacej farmy</1>."
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -719,29 +714,29 @@ msgstr ""
 "Súkromné spojenie so <1>združením správcov</>, ktoré však nie je určené na "
 "rozhovory o technických ťažkostiach."
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "Elektronická konferencia pre rozhovory o systéme GNU"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "Rozhovory o vývoji systému GNU vo všeobecnosti."
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "Elektronická konferencia GNU/Linux-libre"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr ""
 "Pracovná skupina pre vytváranie úplne slobodných distribúcií systému GNU/"
 "Linux."
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "Informačná elektronická konferencia o GNU"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "Oznámenia o softvéri GNU."
 
@@ -1022,9 +1017,9 @@ msgid ""
 msgstr ""
 "GNU Guix je široký projekt vyvíjaný\n"
 "           hlavne dobrovoľníkmi z celého sveta. Budeme radi, ak\n"
-"           sa k nám pridáte cez <1>elektronickú konferenciu pre vývojárov</"
-"1> alebo prostredníctvom kanála <2>#guix channel</2> v IRC sieti Libera "
-"Chat. Povedzte, s čím\n"
+"           sa k nám pridáte cez <1>elektronickú konferenciu pre "
+"vývojárov</1> alebo prostredníctvom kanála <2>#guix channel</2> v IRC sieti "
+"Libera Chat. Povedzte, s čím\n"
 "           by ste nám chceli pomôcť a my vám radi ukážeme ako na to. "
 
 #: apps/base/templates/contribute.scm:72
@@ -1839,34 +1834,34 @@ msgstr ""
 "posielajú priamo do hlavnej vetvy.  Neexistuje žiadna „stabilná“ vetva "
 "získavajúca výhradne bezpečnostné záplaty."
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~e ~B ~Y"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "Ponuka blogu: "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "Získavať novinky z vybraných oblastí"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "Získavať novinky na blogu"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "Prehľad noviniek atom"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "Príspevky podľa námetu"
 
@@ -1880,21 +1875,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "Strana <1/>"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "Blog"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "Príspevky o GNU Guix."
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "Príbuzné námety:"
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -2033,10 +2028,11 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
-"Od verzie <1/> môžete samostatný systém Guix <2>nainštalovať<2.1>en</2.1><2.2"
-">System-Installation.html</2.2></2> na počítače s architektúrou i686, "
-"x86_64, ARMv7 alebo AArch64.  Používa jadro <3>Linux-Libre</3> a spúšťací "
-"systém <4>GNU Shepherd</4>. Okrem toho môžete GNU Guix\n"
+"Od verzie <1/> môžete samostatný systém Guix "
+"<2>nainštalovať<2.1>en</2.1><2.2>System-Installation.html</2.2></2> na "
+"počítače s architektúrou i686, x86_64, ARMv7 alebo AArch64.  Používa jadro "
+"<3>Linux-Libre</3> a spúšťací systém <4>GNU Shepherd</4>. Okrem toho môžete "
+"GNU Guix\n"
 "          nainštalovať ako podružného správcu balíkov na existujúcu\n"
 "          inštaláciu Linuxového systému."
 
@@ -2323,6 +2319,10 @@ msgstr ""
 "použitie systému v rôznych odvetviach. Tieto videá pochádzajú z rôznych "
 "zdrojov. Niektoré pochádzajú od ľudí z projektu samotného, niektoré poskytlo "
 "spoločenstvo používateľov a iné sú od nezávislých recenzentov a spoločností."
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "sk"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "Toto je balík GNU.  "

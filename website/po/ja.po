@@ -4,13 +4,14 @@
 # Taiju HIGASHI <higashi@taiju.info>, 2022.
 # ROCKTAKEY <rocktakey@gmail.com>, 2023.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# gemmaro <gemmaro.dev@gmail.com>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220109\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
-"PO-Revision-Date: 2023-03-19 08:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
+"PO-Revision-Date: 2023-06-26 12:59+0000\n"
+"Last-Translator: gemmaro <gemmaro.dev@gmail.com>\n"
 "Language-Team: Japanese <https://translate.fedoraproject.org/projects/guix/"
 "website/ja/>\n"
 "Language: ja\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 4.18.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -79,9 +80,9 @@ msgid ""
 "developed by the <3>GNU Project</3>—which respects the <4>freedom of "
 "computer users</4>. "
 msgstr ""
-"<1>自由。</1>Guix は<4>コンピュータユーザーの自由</4>を尊重する <3>GNU "
-"プロジェクト</3>によって開発された <2>GNU "
-"オペレーティングシステム</2>のディストリビューションです。 "
+"<1>自由。</1>Guix は<4>コンピュータユーザーの自由</4>を尊重する <3>GNU プロ"
+"ジェクト</3>によって開発された <2>GNU オペレーティングシステム</2>のディスト"
+"リビューションです。 "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -164,7 +165,8 @@ msgstr "用途別 GNU Guix"
 msgid ""
 "Read some stories about how people are using GNU Guix in\n"
 "their daily lives."
-msgstr "人々が日々の生活で GNU Guix をどのように使っているのか、その物語を読もう。"
+msgstr ""
+"人々が日々の生活で GNU Guix をどのように使っているのか、その物語を読もう。"
 
 #: apps/base/templates/home.scm:175
 msgctxt "button"
@@ -211,10 +213,10 @@ msgid ""
 "can use it as a package manager on top of any GNU/Linux distribution. This "
 "way, you can benefit from all its conveniences."
 msgstr ""
-"もしあなたが GNU Guix を 単独の GNU/Linux "
-"ディストリビューションとして使用しないとしても、任意の GNU/Linux ディストリビ"
-"ューションの主たるパッケージマネージャとして使用することもできます。この使用"
-"方法では、Guix のすべての利点の恩恵を受けることができます。"
+"もしあなたが GNU Guix を 単独の GNU/Linux ディストリビューションとして使用し"
+"ないとしても、任意の GNU/Linux ディストリビューションの主たるパッケージマネー"
+"ジャとして使用することもできます。この使用方法では、Guix のすべての利点の恩恵"
+"を受けることができます。"
 
 #: apps/base/templates/home.scm:229
 msgid ""
@@ -271,8 +273,8 @@ msgid ""
 "Made with <1>♥</1> by humans and powered by <2>GNU Guile</2>.  <3>Source "
 "code</3> under the <4>GNU AGPL</4>."
 msgstr ""
-"人々の手および <2>GNU Guile</2> によって <1>♥</1> "
-"作られています。<3>ソースコード</3>は<4>GNU AGPL</4>にもとづきます。"
+"人々の手および <2>GNU Guile</2> によって <1>♥</1> 作られています。<3>ソース"
+"コード</3>は<4>GNU AGPL</4>にもとづきます。"
 
 #: apps/base/templates/components.scm:51
 msgid "Your location:"
@@ -380,8 +382,8 @@ msgid "Packages"
 msgstr "パッケージ"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -430,15 +432,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "グラフィック"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
-msgstr "翻訳"
+msgstr "翻訳する"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " （<2/>ページ中<1/>ページ）"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "<2/>ページ中<1/>ページ。他のページへ： "
 
@@ -511,13 +513,13 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix はトランザクションアップグレード、ロールバック、再現可能なビルド環境"
-"、非特権パッケージ管理、そしてユーザー毎のプロファイルなどの<1>最先端のパッケ"
-"ージ管理機能<1.1>en</1.1><1.2>Features.html</1.2></1>を提供します。それは "
+"GNU Guix はトランザクションアップグレード、ロールバック、再現可能なビルド環"
+"境、非特権パッケージ管理、そしてユーザー毎のプロファイルなどの<1>最先端のパッ"
+"ケージ管理機能<1.1>en</1.1><1.2>Features.html</1.2></1>を提供します。それは "
 "<2>Nix</2> パッケージマネージャの低レベルな機構を利用しているものの、パッケー"
-"ジは<5>Scheme</5> 言語の拡張を利用したネイティブな <4>Guile</4> "
-"モジュールとして<3>定義され<3.1>en</3.1><3.2>Defining-Packages.html</3."
-"2></3>ており、うまい具合にハックできるようになっています。"
+"ジは<5>Scheme</5> 言語の拡張を利用したネイティブな <4>Guile</4> モジュールと"
+"して<3>定義され<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3>ており、うま"
+"い具合にハックできるようになっています。"
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -539,7 +541,7 @@ msgstr ""
 "ら<3>初期化システム</3>、そして<4>システムサービス<4.1>en</4.1><4.2>Defining-"
 "Services.html</4.2></4>に至るまで、システム全体を Scheme でハックできます。"
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "メンテナー"
 
@@ -582,9 +584,8 @@ msgid ""
 "Join the <1/> channel on the Libera Chat IRC network to\n"
 "chat with the community about GNU Guix or to get help in real-time."
 msgstr ""
-"GNU Guix "
-"に関するコミュニティとチャットしたり、リアルタイムでヘルプを得たい場合は、"
-"Libera Chat IRC ネットワークの <1/> チャンネルに参加してください。"
+"GNU Guix に関するコミュニティとチャットしたり、リアルタイムでヘルプを得たい場"
+"合は、Libera Chat IRC ネットワークの <1/> チャンネルに参加してください。"
 
 #: apps/base/data.scm:34
 msgid "Info Mailing List"
@@ -603,7 +604,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "Help メーリングリスト"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -612,16 +613,11 @@ msgstr ""
 "GNU Guix コミュニティからメールサポートを受けるには、Help メーリングリストを"
 "購読してください。他の言語も受け付けますが、英語で投稿できます。"
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "en"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "バグ報告"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -631,11 +627,11 @@ msgstr ""
 "されていないかどうかを確認してください。もし登録されていなければ、<2>それを報"
 "告してください。</2>"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "Development メーリングリスト"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -643,11 +639,11 @@ msgstr ""
 "GNU Guix の開発についての議論。<1>2013 年 7 月までは</1>、bug-Guix メーリング"
 "リストがその役割を担っていました。 "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "Patches メーリングリスト"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -664,30 +660,31 @@ msgstr ""
 "<4>2017 年 2 月までは</4>、guix-devel メーリングリストがその役割を担っていま"
 "した。"
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "Science メーリングリスト"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
-msgstr "再現性のある研究、高性能コンピューティング（HPC）など、サイエンスのための "
+msgstr ""
+"再現性のある研究、高性能コンピューティング（HPC）など、サイエンスのための "
 "GNU Guix の利用についての議論。"
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "Commits メーリングリスト"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "<1>Git リポジトリ</1> のコミット通知。"
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "Security メーリングリスト"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -698,15 +695,15 @@ msgstr ""
 "報告</1>するために誰でも投稿できるプライベートなメーリングリスト。ここへ投稿"
 "することで、その問題が広く知れ渡る前に Guix 開発者が対処することができます。"
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "Sysadmin メーリングリスト"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr "<1>ビルドファーム</1>のシステム管理者のプライベートメーリングリスト。"
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -714,27 +711,27 @@ msgstr ""
 "<1>メンテナー共同体</1>に届くプライベートエイリアス。これは通常、技術的な課題"
 "の議論をするために使用するべきではありません。"
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "GNU システムのディスカッションメーリングリスト"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "広義の GNU システムの開発についての議論。"
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "GNU/Linux-libre メーリングリスト"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr "完全に自由な GNU/Linux ディストリビューションのためのワークグループ。"
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "GNU Info メーリングリスト"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "GNU ソフトウェアのアナウンス。"
 
@@ -888,9 +885,9 @@ msgid ""
 "            to the <1/> channel on irc.libera.chat. There\n"
 "            you can get help about anything related to GNU Guix."
 msgstr ""
-"コミュニティからのリアルタイムなサポートを受けるために、irc.libera.chat "
-"上の  <1/> チャンネルにつながることができます。そこで GNU Guix "
-"に関連する様々なヘルプを得ることができます。"
+"コミュニティからのリアルタイムなサポートを受けるために、irc.libera.chat 上"
+"の  <1/> チャンネルにつながることができます。そこで GNU Guix に関連する様々な"
+"ヘルプを得ることができます。"
 
 #: apps/base/templates/help.scm:166
 msgid ""
@@ -934,7 +931,8 @@ msgstr "問い合わせ"
 msgid ""
 "A list of channels to communicate with GNU Guix users\n"
 "   and developers about anything you want."
-msgstr "GNU Guix のユーザーや開発者などさまざまな人々と交流するチャンネルのリスト。"
+msgstr ""
+"GNU Guix のユーザーや開発者などさまざまな人々と交流するチャンネルのリスト。"
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/contact.scm:23
@@ -958,9 +956,9 @@ msgid ""
 msgstr ""
 "私たちは誰もが自身の能力を最大限に発揮できるように、あたたかく、友好的で、ハ"
 "ラスメントのない環境を提供したいと考えています。そのために私たちのプロジェク"
-"トでは、<1>https://contributor-covenant.org/"
-"</1>を題材にした「コントリビューター行動規範」を利用しています。"
-"行動規範の全容は <2>CODE-OF-CONDUCT</2> ファイルで確認できます。"
+"トでは、<1>https://contributor-covenant.org/</1>を題材にした「コントリビュー"
+"ター行動規範」を利用しています。行動規範の全容は <2>CODE-OF-CONDUCT</2> ファ"
+"イルで確認できます。"
 
 #: apps/base/templates/contact.scm:54
 msgid ""
@@ -979,7 +977,8 @@ msgstr "貢献する"
 msgid ""
 "Check all the ways you can contribute to make GNU Guix\n"
 "   better, and join the world-wide community of volunteers."
-msgstr "GNU Guix をより良くするために、あなたが貢献できるすべての手段をチェックし、世"
+msgstr ""
+"GNU Guix をより良くするために、あなたが貢献できるすべての手段をチェックし、世"
 "界規模のボランティアコミュニティに参加してください。"
 
 #. TRANSLATORS: |-separated list of webpage keywords
@@ -1006,12 +1005,10 @@ msgid ""
 "like to help,\n"
 "           and we will do our best to guide you. "
 msgstr ""
-"GNU Guix "
-"はその多くが世界中のボランティアによって開発された巨大なプロジェクトです。"
-"あなたは <1>development メーリングリスト</1>や、Libera Chat IRC "
-"ネットワーク上の <2>#guix チャンネル</2>に自由に参加できます。どのようなヘル"
-"プを受けたいかを教えていただいたら、私たちはベストを尽くしてあなたを導きます"
-"。 "
+"GNU Guix はその多くが世界中のボランティアによって開発された巨大なプロジェクト"
+"です。あなたは <1>development メーリングリスト</1>や、Libera Chat IRC ネット"
+"ワーク上の <2>#guix チャンネル</2>に自由に参加できます。どのようなヘルプを受"
+"けたいかを教えていただいたら、私たちはベストを尽くしてあなたを導きます。 "
 
 #: apps/base/templates/contribute.scm:72
 msgid "Project Management"
@@ -1480,10 +1477,9 @@ msgid ""
 "i686-linux, and dedicated storage</2><3><3.1>Max Delbrück Center for "
 "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgstr ""
-"<1>berlin.guix.gnu.org</1><2>x86_64-linux のための 25 "
-"個のビルドノード、そして専用のストレージを持つビルドファーム</"
-"2><3><3.1>分子医学のための Max Delbrück Center</3."
-"1>（ハードウェアおよびホスティング）</3>"
+"<1>berlin.guix.gnu.org</1><2>x86_64-linux のための 25 個のビルドノード、そし"
+"て専用のストレージを持つビルドファーム</2><3><3.1>分子医学のための Max "
+"Delbrück Center</3.1>（ハードウェアおよびホスティング）</3>"
 
 #: apps/base/templates/donate.scm:130
 msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
@@ -1552,10 +1548,9 @@ msgid ""
 "España, <2>FSF France</2>, and the Free Secure Network Systems Group at the "
 "<3>Technische Universität München</3>."
 msgstr ""
-"過去にハードウェアやホスティングで Guix "
-"を支援したその他の組織および個人にも感謝します。 "
-"<1>フリーソフトウェア財団</1>、GNU España、<2>FSF フランス</2>、そして "
-"<3>Technische Universität München</3> の Free Secure Network Systems "
+"過去にハードウェアやホスティングで Guix を支援したその他の組織および個人にも"
+"感謝します。 <1>フリーソフトウェア財団</1>、GNU España、<2>FSF フランス</2>、"
+"そして <3>Technische Universität München</3> の Free Secure Network Systems "
 "グループ。"
 
 #: apps/base/templates/graphics.scm:16
@@ -1602,8 +1597,8 @@ msgid ""
 "          Distribution” or GuixSD, had its own logo, which is now\n"
 "          deprecated."
 msgstr ""
-"スタンドアロンの Guixは、かつて「Guix System Distribution」または GuixSD "
-"と呼ばれ、独自のロゴがありましたが、現在は非推奨です。"
+"スタンドアロンの Guixは、かつて「Guix System Distribution」または GuixSD と呼"
+"ばれ、独自のロゴがありましたが、現在は非推奨です。"
 
 #: apps/base/templates/graphics.scm:51
 msgid ""
@@ -1659,11 +1654,10 @@ msgid ""
 "browser</1>, or use one of many <2>other clients</2> to join the <3/> "
 "channel on the <4>Libera Chat IRC network.</4>"
 msgstr ""
-"GNU Guix "
-"コミュニティでのチャットしたり、リアルタイムでヘルプを得ることができます。"
-"<1>ウェブブラウザの IRC Client</1>から参加するか、数ある<2>その他のクライアン"
-"ト</2>のどれかを使用して、<4>Libera Chat IRC ネットワーク上の</4> <3/> "
-"チャンネルに参加してください。"
+"GNU Guix コミュニティでリアルタイムにチャットしたり助けを借りたりできます。<1"
+">ウェブブラウザのIRCクライアント</1>や、数ある<2>その他のクライアント</2>のど"
+"れかを使って、<4>Libera ChatのIRCネットワーク</4>上の<3/"
+">チャンネルに参加してください。"
 
 #: apps/base/templates/irc.scm:49
 msgid ""
@@ -1697,8 +1691,9 @@ msgid ""
 "Important information about getting security updates\n"
 "   for your GNU Guix installation, and instructions on how\n"
 "   to report security issues."
-msgstr "GNU Guix のセキュリティアップデートを得るための重要な情報、および、セキュリテ"
-"ィ問題を報告する方法についての説明。"
+msgstr ""
+"GNU Guix のセキュリティアップデートを得るための重要な情報、および、セキュリ"
+"ティ問題を報告する方法についての説明。"
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/security.scm:29
@@ -1790,38 +1785,38 @@ msgid ""
 "directly to the master branch.  There is no “stable” branch that only "
 "receives security fixes."
 msgstr ""
-"Guix は「ローリングリリース」モデルを採用しています。"
-"すべてのセキュリティバグ修正は master ブランチに直接プッシュされます。"
-"セキュリティ修正を受け取るだけの \"stable\" ブランチはありません。"
+"Guix は「ローリングリリース」モデルを採用しています。すべてのセキュリティバグ"
+"修正は master ブランチに直接プッシュされます。セキュリティ修正を受け取るだけ"
+"の \"stable\" ブランチはありません。"
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~Y年~m月~d日"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "ブログメニュー： "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "トピックのアップデートを受け取る"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "ブログのアップデートを受け取る"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "Atom フィード"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "トピックの投稿"
 
@@ -1835,21 +1830,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "<1/> ページ"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "ブログ"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "GNU Guix についてのブログ投稿。"
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "関連するトピック："
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -2068,11 +2063,11 @@ msgid ""
 "you might prefer to use well-tested released images\n"
 "that can be found <4>here.</4>"
 msgstr ""
-"<2/> 上の <1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration."
-"html</1.2></1>（継続的インテグレーションシステム）によってビルドされた最新版 "
-"GNU Guix システムイメージをダウンロードします。これらのイメージは <3>開発版ス"
-"ナップショット</3>で、 <4>ここ</4> から見つけることができる十分にテストされた"
-"リリースイメージを使用した方が良いかもしれません。"
+"<2/> 上の <1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1>"
+"（継続的インテグレーションシステム）によってビルドされた最新版 GNU Guix シス"
+"テムイメージをダウンロードします。これらのイメージは <3>開発版スナップショッ"
+"ト</3>で、 <4>ここ</4> から見つけることができる十分にテストされたリリースイ"
+"メージを使用した方が良いかもしれません。"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
 msgctxt "publication type"
@@ -2278,6 +2273,10 @@ msgstr ""
 "使用されているかを説明する動画のリストです。これらの動画はプロジェクト自身、"
 "ユーザーのコミュニティ、そして独立した評論家および組織など、様々な情報源から"
 "ご提供いただいたものです。"
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "en"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "これは GNU のパッケージです。  "

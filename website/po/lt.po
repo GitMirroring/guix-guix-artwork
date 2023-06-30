@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220914\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
 "PO-Revision-Date: 2023-05-15 17:18+0000\n"
 "Last-Translator: Tautvydas Žukauskas <tautzuk@tutanota.com>\n"
 "Language-Team: Lithuanian <https://translate.fedoraproject.org/projects/guix/"
@@ -16,8 +16,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && ("
-"n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 4.15.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
@@ -269,8 +269,8 @@ msgid ""
 "Made with <1>♥</1> by humans and powered by <2>GNU Guile</2>.  <3>Source "
 "code</3> under the <4>GNU AGPL</4>."
 msgstr ""
-"Su <1>♥</1> sukurta žmonių ir varoma <2>GNU Guile</2>.  <3>Pirminis kodas</"
-"3> pagal <4>GNU AGPL</4>."
+"Su <1>♥</1> sukurta žmonių ir varoma <2>GNU Guile</2>.  <3>Pirminis "
+"kodas</3> pagal <4>GNU AGPL</4>."
 
 #: apps/base/templates/components.scm:51
 msgid "Your location:"
@@ -378,8 +378,8 @@ msgid "Packages"
 msgstr "Paketai"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -428,15 +428,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "Grafika"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "Versti"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " (Puslapis <1/> iš <2/>)"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Puslapis <1/> iš <2/>. Eiti į kitą puslapį: "
 
@@ -508,14 +508,15 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix suteikia <1>pažangiausias paketų valdymo funkcijas<1.1>en</1.1><1."
-"2>Features.html</1.2></1> kaip transakciniai atnaujinimai ir pakeitimų "
-"atšaukimai(roll-backs), atkuriamas\n"
+"GNU Guix suteikia <1>pažangiausias paketų valdymo "
+"funkcijas<1.1>en</1.1><1.2>Features.html</1.2></1> kaip transakciniai "
+"atnaujinimai ir pakeitimų atšaukimai(roll-backs), atkuriamas\n"
 "            kūrimo aplinkas, neprivilegijuotą paketų valdymą, ir\n"
 "            atskirus naudotojo profilius.  Ji naudoja žemo lygio mechanizmus "
-"iš <2>Nix</2> paketų tvarkyklės, bet paketai yra <3>apibrėžti<3.1>en</3.1><3."
-"2>Defining-Packages.html</3.2></3> kaip vietiniai <4>Guile</4> moduliai, "
-"naudojant plėtinius <5>Scheme</5> kalbai—tai daro ją ypač konfigurabilia."
+"iš <2>Nix</2> paketų tvarkyklės, bet paketai yra "
+"<3>apibrėžti<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> kaip "
+"vietiniai <4>Guile</4> moduliai, naudojant plėtinius <5>Scheme</5> kalbai—"
+"tai daro ją ypač konfigurabilia."
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -538,7 +539,7 @@ msgstr ""
 "iki<3>inicijavimo sistemos</3>, ir <4>sistemos "
 "servisų<4.1>en</4.1><4.2>Defining-Services.html</4.2></4>."
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "Prižiūrėtojai"
 
@@ -604,7 +605,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "Pagalbos pašto adresų sąrašas"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -615,16 +616,11 @@ msgstr ""
 "anglų kalba,\n"
 "bet mes taip pat priimame ir kitas kalbas."
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "lt"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "Pranešimas apie klaidas"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -634,11 +630,11 @@ msgstr ""
 "       dar nėra <1>klaidų duomenų bazėje</1>. Jeigu nėra, prašome "
 "<2>pranešti.</2>"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "Vystymo pašto adresų sąrašas"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -646,11 +642,11 @@ msgstr ""
 "Diskusijos apie GNU Guix vystymą. <1> Iki 2013 metų Liepos</1>, bug-Guix "
 "pašto adresų sąrašas atliko šią rolę. "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "Pataisų pašto adresų sąrašas"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -667,11 +663,11 @@ msgstr ""
 "skaitykite <3>vadovą<3.1>en</3.1><3.2>Submitting-Patches.html</3.2></3>.  "
 "<4>Iki 2017 Vasario</4>, guix-devel pašto adresų sąrašas atliko šią rolę."
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "Mokslo pašto adresų sąrašas"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
@@ -679,19 +675,19 @@ msgstr ""
 "Diskusijos abie GNU Guix naudojimą moksliniams tikslams: atkuriami tyrimai, "
 "aukštos kokybės skaičiavimas (HPC) ir dar daugiau."
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "Pakeitimų pašto adresų sąrašas"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "Pranešimai apie pakeitimus padarytus <1>Git saugyklose</1>."
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "Saugumo pašto adresų sąrašas"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -704,16 +700,16 @@ msgstr ""
 "adresuoti\n"
 "       problemas, prieš joms tampant plačiai viešomis."
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "Sysadmin pašto adresų sąrašas"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr ""
 "Privatus pašto adresų sąrašas <1>kūrimo fermos</1> sistemos administravimui."
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -721,27 +717,27 @@ msgstr ""
 "Privatus slapyvardis pasiekti <1>prižiūrėtojų kolektvyą</1>.  Paprastai "
 "neturėtų būti naudojamas aptarti techninius klausimus."
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "GNU sistemos diskusijos pašto adresų sąrašas"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "Diskusija apie platesnės GNU sistemos plėtrą."
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "GNU/Linux-libre pašto adresų sąrašas"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr "Darbo grupė skirta visiškai laisvoms GNU/Linux distribucijoms."
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "GNU Info pašto adresų sąrašas"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "GNU programinės įrangos pranešimai."
 
@@ -1839,34 +1835,34 @@ msgstr ""
 "nukreipiami tiesiai į pagrindinę šaką.  Nėra „stabilios“ šakos, kuri gautų "
 "tik saugumo pataisas."
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~B ~e, ~Y"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "Tinklaraščio meniu: "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "Gauti temų atnaujinimus"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "Gauti tinklaraščio atnaujinimus"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "Atom srautas"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "Įrašai pagal temą"
 
@@ -1880,21 +1876,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "<1/> puslapis"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "Tinklaraštis"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "Tinklaraščio įrašai apie GNU Guix."
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "Panašios temos:"
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -2034,10 +2030,10 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
-"Nuo <1/> versijos atskirą Guix sistemą <2> galima įdiegti <2.1>en</2.1><2.2"
-">System-Installation.html</2.2></2> i686, x86_64, ARMv7, arba AArch64 "
-"įrenginiuose. Ji naudoja <3>Linux-Libre</3> branduolį ir <4>GNU Shepherd</4> "
-"pradinę sistemą. Arba GNU Guix\n"
+"Nuo <1/> versijos atskirą Guix sistemą <2> galima įdiegti "
+"<2.1>en</2.1><2.2>System-Installation.html</2.2></2> i686, x86_64, ARMv7, "
+"arba AArch64 įrenginiuose. Ji naudoja <3>Linux-Libre</3> branduolį ir <4>GNU "
+"Shepherd</4> pradinę sistemą. Arba GNU Guix\n"
 "           gali būti įdiegta kaip papildoma paketų tvarkyklė\n"
 "           Linux pagrindu sukurtose sistemose."
 
@@ -2329,6 +2325,10 @@ msgstr ""
 "srityse. Šie vaizdo įrašai yra iš skirtingų šaltinių; kai kurie ateina iš "
 "paties projekto, kai kurie iš vartotojų bendruomenės, o kai kurie iš "
 "nepriklausomų apžvalgininkų ir organizacijų."
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "lt"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "Tai yra GNU paketas.  "

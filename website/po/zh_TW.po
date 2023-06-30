@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210527\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
 "PO-Revision-Date: 2023-05-09 17:21+0000\n"
 "Last-Translator: Ray Sun <raysun96.ray@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
@@ -80,8 +80,8 @@ msgid ""
 "developed by the <3>GNU Project</3>—which respects the <4>freedom of "
 "computer users</4>. "
 msgstr ""
-"<1>自由。</1>Guix 是 <3>GNU 專案</3>開發的 <2>GNU "
-"作業系統</2>發行版，它尊重<4>電腦使用者的自由</4>。 "
+"<1>自由。</1>Guix 是 <3>GNU 專案</3>開發的 <2>GNU 作業系統</2>發行版，它尊重"
+"<4>電腦使用者的自由</4>。 "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -208,9 +208,8 @@ msgid ""
 "can use it as a package manager on top of any GNU/Linux distribution. This "
 "way, you can benefit from all its conveniences."
 msgstr ""
-"如果不想把 GNU Guix 作為獨立的 GNU/Linux 發行版使用，"
-"您仍然可以把它當作其它任意 GNU/Linux "
-"發行版之上的包管理器。這樣，您仍可以享受它的全部便利。"
+"如果不想把 GNU Guix 作為獨立的 GNU/Linux 發行版使用，您仍然可以把它當作其它任"
+"意 GNU/Linux 發行版之上的包管理器。這樣，您仍可以享受它的全部便利。"
 
 #: apps/base/templates/home.scm:229
 msgid ""
@@ -374,8 +373,8 @@ msgid "Packages"
 msgstr "軟體包"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -424,15 +423,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "圖片"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "翻譯"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " （第 <1/> 頁，共 <2/> 頁）"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "第 <1/> 頁，共 <2/> 頁。轉到其它頁： "
 
@@ -483,8 +482,8 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"Guix 系統是 <1>GNU 作業系統</1>的一個發行版。 它使用 <2>Linux-libre</2> "
-"核心，對 <3>Hurd 核心</3>的支援也在開發中。\n"
+"Guix 系統是 <1>GNU 作業系統</1>的一個發行版。 它使用 <2>Linux-libre</2> 核"
+"心，對 <3>Hurd 核心</3>的支援也在開發中。\n"
 "作為一個 GNU 發行版，它致力於尊重和保護<4>使用者的自由</4>。 因此，它遵守 "
 "<5>GNU 自由作業系統發行版準則</5>。"
 
@@ -502,13 +501,13 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix 提供<1>最先進的軟體包管理功能<1.1>zh-cn</1.1><1.2>Gong-Neng-.html</1"
-".2></1>，例如事務性的升級和回滾、可再現的\n"
+"GNU Guix 提供<1>最先進的軟體包管理功能<1.1>zh-cn</1.1><1.2>Gong-Neng-."
+"html</1.2></1>，例如事務性的升級和回滾、可再現的\n"
 " 構建環境、無特權的包管理和\n"
-" 每個使用者獨立的配置檔案。 它使用了 <2>Nix</2> 包管理器的底層機制，"
-"但軟體包是用擴充套件的 <5>Scheme</5> 語言和原生的 <4>Guile</4> 模組<3>定義<3."
-"1>zh-cn</3.1><3.2>Ding-Yi-Ruan-Jian-Bao-.html</3."
-"2></3>的，因此提供了充足的折騰空間。"
+" 每個使用者獨立的配置檔案。 它使用了 <2>Nix</2> 包管理器的底層機制，但軟體包"
+"是用擴充套件的 <5>Scheme</5> 語言和原生的 <4>Guile</4> 模組<3>定義<3.1>zh-"
+"cn</3.1><3.2>Ding-Yi-Ruan-Jian-Bao-.html</3.2></3>的，因此提供了充足的折騰空"
+"間。"
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -529,7 +528,7 @@ msgstr ""
 "html</2.2></2> 到<3>系統初始化</3>，再到<4>系統服務<4.1>zh-cn</4.1><4.2>Ding-"
 "Yi-Fu-Wu-.html</4.2></4>，都可以用 Scheme 定製。"
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "維護者"
 
@@ -589,7 +588,7 @@ msgstr ""
 msgid "Help Mailing List"
 msgstr "「幫助」郵件列表"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -599,16 +598,11 @@ msgstr ""
 "可以透過郵件從 GNU Guix 社群獲取支援。 儘管我們接受其他語言，\n"
 "但是請儘量使用英文發郵件。"
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "zh-cn"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "Bug 報告"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -617,11 +611,11 @@ msgstr ""
 "如果您在 Guix 裡發現了 Bug，請先檢查\n"
 " 這個 Bug 是否已經在 <1>Bug 資料庫</1>裡了。如果不在，請<2>報修</2>。"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "「開發」郵件列表"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
@@ -629,11 +623,11 @@ msgstr ""
 "GNU Guix 開發相關的交流。在 <1>2013 年 7 月</1>之前，我們使用「bug-Guix」郵件"
 "列表來交流。 "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "「補丁」郵件列表"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -648,29 +642,30 @@ msgstr ""
 "樣提交補丁的介紹。<4>在 2017 年 2 月之前</4>我們使用「guix-devel」郵件列表充"
 "當這個角色。"
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "「Science」郵件列表"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
-msgstr "應用討論 GNU Guix 在科學領域的應用：可再現的研究、高效能計算（HPC）等。"
+msgstr ""
+"應用討論 GNU Guix 在科學領域的應用：可再現的研究、高效能計算（HPC）等。"
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "「Commits」郵件列表"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr "<1>Git 倉庫</1>的提交通知。"
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "「安全」郵件列表"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -681,42 +676,42 @@ msgstr ""
 "</2>中的安全問題。\n"
 " 在這裡提交資訊可以讓 Guix 開發者在問題公開之前先解決問題。"
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "「系統管理員」郵件列表"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr "<1>構建機器叢集</1>系統管理員的私密郵件列表。"
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
 msgstr ""
 "與<1>維護者團隊</1>取得聯絡的私密地址。此地址一般不會用於討論技術問題。"
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "「GNU系統交流」郵件列表"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "用於交流 GNU 作業系統相關的開發工作。"
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
 msgstr "「GNU/Linux-libre」郵件列表"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr "完全自由 GNU/Linux 發行版工作組。"
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "「GNU公告」郵件列表"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "GNU 軟體公告。"
 
@@ -943,8 +938,8 @@ msgid ""
 "           from <1>https://contributor-covenant.org/</1>.  You can find the "
 "full pledge in the <2>CODE-OF-CONDUCT</2> file."
 msgstr ""
-"我們希望提供一個溫馨、友好且沒有騷擾的環境，這樣任何人都可以盡己所能做出貢獻"
-"。\n"
+"我們希望提供一個溫馨、友好且沒有騷擾的環境，這樣任何人都可以盡己所能做出貢"
+"獻。\n"
 "為此，我們的專案使用了「貢獻者契約」，改編自 <1>https://contributor-covenant."
 "org/</1>。\n"
 "您可以從《<2>行為準則</2>》中找到契約全文。"
@@ -1315,7 +1310,8 @@ msgstr "專案倉庫"
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
-msgstr "Cuirass 的原始碼託管於<1>https://git.sv.gnu.org/git/guix/guix-cuirass."
+msgstr ""
+"Cuirass 的原始碼託管於<1>https://git.sv.gnu.org/git/guix/guix-cuirass."
 "git</1>。"
 
 #: apps/base/templates/donate.scm:17
@@ -1445,8 +1441,8 @@ msgid ""
 "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgstr ""
 "<1>berlin.guix.gnu.org</1><2>有 25 個 x86_64-linux 和 i686-linux 構建節點，\n"
-"並有專用儲存設施的構建叢集</2><3><3.1>Max Delbrück 分子醫學中心</3."
-"1>（硬體和託管）</3>"
+"並有專用儲存設施的構建叢集</2><3><3.1>Max Delbrück 分子醫學中心</3.1>（硬體和"
+"託管）</3>"
 
 #: apps/base/templates/donate.scm:130
 msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
@@ -1569,8 +1565,8 @@ msgid ""
 "          (a.k.a. sirgazil).  They are available under the following\n"
 "          terms:"
 msgstr ""
-"GNU Guix 和 GuixSD 的圖示是由 Luis Felipe López Acevedo（即 "
-"sirgazil）設計的。\n"
+"GNU Guix 和 GuixSD 的圖示是由 Luis Felipe López Acevedo（即 sirgazil）設計"
+"的。\n"
 " 它們以如下條款授權釋出："
 
 #: apps/base/templates/graphics.scm:65
@@ -1738,37 +1734,38 @@ msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
 "receives security fixes."
-msgstr "Guix使用“滾動發行”模式。所有的安全更新都直接推到主分支上。我們沒有隻接受安全"
+msgstr ""
+"Guix使用“滾動發行”模式。所有的安全更新都直接推到主分支上。我們沒有隻接受安全"
 "更新的“穩定”分支。"
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "~Y-~m-~d"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "部落格選單： "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "獲取話題更新"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "獲取部落格更新"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "Atom 訂閱"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "按話題分類"
 
@@ -1782,21 +1779,21 @@ msgstr "GNU Guix"
 msgid "Page <1/>"
 msgstr "第<1/>頁"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "部落格"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "關於 GNU Guix 的部落格文章。"
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "相關話題："
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -2231,6 +2228,10 @@ msgid ""
 "from different sources; some come from the project itself, some from the "
 "community of users, and some from independent reviewers and organizations."
 msgstr ""
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "zh-cn"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "這是一個 GNU 軟體包。  "

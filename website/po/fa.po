@@ -5,13 +5,14 @@
 # Danial Behzadi <dani.behzi@ubuntu.com>, 2021, 2022.
 # MohammadSaleh Kamyab <mskf1383@protonmail.com>, 2022.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# a alavi <alirezaalavi.dev@protonmail.com>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-03-15 18:17Z\n"
-"PO-Revision-Date: 2023-03-19 08:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2023-06-12 03:18Z\n"
+"PO-Revision-Date: 2023-06-26 03:35+0000\n"
+"Last-Translator: a alavi <alirezaalavi.dev@protonmail.com>\n"
 "Language-Team: Persian <https://translate.fedoraproject.org/projects/guix/"
 "website/fa/>\n"
 "Language: fa\n"
@@ -19,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 4.18.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -29,12 +30,9 @@ msgid "English"
 msgstr "فارسی"
 
 #: apps/base/templates/home.scm:20
-#, fuzzy
-#| msgctxt "webpage title"
-#| msgid "GNU's advanced distro and transactional package manager"
 msgctxt "webpage title"
 msgid "GNU Guix transactional package manager and distribution"
-msgstr "توزیع پیش‌رفتهٔ گنو و مدیر بستهٔ تراکنشی"
+msgstr "توزیع و مدیر بسته تراکنشی GNU Guix"
 
 #: apps/base/templates/home.scm:22
 msgid ""
@@ -43,10 +41,11 @@ msgid ""
 "   You are free to run the system for any purpose, study how it\n"
 "   works, improve it, and share it with the whole world."
 msgstr ""
-"گیکس توزیعی از سیستمعامل گنوست.\n"
-"   گیکس فنآوریای است که به آزادی کاربران رایانه احترام میگذارد.\n"
-"   آزادید سامانه را به هر منظوری استفاده و روش کارش را مطالعه\n"
-"   کرده، بهبودش دهید و با تمام دنیا همرسانیش کنید."
+"گیکس توزیعی از سیستم عامل گنو است.\n"
+"...گیکس فناوری است که به آزادی کاربران رایانه احترام میگذارد.\n"
+"...شما آزاد هستید که سامانه را برای هر منظوری استفاده کنید، و روش کار آن را "
+"مطالعه\n"
+"...کرده، بهبودش دهید و با تمام دنیا آن را به اشتراک بگذارید."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
@@ -84,8 +83,8 @@ msgid ""
 "developed by the <3>GNU Project</3>—which respects the <4>freedom of "
 "computer users</4>. "
 msgstr ""
-"<1>آزادی.</1> گیکس توزیعی از <2>سیستمعامل گنو</2> است که توسط <3>پروژهٔ گنو</"
-"3> توسعه داده شده است—که به <4>آزادی کاربران رایانه</4> احترام میگذارد. "
+"<1>آزادی.</1> گیکس توزیعی از <2>سیستمعامل گنو</2> است که توسط <3>پروژهٔ "
+"گنو</3> توسعه داده شده است—که به <4>آزادی کاربران رایانه</4> احترام میگذارد. "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -99,12 +98,12 @@ msgid ""
 "configuration<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> "
 "for transparent and reproducible operating systems."
 msgstr ""
-"<1>قابل اتّگا.</1> گیکس از ارتقاهای تراکنشی و عقبگرد، مدیریت بسته بدون "
-"دسترسی ویژه <3>و بیش از اینها<3.1>en</3.1><3.2>Features.html</3.2></3> "
-"<2>پشتیبانی میکند<2.1>en</2.1><2.2>Package-Management.html</2.2></2>.  گیکس "
-"هنگام استفاده به عنوان توزیعی مستقل از <4>پیکربندی سامانهٔ مشروح<4.1>en</4."
-"1><4.2>Using-the-Configuration-System.html</4.2></4> برای سیستمعاملهای شفاّف "
-"و بازتولیدپذیر پشتیبانی میکند."
+"<1>قابل اتّگا.</1> گیکس از ارتقاهای تراکنشی و عقبگرد، مدیریت بسته بدون دسترسی "
+"ویژه <3>و بیش از اینها<3.1>en</3.1><3.2>Features.html</3.2></3> <2>پشتیبانی "
+"میکند<2.1>en</2.1><2.2>Package-Management.html</2.2></2>.  گیکس هنگام "
+"استفاده به عنوان توزیعی مستقل از <4>پیکربندی سامانهٔ "
+"مشروح<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> برای "
+"سیستمعاملهای شفاّف و بازتولیدپذیر پشتیبانی میکند."
 
 #. TRANSLATORS: Defining Packages and System Configuration are
 #. section names in the English (en) manual.
@@ -117,16 +116,13 @@ msgid ""
 msgstr ""
 "<1>هکپذیر.</1> گیکس رابطهای برنامهنویسی <2>شمای اسکیم</2> را شامل زبانهای "
 "مختص دامنهٔ سطحبالا (EDSL) برای <3>تعریف بستهها<3.1>en</3.1><3.2>Defining-"
-"Packages.html</3.2></3> و <4>پیکربندیهای تمامِ سامانه<4.1>en</4.1><4.2"
-">System-Configuration.html</4.2></4> فراهم می کند."
+"Packages.html</3.2></3> و <4>پیکربندیهای تمامِ سامانه<4.1>en</4.1><4.2>System-"
+"Configuration.html</4.2></4> فراهم می کند."
 
 #: apps/base/templates/home.scm:106
-#, fuzzy
-#| msgctxt "button"
-#| msgid "DOWNLOAD v<1/>"
 msgctxt "button"
 msgid "DOWNLOAD"
-msgstr "بارگیری نگارش <1/>"
+msgstr "دانلود"
 
 #: apps/base/templates/home.scm:111
 msgctxt "button"
@@ -233,7 +229,7 @@ msgstr ""
 #: apps/base/templates/home.scm:236
 msgctxt "button"
 msgid "TRY IT OUT!"
-msgstr "بیازماییدش!"
+msgstr "امتحانش کنید!"
 
 #: apps/base/templates/home.scm:243 apps/blog/templates/post-list.scm:50
 msgid "Blog"
@@ -299,7 +295,7 @@ msgstr "گیکس"
 
 #: apps/base/templates/components.scm:396
 msgid "website menu:"
-msgstr "فهرست پایگاه وب:"
+msgstr "فهرست وبسایت:"
 
 #: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
@@ -373,7 +369,7 @@ msgstr "ویکی"
 #: apps/base/templates/components.scm:448
 msgctxt "website menu"
 msgid "IRC Chat"
-msgstr "گپ آی‌آر‌سی"
+msgstr "گپ IRC"
 
 #: apps/base/templates/components.scm:451
 msgctxt "website menu"
@@ -386,8 +382,8 @@ msgid "Packages"
 msgstr "بسته‌ها"
 
 #: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
-#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29
-#: apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38
+#: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
+#: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
 msgctxt "website menu"
 msgid "Blog"
@@ -403,7 +399,7 @@ msgstr "رسانه"
 #: apps/base/templates/components.scm:467
 msgctxt "website menu"
 msgid "Screenshots"
-msgstr "نماگرفت‌ها"
+msgstr "تصویر ها"
 
 #: apps/base/templates/components.scm:470
 msgctxt "website menu"
@@ -414,7 +410,7 @@ msgstr "انتشارات"
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
-msgstr "اعانه"
+msgstr "اهدا"
 
 #: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
 msgctxt "website menu"
@@ -436,15 +432,15 @@ msgctxt "website menu"
 msgid "Graphics"
 msgstr "گرافیک"
 
-#: apps/base/templates/components.scm:504
+#: apps/base/templates/components.scm:505
 msgid "Translate"
 msgstr "بازگردانی"
 
-#: apps/base/templates/components.scm:524
+#: apps/base/templates/components.scm:525
 msgid " (Page <1/> of <2/>)"
 msgstr " (صفحهٔ <1/> از <2/>)"
 
-#: apps/base/templates/components.scm:548
+#: apps/base/templates/components.scm:549
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "صفحهٔ <1/> از <2/>. رفتن به صفحه‌ای دیگر: "
 
@@ -497,8 +493,8 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"سامانهٔ گیکس توزیعی از <1>سیستمعامل گنو</1> است.  از هستهٔ <2>لینوکس لیبره</"
-"2> استفاده میکند، و پشتیبانی از <3>هرد</3> را در دست کار دارد.  به عنوان یک "
+"سامانهٔ گیکس توزیعی از <1>سیستمعامل گنو</1> است.  از هستهٔ <2>لینوکس لیبره</2> "
+"استفاده میکند، و پشتیبانی از <3>هرد</3> را در دست کار دارد.  به عنوان یک "
 "توزیع گنو، نسبت به محترم شمردن\n"
 "             <4>آزادی کاربرانش</4> متعهد است.  همچنین، به <5>خط مشی سامانهٔ "
 "توزیع آزاد گنو</5> پایبند است."
@@ -517,13 +513,13 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"گیکس <1>ویژگیها مدیریت بستهای خارقالعاده<1.1>en</1.1><1.2>Features.html</1."
-"2></1> چون ارتقاهای تراکنشی و عقبگرد، محیطهای ساخت بازتولیدپذیر، مدیریت بسته "
-"بدون دسترسی ویژه و نمایههای مختص کاربر را فراهم میکند.  گیکس از سازوکارهای "
-"سطح پایین مدیر بستهٔ <2>نیکس</2> استفاده میکند، ولی بستههایش با استفاده از "
-"افزونههایی روی زبان <5>اسکیم</5> به شکل پیمانههای بومی <4>گایل</4> <3>تعریف "
-"شدهاند<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> که آن را بسیار "
-"هکپذیر میکند."
+"گیکس <1>ویژگیها مدیریت بستهای خارقالعاده<1.1>en</1.1><1.2>Features."
+"html</1.2></1> چون ارتقاهای تراکنشی و عقبگرد، محیطهای ساخت بازتولیدپذیر، "
+"مدیریت بسته بدون دسترسی ویژه و نمایههای مختص کاربر را فراهم میکند.  گیکس از "
+"سازوکارهای سطح پایین مدیر بستهٔ <2>نیکس</2> استفاده میکند، ولی بستههایش با "
+"استفاده از افزونههایی روی زبان <5>اسکیم</5> به شکل پیمانههای بومی "
+"<4>گایل</4> <3>تعریف شدهاند<3.1>en</3.1><3.2>Defining-Packages."
+"html</3.2></3> که آن را بسیار هکپذیر میکند."
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -544,7 +540,7 @@ msgstr ""
 "نخستین<2.1>en</2.1><2.2>Initial-RAM-Disk.html</2.2></2> تا <3>راهاندازی</3> "
 "و <4>خدمتهای<4.1>en</4.1><4.2>Defining-Services.html</4.2></4> سامانه."
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:211
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
 msgstr "نگه‌دارندگان"
 
@@ -579,19 +575,15 @@ msgstr ""
 
 #: apps/base/data.scm:24
 msgid "IRC Channel"
-msgstr "کانال آی‌آرسی"
+msgstr "کانال IRC"
 
 #: apps/base/data.scm:26
-#, fuzzy
-#| msgid ""
-#| "Join the <1/> channel on the Libera Chat IRC network to\n"
-#| "chat with the community about GNU Guix or to get help in real-time."
 msgid ""
 "Join the <1/> channel on the Libera Chat IRC network to\n"
 "chat with the community about GNU Guix or to get help in real-time."
 msgstr ""
-"به کانال <1> روی شبکهٔ آی‌آرسی لیبرا چت بپیوندید\n"
-"تا با جامعه دربارهٔ گیکس گنو گفت‌وگو کنید یا به صورت زنده راهنمایی بگیرید."
+"به کانال <1> روی شبکهٔ IRC در Libera.Chat بپیوندید تا\n"
+"با جامعه دربارهٔ گیکس گنو گفت‌وگو کنید یا به صورت زنده راهنمایی بگیرید."
 
 #: apps/base/data.scm:34
 msgid "Info Mailing List"
@@ -603,15 +595,15 @@ msgid ""
 "list to receive important announcements sent by the project maintainers (in\n"
 "English)."
 msgstr ""
-"مشترک فهرست پستی کم‌ترافیک </1> شوید\n"
-"تا اطّلاع‌رسانی‌های مهم توسط نگه‌دارندگان پروژه را دریافت کنید\n"
+"مشترک فهرست پستی کم ترافیک <1/> شوید\n"
+"تا اطّلاع رسانی های مهم توسط نگهدارندگان پروژه را دریافت کنید\n"
 "(به انگلیسی)."
 
 #: apps/base/data.scm:45
 msgid "Help Mailing List"
 msgstr "فهرست پستی راهنمایی"
 
-#: apps/base/data.scm:50
+#: apps/base/data.scm:47
 msgid ""
 "Subscribe to the Help mailing list to get support\n"
 "from the GNU Guix community via email.  You can post messages in English\n"
@@ -621,16 +613,11 @@ msgstr ""
 "راهنمایی شوید.  میتوانید پیامها را به انکلیسی بفرستید؛ گرچه زبانهای دیگر را "
 "نیز میپذیریم."
 
-#: apps/base/data.scm:54
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr "fa"
-
-#: apps/base/data.scm:118
+#: apps/base/data.scm:56
 msgid "Bug Reporting"
 msgstr "گزارش اشکال"
 
-#: apps/base/data.scm:120
+#: apps/base/data.scm:58
 msgid ""
 "If you found a bug in Guix, check whether the bug is\n"
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
@@ -639,23 +626,23 @@ msgstr ""
 "اگر مشکلی در گیکس یافتید، بررسی کنید که از پیش در  <1>پایگاه دادهٔ "
 "اشکال‌ها</1> موجود است یا نه. اگر نبود لطفاً <2>گزارشش کنید.</2>"
 
-#: apps/base/data.scm:132
+#: apps/base/data.scm:70
 msgid "Development Mailing List"
 msgstr "فهرست پستی توسعه"
 
-#: apps/base/data.scm:134
+#: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
 msgstr ""
-"بحث دربارهٔ توسعهٔ گیکس گنو. <1> تا جولای ۲۰۱۳</1> سیاههٔ پستی bug-Guix این نقش "
-"را پر می‌کرد. "
+"بحث دربارهٔ توسعهٔ گیکس گنو. <1> تا جولای ۲۰۱۳</1> فهرست پستی bug-Guix این "
+"نقش را پر می‌کرد. "
 
-#: apps/base/data.scm:144
+#: apps/base/data.scm:82
 msgid "Patches Mailing List"
 msgstr "فهرست پستی وصله‌ها"
 
-#: apps/base/data.scm:146
+#: apps/base/data.scm:84
 msgid ""
 "Submission of patches.  Every message sent to this mailing list\n"
 "       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this "
@@ -665,11 +652,11 @@ msgid ""
 "devel mailing list filled that role."
 msgstr ""
 
-#: apps/base/data.scm:165
+#: apps/base/data.scm:103
 msgid "Science Mailing List"
 msgstr "فهرست پستی علمی"
 
-#: apps/base/data.scm:167
+#: apps/base/data.scm:105
 msgid ""
 "Discussions about using GNU Guix for scientific purposes: reproducible "
 "research, high-performance computing (HPC), and more."
@@ -677,19 +664,19 @@ msgstr ""
 "بحث دربارهٔ استفاده از گیکس گنو برای هدفهای علمی: تحقیق بازتولیدپذیر، رایانش "
 "با بازدهی بالا (HPC) و بیشتر."
 
-#: apps/base/data.scm:175
+#: apps/base/data.scm:113
 msgid "Commits Mailing List"
 msgstr "فهرست پستی کامیت‌ها"
 
-#: apps/base/data.scm:177
+#: apps/base/data.scm:115
 msgid "Notifications of commits made to the <1>Git repositories</1>."
-msgstr "آگاهی‌های کامیت‌ها به <1>مخزن گیت</1>."
+msgstr "اطلاع رسانی کامیت‌ها به <1>مخزن گیت</1>."
 
-#: apps/base/data.scm:186
+#: apps/base/data.scm:124
 msgid "Security Mailing List"
 msgstr "فهرست پستی امنیت"
 
-#: apps/base/data.scm:188
+#: apps/base/data.scm:126
 msgid ""
 "This is a private mailing list that anyone can post to to <1>report security "
 "issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting "
@@ -697,15 +684,15 @@ msgid ""
 "       the problem before it is widely publicized."
 msgstr ""
 
-#: apps/base/data.scm:200
+#: apps/base/data.scm:138
 msgid "Sysadmin Mailing List"
 msgstr "فهرست پستی مدیریت سامانه"
 
-#: apps/base/data.scm:202
+#: apps/base/data.scm:140
 msgid "Private mailing list for the <1>build farm</1> system administration."
-msgstr "سیاههٔ پستی خصوصی برای مدیریت سامانهٔ <1>مزرعهٔ ساخت</1>."
+msgstr "فهرست پستی خصوصی برای مدیریت سامانهٔ <1>مزرعهٔ ساخت</1>."
 
-#: apps/base/data.scm:213
+#: apps/base/data.scm:151
 msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
@@ -713,27 +700,27 @@ msgstr ""
 "نام مستعار خصوصی برای رسیدن به <1>جمع نگه‌دارندگان</1>.  عموماً نباید از این "
 "نام برای بحث دربارهٔ مسائل فنی استفاده شود."
 
-#: apps/base/data.scm:225
+#: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
 msgstr "فهرست پستی بحث سامانهٔ گنو"
 
-#: apps/base/data.scm:227
+#: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
 msgstr "گفت‌وگو دربارهٔ توسعهٔ وسیع‌تر سامانهٔ گنو."
 
-#: apps/base/data.scm:232
+#: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
-msgstr "فهرست پستی لینوکس لیبرهٔ گنو"
+msgstr "فهرست پستی GNU/Linux-libre"
 
-#: apps/base/data.scm:234
+#: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr "کارگروه توزیع‌های گنو/لینوکس کاملاً آزاد."
 
-#: apps/base/data.scm:239
+#: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
 msgstr "فهرست پستی اطّلاعات گنو"
 
-#: apps/base/data.scm:241
+#: apps/base/data.scm:179
 msgid "GNU software announcements."
 msgstr "اعلامیه‌های نرم‌افزاری گنو."
 
@@ -748,8 +735,9 @@ msgid ""
 "   information about getting help from the community of users and\n"
 "   developers."
 msgstr ""
-"سیاهه‌ای از منابع دربارهٔ چگونگی استفاده از گیکس گنو، به همراه اطَلاعاتی دربارهٔ "
-"یاری گرفتن از اجتماع کاربران و توسعه‌دهندگان."
+"فهرستی از منابع دربارهٔ چگونگی استفاده از گیکس گنو، به همراه\n"
+"... اطَلاعاتی دربارهٔ یاری گرفتن از اجتماع کاربران و\n"
+"...توسعه‌دهندگان."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/help.scm:26
@@ -919,8 +907,8 @@ msgid ""
 "A list of channels to communicate with GNU Guix users\n"
 "   and developers about anything you want."
 msgstr ""
-"سیاههای از کانالهای ارتباطی کاربران و توسعهدهندگان گیکس گنو دربارهٔ هرچیزی "
-"که میخواهید."
+"سیاههای از کانالهای ارتباطی کاربران و توسعهدهندگان گیکس گنو دربارهٔ هرچیزی که "
+"میخواهید."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/contact.scm:23
@@ -1083,8 +1071,8 @@ msgid ""
 "            be found <1>in the manual<1.1>en</1.1><1.2>Contributing."
 "html</1.2></1>. "
 msgstr ""
-"اطّلاعات دربارهٔ چگونگی افزودن بستهها به توزیع میتواند در <1>راهنما<1.1>en</1"
-".1><1.2>Contributing.html</1.2></1> پیدا شود. "
+"اطّلاعات دربارهٔ چگونگی افزودن بستهها به توزیع میتواند در "
+"<1>راهنما<1.1>en</1.1><1.2>Contributing.html</1.2></1> پیدا شود. "
 
 #: apps/base/templates/contribute.scm:157
 msgid ""
@@ -1420,8 +1408,8 @@ msgid ""
 "Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgstr ""
 "<1>berlin.guix.gnu.org</1><2>مزرعهٔ ساخت با ۲۵ گره برای x86_64-linux و i686-"
-"linux و ذخیرهسازی اختصاصی</2><3><3.1>مرکز مکس دلبروک برای پزشکی مولکولی</"
-"3.1> (سختافزار و میزبانی)</3>"
+"linux و ذخیرهسازی اختصاصی</2><3><3.1>مرکز مکس دلبروک برای پزشکی "
+"مولکولی</3.1> (سختافزار و میزبانی)</3>"
 
 #: apps/base/templates/donate.scm:130
 msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
@@ -1498,8 +1486,8 @@ msgid ""
 "Information about images used for the graphical identity\n"
 "   of GNU Guix and Guix System (formerly “GuixSD”)."
 msgstr ""
-"اطّلاعات دربارهٔ تصویرهای استفاده شده برای هویت گرافیکی گیکس گنو و سامانهٔ "
-"گیکس (GuixSD سابق)."
+"اطّلاعات دربارهٔ تصویرهای استفاده شده برای هویت گرافیکی گیکس گنو و سامانهٔ گیکس "
+"(GuixSD سابق)."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/graphics.scm:22
@@ -1543,8 +1531,8 @@ msgid ""
 "          (a.k.a. sirgazil).  They are available under the following\n"
 "          terms:"
 msgstr ""
-"نامنشانهای گیکس گنو و GuixSD به دست لوییس فلیپ لوپز آکهوهدو (sirgazil) طرّ"
-"احی شده بودند.  آنها طبق شرایط زیر در دسترسند:"
+"نامنشانهای گیکس گنو و GuixSD به دست لوییس فلیپ لوپز آکهوهدو (sirgazil) طرّاحی "
+"شده بودند.  آنها طبق شرایط زیر در دسترسند:"
 
 #: apps/base/templates/graphics.scm:65
 msgid ""
@@ -1678,8 +1666,8 @@ msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"کاربران باید پیش از استخراج یا اجرای بارگیریهایشان، <1>تأییدش<1.1>en</1.1><1."
-"2>Binary-Installation.html</1.2></1> کنند."
+"کاربران باید پیش از استخراج یا اجرای بارگیریهایشان، "
+"<1>تأییدش<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> کنند."
 
 #: apps/base/templates/security.scm:81
 msgid "Security updates"
@@ -1702,34 +1690,34 @@ msgid ""
 "receives security fixes."
 msgstr ""
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr "‏~B ‏~e، ‏~Y"
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr "…"
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
 msgstr "فهرست بلاگ: "
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
 msgstr "گرفتن به‌روز رسانی‌های موضوع"
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
 msgstr "دریافت به روز رسانی‌های بلاگ"
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 msgctxt "button"
 msgid "Atom feed"
 msgstr "خوراک اتم"
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
 msgstr "فرسته‌ها بر حسب موضوع"
 
@@ -1743,21 +1731,21 @@ msgstr "گیکس گنو"
 msgid "Page <1/>"
 msgstr "صفحهٔ <1/>"
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26
 #: apps/blog/templates/tag.scm:26
 msgctxt "webpage title"
 msgid "Blog"
 msgstr "بلاگ"
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
 msgstr "فرستههای بلاگ دربارهٔ گیکس گنو."
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 msgid "Related topics:"
 msgstr "موضوع‌های مرتبط:"
 
-#: apps/blog/templates/post.scm:66
+#: apps/blog/templates/post.scm:67
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -2165,6 +2153,10 @@ msgid ""
 "from different sources; some come from the project itself, some from the "
 "community of users, and some from independent reviewers and organizations."
 msgstr ""
+
+#~ msgctxt "unique lingua code like en or zh-cn"
+#~ msgid "en"
+#~ msgstr "fa"
 
 #~ msgid "This is a GNU package.  "
 #~ msgstr "این یک بستهٔ گنوست.  "
