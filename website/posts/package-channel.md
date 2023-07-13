@@ -256,6 +256,9 @@ haven’t changed):
   (package
     (name "guile")
     (version "3.0.99-git")                          ;funky version number
+    (source (local-file "../.." "guile-checkout"
+                        #:recursive? #t
+                        #:select? vcs-file?))
     …))
 
 ;; Return the package object define above at the end of the module.
