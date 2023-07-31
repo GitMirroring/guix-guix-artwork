@@ -21,5 +21,6 @@
  ("ru_RU" . "ru")
  ("sk_SK" . "sk")
  ("tr_TR" . "tr")
+ ("uk_UA" . "uk")
  ("zh_CN" . "zh-CN")
  ("zh_TW" . "zh-TW"))
