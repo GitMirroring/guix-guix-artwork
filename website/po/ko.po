@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-04-19 05:29+0000\n"
+"PO-Revision-Date: 2023-08-06 02:40+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/guix/"
 "website/ko/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 4.18.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -1691,7 +1691,7 @@ msgid ""
 "   for your GNU Guix installation, and instructions on how\n"
 "   to report security issues."
 msgstr ""
-"설치된 GNU Guix의 보안 업데이트를 받는 법에\n"
+"설치된 GNU Guix의 보안 최신화를 받는 법에\n"
 " 대한 중요한 정보, 그리고 보안 문제를\n"
 " 보고하는 방법에 대한 안내."
 
@@ -1805,11 +1805,11 @@ msgstr "블로그 메뉴: "
 
 #: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
-msgstr "주제 업데이트 가져오기"
+msgstr "주제 최신화 가져오기"
 
 #: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
-msgstr "블로그 업데이트 가져오기"
+msgstr "블로그 최신화 가져오기"
 
 #: apps/blog/templates/components.scm:69
 msgctxt "button"

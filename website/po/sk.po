@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-03-17 13:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"PO-Revision-Date: 2023-08-07 16:21+0000\n"
+"Last-Translator: Marek Felšöci <marek@felsoci.sk>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/guix/"
 "website/sk/>\n"
 "Language: sk\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 4.18.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -1837,7 +1837,7 @@ msgstr ""
 #: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
-msgstr "~e ~B ~Y"
+msgstr "~e. ~B ~Y"
 
 #: apps/blog/templates/components.scm:40
 msgctxt "blog post summary ellipsis"
@@ -2219,7 +2219,7 @@ msgstr "Viac ako kontajnery: Opakovateľné softvérové prostredia s GNU Guix"
 #: apps/media/templates/components.scm:158 apps/media/templates/video.scm:32
 msgctxt "SRFI-19 date->string format"
 msgid "~b ~d, ~Y"
-msgstr "~e ~B ~Y"
+msgstr "~e. ~b. ~Y"
 
 #: apps/media/templates/components.scm:65
 msgid "Playlist: "

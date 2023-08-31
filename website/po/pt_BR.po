@@ -11,13 +11,14 @@
 # Arthur Soares <sheoltown@gmail.com>, 2022.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# Alexandre de Siqueira <alex.desiqueira@igdore.org>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-03-19 08:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"PO-Revision-Date: 2023-08-14 02:21+0000\n"
+"Last-Translator: Alexandre de Siqueira <alex.desiqueira@igdore.org>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
 "projects/guix/website/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -25,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 4.18.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -35,12 +36,9 @@ msgid "English"
 msgstr "Português (Brasil)"
 
 #: apps/base/templates/home.scm:20
-#, fuzzy
-#| msgctxt "webpage title"
-#| msgid "GNU's advanced distro and transactional package manager"
 msgctxt "webpage title"
 msgid "GNU Guix transactional package manager and distribution"
-msgstr "O gerenciador de pacotes transacionais e distro avançados do GNU"
+msgstr "Gerenciador de pacotes transacionais e distribuição avançada GNU Guix"
 
 #: apps/base/templates/home.scm:22
 msgid ""
@@ -919,6 +917,9 @@ msgid ""
 "            to the <1/> channel on irc.libera.chat. There\n"
 "            you can get help about anything related to GNU Guix."
 msgstr ""
+"Para suporte da comunidade em tempo real, você pode conectar\n"
+"            ao canal <1/> em irc.libera.chat. Lá você pode conseguir\n"
+"            ajuda sobre qualquer coisa relacionada ao GNU Guix."
 
 #: apps/base/templates/help.scm:166
 msgid ""
@@ -1181,6 +1182,9 @@ msgid ""
 "as the main programming and extension language for the\n"
 "            components of the system. "
 msgstr ""
+"O código-fonte está no <1>repositório Git principal</1>.  Usamos <2>GNU "
+"Guile</2> como a principal linguagem\n"
+"            de programação e extensão para os componentes do sistema. "
 
 #. TRANSLATORS: Contributing is a section name in the English
 #. (en) manual.
