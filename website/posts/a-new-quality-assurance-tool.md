@@ -1,7 +1,7 @@
 title: A new Quality Assurance tool for Guix
 author: Christopher Baines
 tags: Continuous integration, Quality Assurance
-date: 2023-07-12 16:30:00
+date: 2023-09-12 14:30:00
 ---
 
 Maintaining and expanding Guix's collection of packages can be
