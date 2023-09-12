@@ -54,10 +54,14 @@ system|GNU Hurd|GNU Guix package manager|Security updates") #\|)
       (ul
         (li "Leo Famulari"
           (ul (@ (class "mono"))
-            (li "4F71 6F9A 8FA2 C80E F1B5 E1BA 5E35 F231 DE1A C5E0")))
+              (li (a (@ (href
+                         "https://savannah.gnu.org/people/viewgpg.php?user_id=102024"))
+                     "4F71 6F9A 8FA2 C80E F1B5 E1BA 5E35 F231 DE1A C5E0"))))
         (li "Ludovic Courtès"
           (ul (@ (class "mono"))
-            (li ,ludovics-key)))
+              (li (a (@ (href
+                         "https://savannah.gnu.org/people/viewgpg.php?user_id=15145"))
+                     ,ludovics-key))))
         (li "Tobias Geerinckx-Rice"
           (ul (@ (class "mono"))
               (li (a (@ (href "https://www.tobias.gr/gpg/tobias.gr.gpg"))
