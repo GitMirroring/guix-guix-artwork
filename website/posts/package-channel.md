@@ -252,6 +252,11 @@ haven’t changed):
   #:use-module (guix git-download)   ;for ‘git-predicate’
   …)
 
+(define vcs-file?
+  ;; Return true if the given file is under version control.
+  (or (git-predicate (dirname (dirname (current-source-directory))))
+      (const #t)))                                ;not in a Git checkout
+
 (define-public guile
   (package
     (name "guile")
@@ -365,7 +370,7 @@ transformation options.  We can add them like so:
   …)
 
 (define (package-with-configure-flags p flags)
-  "Return P with FLAGS as addition 'configure' flags."
+  "Return P with FLAGS as additional 'configure' flags."
   (package/inherit p
     (arguments
      (substitute-keyword-arguments (package-arguments p)
