@@ -1,7 +1,7 @@
 title: A build daemon in Guile
 author: Christopher Baines
 tags: Guix Daemon
-date: 2023-10-13 14:30:00
+date: 2023-10-30 09:30:00
 ---
 
 When using Guix, you might be aware of the
