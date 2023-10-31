@@ -4,13 +4,14 @@
 # Julien Lepiller <fedora-account@lepiller.eu>, 2021, 2022, 2023.
 # Julien Lepiller <julien@lepiller.eu>, 2021.
 # Aurelien Coussat <acoussat@mail.fr>, 2022.
+# Rostislav Svoboda <Rostislav.Svoboda@gmail.com>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-03-17 13:20+0000\n"
-"Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
+"POT-Creation-Date: 2023-09-13 03:18Z\n"
+"PO-Revision-Date: 2023-10-23 10:36+0000\n"
+"Last-Translator: Rostislav Svoboda <Rostislav.Svoboda@gmail.com>\n"
 "Language-Team: French <https://translate.fedoraproject.org/projects/guix/"
 "website/fr/>\n"
 "Language: fr\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 5.0.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -81,8 +82,8 @@ msgid ""
 "computer users</4>. "
 msgstr ""
 "<1>Libérateur.</1> Guix est une distribution du <2>système d'exploitation "
-"GNU</2> développé par le <3>projet GNU</3> — qui respecte la <4>la liberté "
-"des utilisateurs et utilisatrices d'ordinateurs</4>. "
+"GNU</2> développé par le <3>projet GNU</3> — qui respecte <4>la liberté des "
+"utilisateurs et utilisatrices d'ordinateurs</4>. "
 
 #. TRANSLATORS: Package Management, Features and Using the
 #. Configuration System are section names in the English (en)
@@ -116,9 +117,9 @@ msgid ""
 msgstr ""
 "<1>Bidouillable.</1> Il fournit des API en <2>Guile Scheme</2>, en "
 "particulier des langages embarqués spécifiques au domaine (EDSL) pour "
-"<3>definir des paquets<3.1>fr</3.1><3.2>Definition-des-paquets."
-"html</3.2></3> et <4>des configurations de systèmes "
-"complets<4.1>fr</4.1><4.2>Configuration-systeme.html</4.2></4>."
+"<3>definir des paquets<3.1>fr</3.1><3.2>Definition-des-paquets.html</3.2></"
+"3> et <4>des configurations de systèmes complets<4.1>fr</4.1><4.2"
+">Configuration-du-systeme.html</4.2></4>."
 
 #: apps/base/templates/home.scm:106
 msgctxt "button"
@@ -1801,24 +1802,24 @@ msgstr ""
 "OpenPGP,\n"
 "envoyez-le à l'un des développeurs Guix suivant avec leur clé OpenPGP :"
 
-#: apps/base/templates/security.scm:66
+#: apps/base/templates/security.scm:70
 msgid "Release signatures"
 msgstr "Signature des versions publiées"
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr ""
 "Les versions de Guix sont signées avec l'une des clés OpenPGP suivantes :"
 
-#: apps/base/templates/security.scm:70
-msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr "Maxim Cournoyer (à partir de la version 1.3.0)"
+#: apps/base/templates/security.scm:74
+msgid "Maxim Cournoyer"
+msgstr "Maxim Cournoyer"
 
-#: apps/base/templates/security.scm:72
-msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès (jusqu'à la version 1.2.0)"
+#: apps/base/templates/security.scm:76
+msgid "Ludovic Courtès"
+msgstr "Ludovic Courtès"
 
-#: apps/base/templates/security.scm:73
+#: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
@@ -1826,11 +1827,11 @@ msgstr ""
 "Vous devriez <1>vérifier<1.1>fr</1.1><1.2>Installation-binaire."
 "html</1.2></1> vos téléchargements avant de les extraire ou de les lancer."
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:85
 msgid "Security updates"
 msgstr "Mises à jour de sécurité"
 
-#: apps/base/templates/security.scm:82
+#: apps/base/templates/security.scm:86
 msgid ""
 "When security vulnerabilities are found in Guix or the packages provided by "
 "Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates."
@@ -1848,7 +1849,7 @@ msgstr ""
 "de diffusion <3.1>info-guix</3.1></3> ; <4/> peut aussi afficher "
 "l'avertissement."
 
-#: apps/base/templates/security.scm:97
+#: apps/base/templates/security.scm:101
 msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
@@ -2352,6 +2353,12 @@ msgstr ""
 "domaines. Ces vidéos proviennent de différentes sources ; certaines viennent "
 "du projet lui-même, certaines de sa communauté, d'autres de commentateurs et "
 "d'organisation indépendantes."
+
+#~ msgid "Maxim Cournoyer (from version 1.3.0)"
+#~ msgstr "Maxim Cournoyer (à partir de la version 1.3.0)"
+
+#~ msgid "Ludovic Courtès (until version 1.2.0)"
+#~ msgstr "Ludovic Courtès (jusqu'à la version 1.2.0)"
 
 #~ msgctxt "unique lingua code like en or zh-cn"
 #~ msgid "en"

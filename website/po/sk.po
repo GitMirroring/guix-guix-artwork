@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-08-07 16:21+0000\n"
+"POT-Creation-Date: 2023-09-13 03:18Z\n"
+"PO-Revision-Date: 2023-10-19 21:36+0000\n"
 "Last-Translator: Marek Felšöci <marek@felsoci.sk>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/guix/"
 "website/sk/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 4.18.2\n"
+"X-Generator: Weblate 5.0.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -1779,23 +1779,23 @@ msgstr ""
 "použitím\n"
 "           jeho OpenPGP kľúča:"
 
-#: apps/base/templates/security.scm:66
+#: apps/base/templates/security.scm:70
 msgid "Release signatures"
 msgstr "Podpisovanie vydaní"
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr "Vydania Guixu sú podpísané jedným z nasledovných OpenPGP kľúčov:"
 
-#: apps/base/templates/security.scm:70
-msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr "Maxim Cournoyer (počnúc verziou 1.3.0)"
+#: apps/base/templates/security.scm:74
+msgid "Maxim Cournoyer"
+msgstr "Maxim Cournoyer"
 
-#: apps/base/templates/security.scm:72
-msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès (až po verziu 1.2.0)"
+#: apps/base/templates/security.scm:76
+msgid "Ludovic Courtès"
+msgstr "Ludovic Courtès"
 
-#: apps/base/templates/security.scm:73
+#: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
@@ -1803,11 +1803,11 @@ msgstr ""
 "Používatelia by si mali pred rozbaľovaním čí spúšťaním stiahnutých súborov "
 "<1>overiť ich pravosť<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1>."
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:85
 msgid "Security updates"
 msgstr "Bezpečnostné aktualizácie"
 
-#: apps/base/templates/security.scm:82
+#: apps/base/templates/security.scm:86
 msgid ""
 "When security vulnerabilities are found in Guix or the packages provided by "
 "Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates."
@@ -1824,7 +1824,7 @@ msgstr ""
 "konferencii <3><3.1>info-guix</3.1></3>; <4/> tiež môže zobrazovať "
 "bezpečnostné upozornenia."
 
-#: apps/base/templates/security.scm:97
+#: apps/base/templates/security.scm:101
 msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
@@ -2319,6 +2319,12 @@ msgstr ""
 "použitie systému v rôznych odvetviach. Tieto videá pochádzajú z rôznych "
 "zdrojov. Niektoré pochádzajú od ľudí z projektu samotného, niektoré poskytlo "
 "spoločenstvo používateľov a iné sú od nezávislých recenzentov a spoločností."
+
+#~ msgid "Maxim Cournoyer (from version 1.3.0)"
+#~ msgstr "Maxim Cournoyer (počnúc verziou 1.3.0)"
+
+#~ msgid "Ludovic Courtès (until version 1.2.0)"
+#~ msgstr "Ludovic Courtès (až po verziu 1.2.0)"
 
 #~ msgctxt "unique lingua code like en or zh-cn"
 #~ msgid "en"

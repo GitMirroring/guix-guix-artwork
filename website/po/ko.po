@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-08-06 02:40+0000\n"
+"POT-Creation-Date: 2023-09-13 03:18Z\n"
+"PO-Revision-Date: 2023-09-20 02:35+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/guix/"
 "website/ko/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.18.2\n"
+"X-Generator: Weblate 5.0.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -1736,23 +1736,23 @@ msgstr ""
 " 그들 각자의 OpenPGP 키를 사용하여 다음 Guix 개발자 중에 한 명에게\n"
 " 이를 전송해주기 바랍니다:"
 
-#: apps/base/templates/security.scm:66
+#: apps/base/templates/security.scm:70
 msgid "Release signatures"
 msgstr "출시 서명"
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr "Guix의 출시는 다음 OpenPGP 키 중에 하나를 사용하여 서명됩니다:"
 
-#: apps/base/templates/security.scm:70
-msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr "Maxim Cournoyer (버전 1.3.0에서)"
+#: apps/base/templates/security.scm:74
+msgid "Maxim Cournoyer"
+msgstr "Maxim Cournoyer"
 
-#: apps/base/templates/security.scm:72
-msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès (버전 1.2.0까지)"
+#: apps/base/templates/security.scm:76
+msgid "Ludovic Courtès"
+msgstr "Ludovic Courtès"
 
-#: apps/base/templates/security.scm:73
+#: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
@@ -1760,11 +1760,11 @@ msgstr ""
 "사용자는 압축을 풀거나 동작하기 전에 이들 내려받기를 <1>검증"
 "<1.1>ko</1.1><1.2>Binary-Installation.html</1.2></1>합니다."
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:85
 msgid "Security updates"
 msgstr "보안 최신화"
 
-#: apps/base/templates/security.scm:82
+#: apps/base/templates/security.scm:86
 msgid ""
 "When security vulnerabilities are found in Guix or the packages provided by "
 "Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates."
@@ -1779,7 +1779,7 @@ msgstr ""
 "권고 태그</2>와 <3><3.1>info-guix</3.1> 전자우편 목록</3>에서 함께 블로그에 "
 "게시됩니다 ;<4/>는 또한 권고를 표시 할 수도 있습니다."
 
-#: apps/base/templates/security.scm:97
+#: apps/base/templates/security.scm:101
 msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
@@ -2272,6 +2272,12 @@ msgstr ""
 "지를 보여주는 동영상 목록입니다. 이 비디오는 다른 출처(원천)에서 왔습니다; 일"
 "부는 프로젝트 자체에서, 일부는 사용자 커뮤니티에서, 그리도 일부는 독립 검토자"
 "와 및 조직에서 제공된 것입니다."
+
+#~ msgid "Maxim Cournoyer (from version 1.3.0)"
+#~ msgstr "Maxim Cournoyer (버전 1.3.0에서)"
+
+#~ msgid "Ludovic Courtès (until version 1.2.0)"
+#~ msgstr "Ludovic Courtès (버전 1.2.0까지)"
 
 #~ msgctxt "unique lingua code like en or zh-cn"
 #~ msgid "en"
