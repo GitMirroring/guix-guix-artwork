@@ -58,11 +58,11 @@ While I think there's a substantial amount of work to do, progress
 towards a Guile guix-daemon has already been made.  Given that things
 in Guix have probably changed since this work has happened, I plan to
 carefully review that existing work (most of which can be found on the
-[`guile-daemon` branch](https://git.savannah.gnu.org/cgit/guix.git/log/?h=guile-daemon)
+[`guile-daemon` branch](https://git.savannah.gnu.org/cgit/guix.git/log/?h=guile-daemon).
 
 The priority for the Guile daemon is backwards compatibility, so the
 plan is to allow switching between the C++ implementation and Guile
-implementation which any issues.  This'll require not making changes
+implementation without any issues.  This'll require not making changes
 to the database schema, and generally doing things in a way which the
 current C++ daemon will understand.
 
