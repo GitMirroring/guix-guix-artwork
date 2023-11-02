@@ -71,9 +71,9 @@ system|GNU Hurd|GNU Guix package manager|Security updates") #\|)
       ,(G_ `(p "Releases of Guix are signed using one of "
                "the following OpenPGP keys:"))
       (ul (li (tt ,maxims-key)
-              (ul ,(G_ `(li "Maxim Cournoyer"))))
+              (ul (li "Maxim Cournoyer")))
           (li (tt ,ludovics-key)
-              (ul ,(G_ `(li "Ludovic Courtès")))))
+              (ul (li "Ludovic Courtès"))))
       ,(G_
         `(p
           "Users should "
