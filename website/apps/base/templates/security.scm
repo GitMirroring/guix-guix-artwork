@@ -57,15 +57,15 @@ system|GNU Hurd|GNU Guix package manager|Security updates") #\|)
               (li (a (@ (href
                          "https://savannah.gnu.org/people/viewgpg.php?user_id=102024"))
                      "4F71 6F9A 8FA2 C80E F1B5 E1BA 5E35 F231 DE1A C5E0"))))
-        (li "Ludovic Courtès"
-          (ul (@ (class "mono"))
-              (li (a (@ (href
-                         "https://savannah.gnu.org/people/viewgpg.php?user_id=15145"))
-                     ,ludovics-key))))
         (li "Tobias Geerinckx-Rice"
           (ul (@ (class "mono"))
               (li (a (@ (href "https://www.tobias.gr/gpg/tobias.gr.gpg"))
-		     "F5BC 5534 C36F 0087 B39D  36EF 1C9D C4FE B9DB 7C4B")))))
+		     "F5BC 5534 C36F 0087 B39D  36EF 1C9D C4FE B9DB 7C4B"))))
+        (li "John Kehayias"
+            (ul (@ (class "mono"))
+                (li (a (@ (href
+                           "https://savannah.gnu.org/people/viewgpg.php?user_id=337887"))
+                       "7E9F 5BF6 1680 4367 127B  7A87 F9E6 9FB8 5A75 54F1")))))
 
       ,(G_ `(h3 "Release signatures"))
       ,(G_ `(p "Releases of Guix are signed using one of "
