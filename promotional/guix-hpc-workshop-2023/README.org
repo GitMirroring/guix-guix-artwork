@@ -1,0 +1,121 @@
+#+TITLE: Guix HPC: First Workshop on Reproducible Software Environments
+#+SUBTITLE: Graphic designs
+#+AUTHOR: Guix people
+
+
+* Summary
+
+#+begin_quote
+«The First Workshop on Reproducible Software Environments for Research
+and High-Performance Computing will take place in Montpellier, France,
+November 8–10, 2023.»
+
+https://hpc.guix.info/events/2023/workshop/
+#+end_quote
+
+This folder contains graphic designs for the event.
+
+
+* Setting up a work environment
+:PROPERTIES:
+:CUSTOM_ID: environment-setup
+:END:
+
+The designs are vector graphics made with [[https://inkscape.org/][Inkscape]]. You can set up an
+environment for editing the files as follows:
+
+#+begin_example
+cd path/to/guix-hpc-workshop
+guix shell -L . --pure -m manifest.scm
+#+end_example
+
+You can then start using Inkscape in the environment. For example:
+
+#+begin_example
+inkscape designs/T-SHIRT-FRONT.svg
+#+end_example
+
+
+* Exporting designs
+
+-----
+*NOTE:* Depending on the intended use of a design, you might need to
+tweak size, color and resolution according to the requirements of the
+target media.
+-----
+
+The =printables= folder contains copies of the designs in common
+formats that are useful for different printing methods. However, it is
+always good to ask your printer for requirements beforehand and
+generate new files accordingly if necessary.
+
+Assumming the [[#environment-setup][work environment]] is set up, you can export the designs
+for different distribution targets. For example, for printing, it is
+common to export PDF documents with 300 DPI:
+
+#+begin_example
+inkscape --export-filename=/tmp/T-SHIRT-FRONT.pdf \
+  --export-dpi=300 designs/T-SHIRT-FRONT.svg
+#+end_example
+
+For screen, you can export a PNG image with default DPI (96):
+
+#+begin_example
+inkscape --export-filename=/tmp/T-SHIRT-FRONT.png designs/T-SHIRT-FRONT.svg
+#+end_example
+
+You can then convert PNG images to other formats to reduce storage
+size or reduce load-time when used on the Web.
+
+
+* T-shirt mockups
+
+The source directory contains mockups that can be useful to show to
+your printer so that they have a better idea of the position and size
+the design should have once printed.
+
++ [[./T-SHIRT-MOCKUP-MEN.png][T-SHIRT-MOCKUP-MEN.png]]
++ [[./T-SHIRT-MOCKUP-WOMEN.png][T-SHIRT-MOCKUP-WOMEN.png]]
+
+
+The =mockups= folder contains their source files.
+
+
+* Copying
+
+Unless otherwise stated, all the designs in this folder are licensed
+under the following terms:
+
+#+begin_quote
+Copyright © 2023 Luis Felipe López Acevedo
+
+Permission is granted to copy, distribute and/or modify this work
+under the terms of the [[https://creativecommons.org/licenses/by-sa/4.0/][Creative Commons Attribution-ShareAlike 4.0
+International License]].
+#+end_quote
+
+
+All the photographs of blank T-shirts in the =mockups= folder are free
+cultural works distributed with the following licenses:
+
+#+begin_verse
+Image:     [[./mockups/T-SHIRT-MEN-FRONT.png][mockups/T-SHIRT-MEN-FRONT.png]]
+Source:    https://www.flickr.com/photos/spreadshirt/24919227995/
+Copyright: © 2016 Spread Group
+License:   https://creativecommons.org/licenses/by/2.0/
+
+Image:     [[./mockups/T-SHIRT-MEN-BACK.png][mockups/T-SHIRT-MEN-BACK.png]]
+Source:    https://www.flickr.com/photos/spreadshirt/24292346303/
+Copyright: © 2016 Spread Group
+License:   https://creativecommons.org/licenses/by/2.0/
+
+Image:     [[./mockups/T-SHIRT-WOMEN-FRONT.png][mockups/T-SHIRT-WOMEN-FRONT.png]]
+Source:    https://www.flickr.com/photos/spreadshirt/24292557313/
+Copyright: © 2016 Spread Group
+License:   https://creativecommons.org/licenses/by/2.0/
+
+Image:     [[./mockups/T-SHIRT-WOMEN-BACK.png][mockups/T-SHIRT-WOMEN-BACK.png]]
+Source:    https://www.flickr.com/photos/spreadshirt/24893137586/
+Copyright: © 2016 Spread Group
+License:   https://creativecommons.org/licenses/by/2.0/
+#+end_verse
