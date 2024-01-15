@@ -1,5 +1,5 @@
 ;;; GNU Guix web site
-;;; Copyright © 2017, 2019, 2020, 2021, 2023 Ludovic Courtès <ludo@gnu.org>
+;;; Copyright © 2017, 2019-2021, 2023-2024 Ludovic Courtès <ludo@gnu.org>
 ;;; Copyright © 2019 Florian Pelz <pelzflorian@pelzflorian.de>
 ;;;
 ;;; This file is part of the GNU Guix web site.
@@ -31,6 +31,8 @@
 (set! %load-path (cons this-directory %load-path))
 
 (use-modules (guix) (gnu)
+             ((gnu packages base)
+              #:select (libc-locales-for-target))
              (gnu packages guile)
              (gnu packages guile-xyz)
              (gnu packages package-management)
@@ -118,6 +120,9 @@
 
 (define (lingua-web-site lingua)
   "Return the web site built for LINGUA."
+  (define glibc-locales
+    (libc-locales-for-target))
+
   (define build
     ;; We need Guile-JSON for 'packages-json-builder'.
     (with-extensions (append (package+propagated-inputs
@@ -166,8 +171,7 @@
 
             ;; So we can read/write UTF-8 files.
             (setenv "GUIX_LOCPATH"
-                    #+(file-append (specification->package "glibc-locales")
-                                   "/lib/locale"))
+                    #+(file-append glibc-locales "/lib/locale"))
 
             ;; Use a sane default.
             (setenv "XDG_CACHE_HOME" "/tmp/.cache")
