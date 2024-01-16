@@ -14,19 +14,19 @@ to
 consolidate GNU Guix for reproducible scientific workflows in
 high-performance computing (HPC).  The three research institutes have
 been using Guix and contributing to it.  The new effort,
-dubbed [Guix-HPC](https://guix-hpc.bordeaux.inria.fr/), hopes to extend
+dubbed [Guix-HPC](https://hpc.guix.info/), hopes to extend
 Guix functionality to better address the needs of HPC users, as well as
 augmenting its package collection.
 
 Guix was not initially designed with HPC in mind.  However, we believe
 it has many good properties both for flexible software deployment on
 clusters, and as a foundation for reproducible scientific workflows.
-The [Guix-HPC blog](https://guix-hpc.bordeaux.inria.fr/) will regularly
+The [Guix-HPC blog](https://hpc.guix.info/) will regularly
 feature articles with HPC “howtos” and stories about our achievements.
 We are thrilled by the opportunities this new effort offers!
 
 To learn more, visit
-the [Guix-HPC Web site](https://guix-hpc.bordeaux.inria.fr/).
+the [Guix-HPC Web site](https://hpc.guix.info/).
 
 #### About GNU Guix
 

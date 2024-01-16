@@ -36,7 +36,7 @@ join:
     tool](https://www.outreachy.org/communities/cfp/gnu-guix/project/improve-the-user-experience-for-the-guix-package-c/).
 
 Finally, we are welcoming one intern as part of the
-[Guix-HPC](https://guix-hpc.bordeaux.inria.fr) effort:
+[Guix-HPC](https://hpc.guix.info) effort:
 
   - Pierre-Antoine Rouby arrived a couple of weeks ago at
     [Inria](https://www.inria.fr/en) for a four-month internship on
@@ -45,7 +45,7 @@ Finally, we are welcoming one intern as part of the
     already contributed a couple of HPC package definitions and will
     next look at tools such as
     [hpcguix-web](https://github.com/UMCUGenetics/hpcguix-web), [`guix
-    pack`](https://guix-hpc.bordeaux.inria.fr/blog/2017/10/using-guix-without-being-root/),
+    pack`](https://hpc.guix.info/blog/2017/10/using-guix-without-being-root/),
     and more.
 
 Gábor Boskovits, Ricardo Wurmus, and Ludovic Courtès will be their

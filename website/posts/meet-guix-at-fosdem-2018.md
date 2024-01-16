@@ -19,7 +19,7 @@ coming days with a couple of talks:
     extension that can be used to _make software deployment a
     first-class citizen_, as illustrated by the [Guix Workflow
     Language](http://guixwl.org), and how this fits with [our vision for
-    HPC](https://guix-hpc.bordeaux.inria.fr).
+    HPC](https://hpc.guix.info).
 	
 We are also organizing a *one-day Guix workshop* where contributors and
 enthusiasts will meet, thanks to the efforts of Manolis Ragkousis and

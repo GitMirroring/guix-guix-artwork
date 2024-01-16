@@ -89,7 +89,7 @@ This may sound a little abstract so let’s look at concrete use cases:
 	This, coupled with the fact that package management operations do
     not require root access, is invaluable notably in the context of
     high-performance computing (HPC) and reproducible science, which the
-    [Guix-HPC effort](https://guix-hpc.bordeaux.inria.fr/) has been
+    [Guix-HPC effort](https://hpc.guix.info/) has been
     focusing on.
 
   - *As a developer*, we hope you’ll enjoy [`guix

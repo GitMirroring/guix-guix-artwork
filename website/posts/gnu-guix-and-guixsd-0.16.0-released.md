@@ -84,7 +84,7 @@ contributed code and packages.  Here are the highlights.
     us to [get rid of our Hurd-specific glibc
     variant](https://git.savannah.gnu.org/cgit/guix.git/commit/?id=2d546858b139e5fcf2cbdf9958a17fd98803ac4c),
     at last!).  Today Guix provides [8,715
-    packages](https://guix-hpc.bordeaux.inria.fr/browse).
+    packages](https://hpc.guix.info/browse).
   - The manual is now partially [translated into
     German](https://www.gnu.org/software/guix/manual/de/html_node/).
     The [French

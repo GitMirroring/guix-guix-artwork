@@ -56,7 +56,7 @@ contributed code and packages.  The highlights include:
   - [`guix-daemon`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix_002ddaemon.html) 
 	has a new `--listen` option, which is particularly useful when
 	[installing Guix on a
-	cluster](https://guix-hpc.bordeaux.inria.fr/blog/2017/11/installing-guix-on-a-cluster/).
+	cluster](https://hpc.guix.info/blog/2017/11/installing-guix-on-a-cluster/).
   - There are [1,211 new
     packages](https://www.gnu.org/software/guix/packages/)—oh, and the
     package list as well as the whole web site have been revamped too,
