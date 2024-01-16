@@ -36,7 +36,11 @@ version 2.33 supports another approach: `ld.so` would search not just the
 `/lib` folder, but also the `glibc-hwcaps` folders, which for x86_64 included
 `/lib/glibc-hwcaps/x86-64-v2`, `/lib/glibc-hwcaps/x86-64-v3` and
 `/lib/glibc-hwcaps/x86-64-v4`, corresponding to the psABI micro-architectures
-of the x86_64 architecture.  This means that if a library was compiled against
+of the x86_64 architecture (*psABI* stands for *processor-specific
+application binary interface* and refers to the
+[document](https://gitlab.com/x86-psABIs/x86-64-ABI) that specifies
+among other things those `x86-64-v*` levels).
+This means that if a library was compiled against
 the baseline of the architecture then it should be installed in `/lib`, but if
 it were compiled a second time, this time using (depending on the build
 instructions) `-march=x86-64-v2`, then the libraries could be installed in
