@@ -21,7 +21,7 @@ are some of the talks that are of particular interest to Guixers:
 ### Saturday, 3rd Febuary
 
   - ["**Making reproducible and publishable large-scale HPC experiments**"](https://fosdem.org/2024/schedule/event/fosdem-2024-2651-making-reproducible-and-publishable-large-scale-hpc-experiments/)
-    by Philippe Swartvagher (10:30 CET). Phillipe will talk about the search for
+    by Philippe Swartvagher (10:30 CET).  Philippe will talk about the search for
     reproducible experiments in high-performance computing (HPC) and how he uses
     Guix in his methododology.
 
