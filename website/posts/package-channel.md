@@ -24,6 +24,10 @@ to their repository to set up Guix-based development
 environments, continuous integration, and continuous delivery—all at
 once.
 
+> **Update**: Check out [the
+> Cookbook](https://guix.gnu.org/cookbook/en/html_node/Software-Development.html)
+> for an up-to-date and translated version of this tutorial!
+
 # Getting started
 
 How do we go about “Guixifying” a repository?  The first step, as we’ve
