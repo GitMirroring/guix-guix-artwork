@@ -43,7 +43,7 @@ system|GNU Hurd|GNU Guix package manager|Security updates") #\|)
         `(p
           "To report sensitive security issues in Guix itself or the
            packages it provides, you can write to the private mailing list "
-          (a (@ (href "https://lists.gnu.org/mailman/listinfo/guix-security"))
+          (a (@ (href "mailto:guix-security@gnu.org"))
              ("guix-security@gnu.org")) ".  This list is monitored by a
            small team of Guix developers."))
       ,(G_
