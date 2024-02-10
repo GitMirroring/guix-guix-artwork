@@ -1,6 +1,6 @@
 title: Guix Days 2024 and FOSDEM recap
 slug: guix-days-2024-recap
-date: 2024-02-07 16:24:00
+date: 2024-02-10 18:00:00
 author: Steve George
 tags: FOSDEM, Guix Days, Talks, Community
 ---
@@ -8,7 +8,7 @@ tags: FOSDEM, Guix Days, Talks, Community
 Guix contributors and users got together in Brussels to explore Guix's status, chat about new ideas and spend some time together enjoying Belgian beer! Here's a recap of what was discussed.
 
 
-## Day 1
+# Day 1
 
 The first day kicked off with an update on the project's health, given by Efraim Flashner representing the project's Maintainer collective. Efraim relayed that the project is doing well, with lots of exciting new features coming into the archive and new users taking part. It was really cool listening to all the new capabilities - thank-you to all our volunteer contributors who are making Guix better! Efraim noted that the introduction of [Teams](https://guix.gnu.org/manual/en/html_node/Teams.html) has improved collaboration - equally, that there's plenty of areas we can improve. For example, concern remains over the "bus factor" in key areas like infrastructure. There's also a desire to release more often as this provides an updated installer and lets us talk about new capabilities.
 
@@ -42,7 +42,7 @@ The rest of the day was taken up with small groups discussing topics:
    which is a manual process.
 
 
-## Day 2
+# Day 2
 
 The second day's sessions:
 
@@ -81,7 +81,7 @@ The second day's sessions:
 - **Guix CLI improvements**: Jonathan coordinated a discussion about the state of the Guix CLI. A consistent, self-explaining and intuitive experience is important for our users. There are 39 top-level commands, that cover all the functionality from package management through to environment and system creation! Various improvements were discussed, such as making extensions available and improving documentation about the REPL work-flow.
 
 
-## FOSDEM 2024 videos
+# FOSDEM 2024 videos
 
 Guix Days 2024 took place just before FOSDEM 2024. FOSDEM was a fantastic two days of interesting talks and conversations. If you'd like to watch the GUIX-related talks the videos are being put online:
 
@@ -103,7 +103,7 @@ Guix Days 2024 took place just before FOSDEM 2024. FOSDEM was a fantastic two da
 - [**Supporting architecture psABIs with GNU Guix**](https://fosdem.org/2024/schedule/event/fosdem-2024-2927-supporting-architecture-psabis-with-gnu-guix/)
     by Efraim Flashner.
 
-## Join Us
+# Join Us
 
 There's lots happening in Guix and many ways to get involved. We're a small and friendly project that values user freedom and a welcoming community. If this recap has inspired your interest, take a look at the [raw notes](https://git.savannah.gnu.org/cgit/guix/maintenance.git/tree/doc/guix-days-2024) and [**join us!**](https://guix.gnu.org/en/contribute/)
 
