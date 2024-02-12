@@ -1,0 +1,114 @@
+#+TITLE: Guix HPC Activity Report 2023
+#+SUBTITLE: Graphic designs
+
+* Summary
+
+The /Guix-HPC Activity Report/ highlights key achievements of [[https://hpc.guix.info/][Guix-HPC]]
+during a given year. This folder contains a cover design for the [[https://gitlab.inria.fr/guix-hpc/website/-/blob/master/drafts/activity-report-2023.md][2023
+report]].
+
+Several designs were proposed, and one of them selected:
+
+1. [[./designs/boxy-cover.svg][./designs/boxy-cover.svg]]
+2. [[./designs/radiance-cover.svg][./designs/radiance-cover.svg]]
+3. [[./designs/orbital-cubes-cover.svg][./designs/orbital-cubes-cover.svg]]
+4. [[./designs/orbital-spheres-cover.svg][./designs/orbital-spheres-cover.svg]]
+5. [[./designs/orbital-spheres-plus-cover.svg][./designs/orbital-spheres-plus-cover.svg]]
+6. *SELECTED:* [[./designs/orbital-cubes-plus-cover.svg][./designs/orbital-cubes-plus-cover.svg]]
+7. [[./designs/orbital-cubes-plusplus-cover.svg][./designs/orbital-cubes-plusplus-cover.svg]]
+
+
+* Preview
+
+This is an example of how the selected design should look when printed.
+
+#+CAPTION: Cover name: Orbital Cubes+
+[[./mockups/orbital-cubes-plus-cover.png]]
+
+
+* Images for printing
+
+The =printables= folder contains copies of the selected design in
+common formats that are useful for different printing
+methods. However, it is always good to ask your printer for
+requirements beforehand and generate new files accordingly if
+necessary (see [[#editing-designs][Editing the designs]] and [[#exporting-designs][Exporting the designs]]).
+
+-----
+*NOTE:* Some printable documents use a transparent background.
+These are intended to be printed on black or dark enough paper.
+-----
+
+
+* Images for the web
+
+The =web-ready= folder contains images that can be published on the
+web to announce the availability of the report.
+
+
+* Editing the designs
+:PROPERTIES:
+:CUSTOM_ID: editing-designs
+:END:
+
+The designs are vector graphics made with [[https://inkscape.org/][Inkscape]]. You can set up an
+environment for editing the files as follows:
+
+#+begin_example
+cd path/to/guix-hpc-activity-report-2023
+guix shell --pure -m manifest.scm
+#+end_example
+
+You can then start using Inkscape in the environment. For example:
+
+#+begin_example
+inkscape designs/boxy-cover.svg
+#+end_example
+
+See [[#exporting-designs][Exporting the designs]] to generate the final images for screen or
+printing.
+
+
+* Exporting the designs
+:PROPERTIES:
+:CUSTOM_ID: exporting-designs
+:END:
+
+-----
+*NOTE:* Depending on the intended use of a design, you might need to
+tweak size, color and resolution according to the requirements of the
+target media.
+-----
+
+Assumming the [[#editing-designs][work environment]] is set up, you can export the designs
+for different distribution targets. For example, for printing, it is
+common to export PDF documents with 300 DPI:
+
+#+begin_example
+inkscape --export-filename=/tmp/guix-hpc-activity-report-2023-cover.pdf \
+  --export-dpi=300 designs/orbital-cubes-plus-cover.svg
+#+end_example
+
+For screen, you can export a PNG image with default DPI (96):
+
+#+begin_example
+inkscape --export-filename=/tmp/guix-hpc-activity-report-2023-cover.png \
+  designs/orbital-cubes-plus-cover.svg
+#+end_example
+
+You can then convert PNG images to other formats to reduce storage
+size or reduce load-time when used on the Web.
+
+
+* Copying
+
+Unless otherwise stated, all the designs in this folder are licensed
+under the following terms:
+
+#+begin_quote
+Copyright © 2024 Luis Felipe López Acevedo
+
+Permission is granted to copy, distribute and/or modify this work
+under the terms of the [[https://creativecommons.org/licenses/by-sa/4.0/][Creative Commons Attribution-ShareAlike 4.0
+International License]].
+#+end_quote
