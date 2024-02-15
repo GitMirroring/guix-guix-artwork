@@ -1,6 +1,6 @@
 ;;; GNU Guix web site
 ;;; Copyright © 2017, 2019-2021, 2023-2024 Ludovic Courtès <ludo@gnu.org>
-;;; Copyright © 2019 Florian Pelz <pelzflorian@pelzflorian.de>
+;;; Copyright © 2019, 2024 Florian Pelz <pelzflorian@pelzflorian.de>
 ;;;
 ;;; This file is part of the GNU Guix web site.
 ;;;
@@ -33,6 +33,7 @@
 (use-modules (guix) (gnu)
              ((gnu packages base)
               #:select (libc-locales-for-target))
+             (gnu packages fonts)
              (gnu packages guile)
              (gnu packages guile-xyz)
              (gnu packages package-management)
@@ -201,7 +202,17 @@
                           (lambda (port) (read port)))
                         lingua)))
               (symlink "guix.html"
-                       (string-append #$output "/" tag "/index.html")))))))
+                       (string-append #$output "/" tag "/index.html")))
+
+            ;; Include the Fira fonts used in
+            ;; website/static/base/css/manual.css.
+            (mkdir-p (string-append #$output "/static/base/fonts"))
+            (map (lambda (file)
+                   (copy-file (string-append #+font-fira-sans
+                                             "/share/fonts/truetype/" file)
+                              (string-append #$output
+                                             "/static/base/fonts/" file)))
+                 '("FiraSans-Bold.ttf" "FiraSans-Regular.ttf"))))))
 
   (computed-file (string-append "guix-web-site-" lingua)
                  build
