@@ -2,13 +2,14 @@
 # Copyright (C) 2020 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2019, 2020, 2021, 2022, 2023.
+# Jonathan Brielmaier <jonathan.brielmaier@web.de>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201005-2\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-03-17 13:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2024-02-04 03:18Z\n"
+"PO-Revision-Date: 2024-02-03 10:36+0000\n"
+"Last-Translator: Jonathan Brielmaier <jonathan.brielmaier@web.de>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/guix/"
 "website/de/>\n"
 "Language: de\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 5.3.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -402,7 +403,7 @@ msgstr "Medien"
 #: apps/base/templates/components.scm:467
 msgctxt "website menu"
 msgid "Screenshots"
-msgstr "Screenshots"
+msgstr "Bildschirmfotos"
 
 #: apps/base/templates/components.scm:470
 msgctxt "website menu"
@@ -871,7 +872,8 @@ msgid ""
 "            available online in various formats. "
 msgstr ""
 "Guix ist eine Distribution des <1>GNU-Betriebssystems</1>. Dokumentation für "
-"GNU-Pakete gibt es online in verschiedenen Formaten."
+"GNU-Pakete gibt\n"
+"es online in verschiedenen Formaten. "
 
 #: apps/base/templates/help.scm:134
 msgid "Browse GNU manuals"
@@ -1083,7 +1085,7 @@ msgid ""
 msgstr ""
 "Die Grafiken und Mediendateien, die in den verschiedenen Komponenten des "
 "Projekts zum Einsatz kommen, stehen im <1>guix-artwork</1>-Repository zur "
-"Verfügung."
+"Verfügung. "
 
 #: apps/base/templates/contribute.scm:116 apps/base/templates/cuirass.scm:57
 msgid "Documentation"
@@ -1101,7 +1103,7 @@ msgstr ""
 "dem Webauftritt gibt, lesen und uns dabei helfen, Fehler zu finden und "
 "Unvollständiges zu ergänzen. Wenn Sie neue Handbücher, Anleitungen und Blog-"
 "Einträge schreiben, können Nutzer und Entwickler leichter erkennen, was wir "
-"tun."
+"tun. "
 
 #: apps/base/templates/contribute.scm:125
 msgid ""
@@ -1110,7 +1112,7 @@ msgid ""
 msgstr ""
 "Hilfe bei der Verbesserung der Dokumentation der von uns <1>in Paketen "
 "angebotenen Software</1> ist eine weitere Möglichkeit, GNU Guix zu "
-"unterstützen."
+"unterstützen. "
 
 #: apps/base/templates/contribute.scm:132
 msgid "Start writing"
@@ -1130,7 +1132,7 @@ msgstr ""
 "Für Hunderte von Programmen, Dokumentation und Medien müssen noch Pakete "
 "geschrieben werden, damit es Benutzer leichter haben, ihre "
 "Lieblingswerkzeuge mit dem Guix-Paketverwaltungsprogramm zu installieren und "
-"das System produktiv zu nutzen."
+"das System produktiv zu nutzen. "
 
 #. TRANSLATORS: Packaging Guidelines is a section name in the
 #. English (en) manual.
@@ -1168,7 +1170,7 @@ msgid ""
 msgstr ""
 "Der Quellcode ist im <1>Haupt-Git-Repository</1> zu finden. Wir benutzen die "
 "Programmier- und Erweiterungssprache <2>GNU Guile</2> für den Großteil der "
-"Programmierung und der Komponenten des Systems."
+"Programmierung und der Komponenten des Systems. "
 
 #. TRANSLATORS: Contributing is a section name in the English
 #. (en) manual.
@@ -1186,7 +1188,7 @@ msgstr ""
 "Abschnitt <3>Mitwirken<3.1>de</3.1><3.2>Mitwirken.html</3.2></3> im Handbuch "
 "lesen, um mehr Details über die Einrichtung Ihrer Entwicklungsumgebung sowie "
 "die Konventionen für Programmierung und Zusammenarbeit zu erfahren, die im "
-"Projekt gelten."
+"Projekt gelten. "
 
 #: apps/base/templates/contribute.scm:205
 msgid "Send a patch"
@@ -1372,14 +1374,15 @@ msgid "Releases"
 msgstr "Veröffentlichungen"
 
 #: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84
+#: apps/base/templates/cuirass.scm:94
 msgid "GPG signature"
 msgstr "GPG-Signatur"
 
-#: apps/base/templates/cuirass.scm:85
+#: apps/base/templates/cuirass.scm:95
 msgid "Project repository"
 msgstr "Projekt-Repository"
 
-#: apps/base/templates/cuirass.scm:86
+#: apps/base/templates/cuirass.scm:96
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
@@ -1781,25 +1784,17 @@ msgstr ""
 "Mail zu übermitteln, senden Sie diese bitte einem der folgenden Guix-"
 "Entwickler unter Nutzung des entsprechenden OpenPGP-Schlüssels:"
 
-#: apps/base/templates/security.scm:66
+#: apps/base/templates/security.scm:70
 msgid "Release signatures"
 msgstr "Signaturen der Veröffentlichungen"
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr ""
 "Veröffentlichungen von Guix werden mit einem der folgenden OpenPGP-Schlüssel "
 "signiert:"
 
-#: apps/base/templates/security.scm:70
-msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr "Maxim Cournoyer (ab Version 1.3.0)"
-
-#: apps/base/templates/security.scm:72
-msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès (bis Version 1.2.0)"
-
-#: apps/base/templates/security.scm:73
+#: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
@@ -1808,11 +1803,11 @@ msgstr ""
 "<1>verifizieren<1.1>de</1.1><1.2>Aus-Binardatei-installieren.html</1.2></1>, "
 "bevor sie diese entpacken oder ausführen."
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:85
 msgid "Security updates"
 msgstr "Sicherheitsaktualisierungen"
 
-#: apps/base/templates/security.scm:82
+#: apps/base/templates/security.scm:86
 msgid ""
 "When security vulnerabilities are found in Guix or the packages provided by "
 "Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates."
@@ -1830,7 +1825,7 @@ msgstr ""
 "eine Nachricht an die <3>Mailing-Liste <3.1>info-guix</3.1></3> versendet. "
 "Der Hinweis kann auch mit <4/> angezeigt werden."
 
-#: apps/base/templates/security.scm:97
+#: apps/base/templates/security.scm:101
 msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
@@ -2331,6 +2326,17 @@ msgstr ""
 "Einsatz kommt, wird gezeigt. Diese Videos stammen aus verschiedenen Quellen, "
 "manche vom Projekt selbst, manche aus der Gemeinde der Nutzer und manche von "
 "unabhängigen Rezensenten oder Organisationen."
+
+#, fuzzy
+#~| msgid "Ludovic Courtès, Ricardo Wurmus"
+#~ msgid "Ludovic Courtès"
+#~ msgstr "Ludovic Courtès, Ricardo Wurmus"
+
+#~ msgid "Maxim Cournoyer (from version 1.3.0)"
+#~ msgstr "Maxim Cournoyer (ab Version 1.3.0)"
+
+#~ msgid "Ludovic Courtès (until version 1.2.0)"
+#~ msgstr "Ludovic Courtès (bis Version 1.2.0)"
 
 #~ msgctxt "unique lingua code like en or zh-cn"
 #~ msgid "en"

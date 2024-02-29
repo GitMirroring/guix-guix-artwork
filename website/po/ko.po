@@ -4,14 +4,14 @@
 # la snesne <lasnesne@lagunposprasihopre.org>, 2021, 2022.
 # simmon <simmon@nplob.com>, 2021, 2022.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2021.
-# 김인수 <simmon@nplob.com>, 2022, 2023.
+# 김인수 <simmon@nplob.com>, 2022, 2023, 2024.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-09-13 03:18Z\n"
-"PO-Revision-Date: 2023-09-20 02:35+0000\n"
+"POT-Creation-Date: 2024-02-04 03:18Z\n"
+"PO-Revision-Date: 2024-02-10 09:20+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/guix/"
 "website/ko/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.0.2\n"
+"X-Generator: Weblate 5.3.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -1331,14 +1331,15 @@ msgid "Releases"
 msgstr "릴리즈"
 
 #: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84
+#: apps/base/templates/cuirass.scm:94
 msgid "GPG signature"
 msgstr "GPG 서명"
 
-#: apps/base/templates/cuirass.scm:85
+#: apps/base/templates/cuirass.scm:95
 msgid "Project repository"
 msgstr "프로젝트 저장소"
 
-#: apps/base/templates/cuirass.scm:86
+#: apps/base/templates/cuirass.scm:96
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
@@ -1743,14 +1744,6 @@ msgstr "출시 서명"
 #: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr "Guix의 출시는 다음 OpenPGP 키 중에 하나를 사용하여 서명됩니다:"
-
-#: apps/base/templates/security.scm:74
-msgid "Maxim Cournoyer"
-msgstr "Maxim Cournoyer"
-
-#: apps/base/templates/security.scm:76
-msgid "Ludovic Courtès"
-msgstr "Ludovic Courtès"
 
 #: apps/base/templates/security.scm:77
 msgid ""
@@ -2193,13 +2186,13 @@ msgstr "<2 />에 의해 <1 /> 게시 됨"
 #. publication is scientific.
 #: apps/media/templates/components.scm:100
 msgid "[Scientific]"
-msgstr "[과학적인]"
+msgstr "[과학]"
 
 #. TRANSLATORS: This is a help text indicating a
 #. publication is scientific.
 #: apps/media/templates/components.scm:103
 msgid "Scientific"
-msgstr "과학적인"
+msgstr "과학"
 
 #. TRANSLATORS: <1/> is a publication type, <2/> is a date, and
 #. <3/> is a list of authors.
@@ -2272,6 +2265,12 @@ msgstr ""
 "지를 보여주는 동영상 목록입니다. 이 비디오는 다른 출처(원천)에서 왔습니다; 일"
 "부는 프로젝트 자체에서, 일부는 사용자 커뮤니티에서, 그리도 일부는 독립 검토자"
 "와 및 조직에서 제공된 것입니다."
+
+#~ msgid "Maxim Cournoyer"
+#~ msgstr "Maxim Cournoyer"
+
+#~ msgid "Ludovic Courtès"
+#~ msgstr "Ludovic Courtès"
 
 #~ msgid "Maxim Cournoyer (from version 1.3.0)"
 #~ msgstr "Maxim Cournoyer (버전 1.3.0에서)"
