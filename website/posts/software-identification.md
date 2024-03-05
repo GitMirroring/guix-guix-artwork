@@ -19,7 +19,7 @@ comments](https://www.regulations.gov/document/CISA-2023-0026-0001); our
 as Guix developers didn’t make it on time to be published, but we’d like
 to share it here.
 
-Software identification for cybersecurity purposes is an crucial topic,
+Software identification for cybersecurity purposes is a crucial topic,
 as the white paper explains in its introduction:
 
 > Effective vulnerability management requires software to be trackable
