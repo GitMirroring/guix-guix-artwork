@@ -343,7 +343,7 @@ label[for=all-dropdowns-hidden] {
 
 /* In title and node titles, use Fira Sans as it is more pleasant and
    more compact than Helvetica.  */
-h1.settitle, h1.top, h2.chapter, h3.section, h4.subsection, h4.subsubsection {
+h1.settitle, h1.top, h2.chapter, h3.section, h4.subsection, h4.subsubsection, h4.footnotes-heading {
     font-family: Fira Sans, sans;
     font-weight: bold;
 }
@@ -354,6 +354,10 @@ h1.settitle, h1.top, h2.chapter, h3.section, h4.subsection, h4.subsubsection {
 div.settitle, div.top, div.chapter, div.section, div.subsection, div.subsubsection {
     font-family: Linux Libertine O, serif;
     font-size: 18px;
+}
+div.footnote {
+    font-family: Linux Libertine O, serif;
+    font-size: 16px;
 }
 
 /* Arrange so fixed-width samples don't look too big compared to Linux
