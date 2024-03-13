@@ -1,7 +1,7 @@
 title: Adventures on the quest for long-term reproducible deployment
 author: Ludovic Courtès
-tags: Reproducibility, Research
-date: 2024-03-13 14:00
+tags: Reproducible builds, Reproducibility, Research
+date: 2024-03-13 15:30
 ---
 
 Rebuilding software five years later, how hard can it be?  It can’t be
@@ -11,7 +11,7 @@ time](https://guix.gnu.org/manual/devel/en/html_node/Invoking-guix-time_002dmach
 and that does a good job at ensuring [reproducible
 builds](https://reproducible-builds.org/docs/definition/), right?
 
-Well, in hindsight, we can tell you: it’s more challenging than it
+In hindsight, we can tell you: it’s more challenging than it
 seems.  Users attempting to travel 5 years back with `guix time-machine`
 are (or *were*) unavoidably going to hit bumps on the road—a real
 problem because that’s one of the use cases Guix aims to support well,
@@ -50,8 +50,11 @@ Type "help", "copyright", "credits" or "license" for more information.
 shell`](https://guix.gnu.org/en/blog/2021/from-guix-environment-to-guix-shell/),
 which didn’t exist back then.)
 It’s only 5 years ago but it’s pretty much remote history on the scale
-of software evolution.  How well does such a command work?  Well, it
-depends.
+of software evolution—in this case, that history comprises major
+changes [in Guix
+itself](https://guix.gnu.org/en/blog/2021/the-big-change/) and
+[in Guile](https://guix.gnu.org/en/blog/2020/guile-3-and-guix/).
+How well does such a command work?  Well, it depends.
 
 The project has two build farms; `bordeaux.guix.gnu.org` has been
 keeping substitutes (pre-built binaries) of everything it built since
