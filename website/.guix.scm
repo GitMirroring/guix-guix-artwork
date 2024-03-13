@@ -211,7 +211,7 @@
                                                      "/share/fonts/truetype/"
                                                      file)
                                       (string-append #$output
-                                                     "/static/base/fonts")))
+                                                     "/themes/initial/fonts")))
                       '("FiraSans-Bold.ttf" "FiraSans-Regular.ttf"))
 
             (for-each (lambda (file)
@@ -219,7 +219,7 @@
                                                      "/share/fonts/truetype/"
                                                      file)
                                       (string-append #$output
-                                                     "/static/base/fonts")))
+                                                     "/themes/initial/fonts")))
                       '("LinLibertine_R.ttf"
                         "LinLibertine_RI.ttf"
                         "LinLibertine_RB.ttf"
