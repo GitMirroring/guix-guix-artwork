@@ -417,3 +417,8 @@ over the host store so that inputs do not need to be transferred and
 copied.
 
 Until then, happy software (re)deployment!
+
+# Acknowledgments
+
+Thanks to Simon Tournier for insightful comments on a previous version
+of this post.
