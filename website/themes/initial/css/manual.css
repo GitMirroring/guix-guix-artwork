@@ -362,7 +362,7 @@ div.footnote {
 
 /* Arrange so fixed-width samples don't look too big compared to Linux
    Libertine text.  */
-samp, code, .example {
+samp, code, .example, .verbatim {
     font-family: monospace;
     font-size: 85%;
 }
