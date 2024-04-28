@@ -124,6 +124,13 @@ Steffen Möller, Geert Smant, Joep de Ligt, Pjotr Prins"
     #:caption (G_ "GNOME desktop environment"))
 
    (screenshot
+    #:title (C_ "screenshot title" "Plasma")
+    #:slug "plasma"
+    #:image (guix-url "static/media/img/plasma.png")
+    #:preview (guix-url "static/media/img/plasma.mini.png")
+    #:caption (G_ "Plasma desktop environment"))
+
+   (screenshot
     #:title (C_ "screenshot title" "Xfce")
     #:slug "xfce"
     #:image (guix-url "static/media/img/xfce.png")
