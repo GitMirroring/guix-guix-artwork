@@ -20,6 +20,7 @@
  ("pt_BR" . "pt-BR")
  ("ru_RU" . "ru")
  ("sk_SK" . "sk")
+ ("sv_SE" . "sv")
  ("tr_TR" . "tr")
  ("uk_UA" . "uk")
  ("zh_CN" . "zh-CN")
