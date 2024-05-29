@@ -104,6 +104,13 @@ Steffen Möller, Geert Smant, Joep de Ligt, Pjotr Prins"
     #:url "https://doi.org/10.1038/s41597-022-01720-9"
     #:date (string->date "2022-09-04" "~Y-~m-~d")
     #:type (C_ "publication type" "Journal article")
+    #:scientific? #true)
+   (publication
+    #:title "Source Code Archiving to the Rescue of Reproducible Deployment"
+    #:authors "Ludovic Courtès, Timothy Sample, Simon Tournier, Stefano Zacchiroli"
+    #:url "https://hal.science/hal-04586520v1"
+    #:date (string->date "2024-05-24" "~Y-~m-~d")
+    #:type (C_ "publication type" "Conference paper")
     #:scientific? #true)))
 
 
