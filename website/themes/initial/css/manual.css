@@ -351,7 +351,8 @@ h1.settitle, h1.top, h2.chapter, h3.section, h4.subsection, h4.subsubsection, h4
 /* Use a serif font for section bodies (this overrides /gnulib/manual.css,
    which currently applies to entire section classes, as opposed to section
    classes for headings only).  */
-div.settitle, div.top, div.chapter, div.section, div.subsection, div.subsubsection {
+div.settitle, div.top, div.chapter, div.section, div.subsection, div.subsubsection,
+div.unnumberedsec, div.unnumberedsubsec {
     font-family: Linux Libertine O, serif;
     font-size: 18px;
 }
