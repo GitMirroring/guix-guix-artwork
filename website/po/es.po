@@ -8,8 +8,9 @@
 # Alejandro Alcaide <alex@blueselene.com>, 2022.
 # Alvaro Tejero Cantero <alvarot@gmail.com>, 2022.
 # Luis Felipe López Acevedo <luis.felipe.la@protonmail.com>, 2022, 2023.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
 # Julen Sansó <julensanso@gmail.com>, 2023.
+# Jason Blackwell <blackwell@disroot.org>, 2024.
 #
 # * Se usa blog como término literal cuando no existe otra alternativa.
 # * Feed se traduce como tablón [de anuncios] cuando es posible.
@@ -17,8 +18,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201117\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-11-23 03:18Z\n"
-"PO-Revision-Date: 2023-12-01 08:40+0000\n"
+"POT-Creation-Date: 2024-06-01 03:18Z\n"
+"PO-Revision-Date: 2024-05-17 09:36+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Spanish <https://translate.fedoraproject.org/projects/guix/"
 "website/es/>\n"
@@ -27,12 +28,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.2.1\n"
+"X-Generator: Weblate 5.5.5\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:76
+#: apps/base/utils.scm:79
 msgid "English"
 msgstr "Español"
 
@@ -2158,6 +2159,7 @@ msgstr ""
 "que pueden encontrarse <4>aquí</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
+#: apps/media/data.scm:113
 msgctxt "publication type"
 msgid "Conference paper"
 msgstr "Documento de sesión"
@@ -2182,76 +2184,85 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Capítulo de libro"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Ingreso al sistema gráfico"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Graphical log-in screen"
 msgstr "Pantalla de ingreso al sistema gráfico"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "GNOME desktop environment"
 msgstr "Entorno de escritorio GNOME"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr "Plasma"
+
+#: apps/media/data.scm:138
+msgid "Plasma desktop environment"
+msgstr "Entorno de escritorio Plasma"
+
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:145
 msgid "Xfce desktop environment"
 msgstr "Entorno de escritorio Xfce"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Máquina virtual"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "Máquina virtual arrancada con 'guix system vm'"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:155
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
 msgstr "El gestor de ventanas Sway ejecutándose sobre wayland"
 
-#: apps/media/data.scm:148
+#: apps/media/data.scm:162
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape y texto en Cirílico"
 
-#: apps/media/data.scm:158
+#: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: Uso diario de Guix"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Bitcoin Construir Sistema de Seguridad"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:187
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Administración del Sistema Reproducible con GNU Guix"
 
-#: apps/media/data.scm:180
+#: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr ""

@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2021 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
-# Marek Felšöci <marek@felsoci.sk>, 2021, 2022, 2023.
+# Marek Felšöci <marek@felsoci.sk>, 2021, 2022, 2023, 2024.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2022, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-09-13 03:18Z\n"
-"PO-Revision-Date: 2023-10-19 21:36+0000\n"
+"POT-Creation-Date: 2024-06-01 03:18Z\n"
+"PO-Revision-Date: 2024-05-31 06:49+0000\n"
 "Last-Translator: Marek Felšöci <marek@felsoci.sk>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/guix/"
 "website/sk/>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.0.2\n"
+"X-Generator: Weblate 5.5.5\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:76
+#: apps/base/utils.scm:79
 msgid "English"
 msgstr "Slovenčina"
 
@@ -1361,14 +1361,15 @@ msgid "Releases"
 msgstr "Vydania"
 
 #: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84
+#: apps/base/templates/cuirass.scm:94
 msgid "GPG signature"
 msgstr "GPG podpis"
 
-#: apps/base/templates/cuirass.scm:85
+#: apps/base/templates/cuirass.scm:95
 msgid "Project repository"
 msgstr "Repozitár projektu"
 
-#: apps/base/templates/cuirass.scm:86
+#: apps/base/templates/cuirass.scm:96
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
@@ -1787,14 +1788,6 @@ msgstr "Podpisovanie vydaní"
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr "Vydania Guixu sú podpísané jedným z nasledovných OpenPGP kľúčov:"
 
-#: apps/base/templates/security.scm:74
-msgid "Maxim Cournoyer"
-msgstr "Maxim Cournoyer"
-
-#: apps/base/templates/security.scm:76
-msgid "Ludovic Courtès"
-msgstr "Ludovic Courtès"
-
 #: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
@@ -2116,6 +2109,7 @@ msgstr ""
 "dostupné <4>tu.</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
+#: apps/media/data.scm:113
 msgctxt "publication type"
 msgid "Conference paper"
 msgstr "Článok zverejnený na konferencii"
@@ -2140,76 +2134,85 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Kapitola v knihe"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Grafické prihlasovanie"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Graphical log-in screen"
 msgstr "Grafická prihlasovacia obrazovka"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "GNOME desktop environment"
 msgstr "Pracovné prostredie GNOME"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr "Plasma"
+
+#: apps/media/data.scm:138
+msgid "Plasma desktop environment"
+msgstr "Pracovné prostredie Plasma"
+
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:145
 msgid "Xfce desktop environment"
 msgstr "Pracovné prostredie Xfce"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Virtuálny stroj"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "Virtuálny stroj spustený pomocou „guix system vm“"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:155
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
 msgstr "Správca okien Sway bežiaci na wayland"
 
-#: apps/media/data.scm:148
+#: apps/media/data.scm:162
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape a použitie cyriliky"
 
-#: apps/media/data.scm:158
+#: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: Každodenné používanie Guixu"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Bezpečnosť zostavovacieho systému Bitcoin"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:187
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Opakovateľná správa systému s GNU Guix"
 
-#: apps/media/data.scm:180
+#: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "Viac ako kontajnery: Opakovateľné softvérové prostredia s GNU Guix"
@@ -2319,6 +2322,12 @@ msgstr ""
 "použitie systému v rôznych odvetviach. Tieto videá pochádzajú z rôznych "
 "zdrojov. Niektoré pochádzajú od ľudí z projektu samotného, niektoré poskytlo "
 "spoločenstvo používateľov a iné sú od nezávislých recenzentov a spoločností."
+
+#~ msgid "Maxim Cournoyer"
+#~ msgstr "Maxim Cournoyer"
+
+#~ msgid "Ludovic Courtès"
+#~ msgstr "Ludovic Courtès"
 
 #~ msgid "Maxim Cournoyer (from version 1.3.0)"
 #~ msgstr "Maxim Cournoyer (počnúc verziou 1.3.0)"

@@ -5,13 +5,14 @@
 # Julien Lepiller <julien@lepiller.eu>, 2021.
 # Aurelien Coussat <acoussat@mail.fr>, 2022.
 # Rostislav Svoboda <Rostislav.Svoboda@gmail.com>, 2023.
+# Noe Lopez <noelopez@free.fr>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-09-13 03:18Z\n"
-"PO-Revision-Date: 2023-10-23 10:36+0000\n"
-"Last-Translator: Rostislav Svoboda <Rostislav.Svoboda@gmail.com>\n"
+"POT-Creation-Date: 2024-06-01 03:18Z\n"
+"PO-Revision-Date: 2024-05-17 09:36+0000\n"
+"Last-Translator: Noe Lopez <noelopez@free.fr>\n"
 "Language-Team: French <https://translate.fedoraproject.org/projects/guix/"
 "website/fr/>\n"
 "Language: fr\n"
@@ -19,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.0.2\n"
+"X-Generator: Weblate 5.5.5\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:76
+#: apps/base/utils.scm:79
 msgid "English"
 msgstr "Français"
 
@@ -117,9 +118,9 @@ msgid ""
 msgstr ""
 "<1>Bidouillable.</1> Il fournit des API en <2>Guile Scheme</2>, en "
 "particulier des langages embarqués spécifiques au domaine (EDSL) pour "
-"<3>definir des paquets<3.1>fr</3.1><3.2>Definition-des-paquets.html</3.2></"
-"3> et <4>des configurations de systèmes complets<4.1>fr</4.1><4.2"
-">Configuration-du-systeme.html</4.2></4>."
+"<3>definir des paquets<3.1>fr</3.1><3.2>Definition-des-paquets."
+"html</3.2></3> et <4>des configurations de systèmes "
+"complets<4.1>fr</4.1><4.2>Configuration-du-systeme.html</4.2></4>."
 
 #: apps/base/templates/home.scm:106
 msgctxt "button"
@@ -1388,14 +1389,15 @@ msgid "Releases"
 msgstr "Versions publiées"
 
 #: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84
+#: apps/base/templates/cuirass.scm:94
 msgid "GPG signature"
 msgstr "Signature GPG"
 
-#: apps/base/templates/cuirass.scm:85
+#: apps/base/templates/cuirass.scm:95
 msgid "Project repository"
 msgstr "Dépôt du projet"
 
-#: apps/base/templates/cuirass.scm:86
+#: apps/base/templates/cuirass.scm:96
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
@@ -1811,14 +1813,6 @@ msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr ""
 "Les versions de Guix sont signées avec l'une des clés OpenPGP suivantes :"
 
-#: apps/base/templates/security.scm:74
-msgid "Maxim Cournoyer"
-msgstr "Maxim Cournoyer"
-
-#: apps/base/templates/security.scm:76
-msgid "Ludovic Courtès"
-msgstr "Ludovic Courtès"
-
 #: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
@@ -2146,6 +2140,7 @@ msgstr ""
 "qui se trouvent <4>ici</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
+#: apps/media/data.scm:113
 msgctxt "publication type"
 msgid "Conference paper"
 msgstr "Papier publié dans une conférence"
@@ -2170,76 +2165,85 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Chapitre de livre"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Connexion graphique"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Graphical log-in screen"
 msgstr "Écran de connexion graphique"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "GNOME desktop environment"
 msgstr "Environnement de bureau GNOME"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr "Plasma"
+
+#: apps/media/data.scm:138
+msgid "Plasma desktop environment"
+msgstr "Environnement de bureau Plasma"
+
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:145
 msgid "Xfce desktop environment"
 msgstr "Environnement de bureau Xfce"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Machine virtuelle"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
-msgstr "Machine virtuelle démarré avec « guix system vm »"
+msgstr "Machine virtuelle démarrée avec « guix system vm »"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:155
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
 msgstr "Gestionnaire de fenêtres Sway lancé sur wayland"
 
-#: apps/media/data.scm:148
+#: apps/media/data.scm:162
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape et du texte en écriture cyrillique"
 
-#: apps/media/data.scm:158
+#: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL : Utilisation quotidienne de Guix"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Sécurité du système de construction de Bitcoin"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:187
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Administration système reproductible avec GNU Guix"
 
-#: apps/media/data.scm:180
+#: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr ""
@@ -2353,6 +2357,12 @@ msgstr ""
 "domaines. Ces vidéos proviennent de différentes sources ; certaines viennent "
 "du projet lui-même, certaines de sa communauté, d'autres de commentateurs et "
 "d'organisation indépendantes."
+
+#~ msgid "Maxim Cournoyer"
+#~ msgstr "Maxim Cournoyer"
+
+#~ msgid "Ludovic Courtès"
+#~ msgstr "Ludovic Courtès"
 
 #~ msgid "Maxim Cournoyer (from version 1.3.0)"
 #~ msgstr "Maxim Cournoyer (à partir de la version 1.3.0)"
