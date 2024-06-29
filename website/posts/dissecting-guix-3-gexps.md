@@ -707,7 +707,7 @@ find useful:
   [post](https://www.systemreboot.net/post/deploy-scripts-using-g-expressions)
   on using g-expressions with `guix deploy`.
 + Marius Bakke's
-  ["Guix Drops" post](https://gexp.no/blog/guix-drops-part-3-g-expressions.html)
+  ["Guix Drops" post](https://web.archive.org/web/20230604153424/https://gexp.no/blog/guix-drops-part-3-g-expressions.html)
   which explains g-expressions in a more "top-down" way.
 + This 2020
   [FOSDEM talk](https://archive.fosdem.org/2020/schedule/event/gexpressionsguile/)
