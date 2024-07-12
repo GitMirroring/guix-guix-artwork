@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-02-04 03:18Z\n"
-"PO-Revision-Date: 2024-02-10 09:20+0000\n"
+"POT-Creation-Date: 2024-06-01 03:18Z\n"
+"PO-Revision-Date: 2024-06-09 20:36+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/guix/"
 "website/ko/>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.3.1\n"
+"X-Generator: Weblate 5.5.5\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:76
+#: apps/base/utils.scm:79
 msgid "English"
 msgstr "한국어"
 
@@ -2062,6 +2062,7 @@ msgstr ""
 "용하는 것이 좋은 <3>개발 스냡샷</3>입니다"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
+#: apps/media/data.scm:113
 msgctxt "publication type"
 msgid "Conference paper"
 msgstr "학술발표대회논문"
@@ -2086,76 +2087,85 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "책 장"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "그래픽 로그인"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Graphical log-in screen"
 msgstr "그래픽 로그인 화면"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "그놈"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "GNOME desktop environment"
 msgstr "그놈 데스크탑 환경"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr "플래즈마(KDE Plasma)"
+
+#: apps/media/data.scm:138
+msgid "Plasma desktop environment"
+msgstr "플래즈마 데스크탑 환경"
+
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:145
 msgid "Xfce desktop environment"
 msgstr "Xfce 데스크탑 환경"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "가상 장비"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "'guix system vm' 명령어로 생성된 가상 머신"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:155
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
 msgstr "wayland와 동작하는 Sway 창 관리자"
 
-#: apps/media/data.scm:148
+#: apps/media/data.scm:162
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "인라이트먼트(Enlightenment)"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape와 키릴 문자"
 
-#: apps/media/data.scm:158
+#: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: 일상 생활에서 Guix 사용"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "비트코인 빌드 시스템 보안"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:187
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "GNU Guix로 재현 가능한 시스템 관리"
 
-#: apps/media/data.scm:180
+#: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "컨테이너 너머: GNU Guix를 이용한 재현 가능한 소프트웨어 환경"
