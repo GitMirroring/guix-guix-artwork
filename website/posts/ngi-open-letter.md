@@ -1,5 +1,5 @@
 title: The European Union must keep funding free software
-authors: The Guix Project
+author: The Guix Project
 date: 2024-07-23 17:30:00
 tags: Community
 ---
