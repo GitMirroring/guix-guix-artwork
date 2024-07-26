@@ -54,7 +54,7 @@ Commission.
 > The open letter below was initially published by [petites
 > singularités](https://ps.zoethical.org/pub/lettre-publique-aux-ncp-au-sujet-de-ngi/).
 > English translation provided by
-> [OW2](https://www.ow2.org/view/Events/The_European_Union_must![](https://)_keep_funding_free_software_open_letter).
+> [OW2](https://www.ow2.org/view/Events/The_European_Union_must_keep_funding_free_software_open_letter).
 
 ## Open Letter to the European Commission
 
