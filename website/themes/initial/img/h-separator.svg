@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   inkscape:export-ydpi="96"
+   inkscape:export-xdpi="96"
+   inkscape:export-filename="./home-page.pdf"
+   sodipodi:docname="h-separator.svg"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   version="1.1"
+   id="svg2"
+   height="1"
+   width="960"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title3542">Guix · Horizontal Separator</title>
+  <defs
+     id="defs4">
+    <linearGradient
+       id="linearGradient13929">
+      <stop
+         id="stop13923"
+         offset="0"
+         style="stop-color:#505050;stop-opacity:0;" />
+      <stop
+         style="stop-color:#2f2f2f;stop-opacity:1;"
+         offset="0.5"
+         id="stop13925" />
+      <stop
+         id="stop13927"
+         offset="1"
+         style="stop-color:#505050;stop-opacity:0;" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient13929"
+       id="linearGradient55344"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.1866502,0,0,1,-88.998764,-625.50001)"
+       x1="75"
+       y1="1008.5"
+       x2="884"
+       y2="1008.5" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#1a1a1a"
+     bordercolor="#ffcc00"
+     borderopacity="1"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="64"
+     inkscape:cx="484.88281"
+     inkscape:cy="1.125"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer11"
+     showgrid="false"
+     inkscape:showpageshadow="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     borderlayer="true"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-global="true"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:snap-page="true"
+     inkscape:bbox-paths="true"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#1a1a1a"
+     showborder="false">
+    <inkscape:grid
+       type="axonomgrid"
+       id="grid14846"
+       spacingy="15.11811"
+       originx="22.677164"
+       originy="-382.49997" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Guix · Horizontal Separator</dc:title>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+        <dc:date>2023-09-21</dc:date>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Luis Felipe López Acevedo</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:language>en</dc:language>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer11"
+     inkscape:label="layer 01"
+     style="display:inline"
+     transform="translate(-1.1e-6,-382.5)">
+    <rect
+       style="fill:#1a1a1a;fill-opacity:1;stroke-width:9.05345;stroke-linecap:round;stroke-dasharray:36.2137, 36.2137"
+       id="rect15844"
+       width="960"
+       height="598.49194"
+       x="0.00018"
+       y="5357.3774" />
+    <rect
+       style="fill:#1a1a1a;fill-opacity:1;stroke:none"
+       id="rect5068"
+       width="960"
+       height="530.0235"
+       x="0.00018"
+       y="5954.8452" />
+    <g
+       id="g67671"
+       transform="matrix(0.3731905,0,0,0.37385455,139.41623,630.90356)"
+       style="stroke-width:2.67721" />
+    <rect
+       inkscape:export-ydpi="90"
+       inkscape:export-xdpi="90"
+       inkscape:export-filename="h-separator.png"
+       y="382.5"
+       x="1.1e-06"
+       height="1"
+       width="960"
+       id="rect55342"
+       style="fill:url(#linearGradient55344);fill-opacity:1;stroke:none;stroke-width:0.999999" />
+  </g>
+</svg>

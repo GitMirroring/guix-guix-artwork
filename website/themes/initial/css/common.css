@@ -21,6 +21,10 @@
     margin-right: auto;
 }
 
+.centered-content {
+    justify-content: center;
+}
+
 .centered-text {
     text-align: center;
 }
@@ -31,6 +35,11 @@
 
 .float-cleaner {
     clear: both;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
 }
 
 .hidden {
@@ -142,6 +151,11 @@
     box-sizing: border-box;
 }
 
+.stack {
+    display: flex;
+    flex-direction: column;
+}
+
 .table-box {
     overflow-x: auto;
 }
@@ -149,6 +163,10 @@
 .download-table-box {
     border: none;
     border-collapse: collapse;
+}
+
+.text-larger {
+    font-size: larger;
 }
 
 .top-shadow-bg {
