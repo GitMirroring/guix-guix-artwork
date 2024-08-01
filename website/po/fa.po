@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-06-26 03:35+0000\n"
+"POT-Creation-Date: 2024-08-02 00:36+0200\n"
+"PO-Revision-Date: 2024-08-01 22:12+0200\n"
 "Last-Translator: a alavi <alirezaalavi.dev@protonmail.com>\n"
 "Language-Team: Persian <https://translate.fedoraproject.org/projects/guix/"
 "website/fa/>\n"
@@ -25,7 +25,7 @@ msgstr ""
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:76
+#: apps/base/utils.scm:79
 msgid "English"
 msgstr "فارسی"
 
@@ -77,174 +77,267 @@ msgstr "نمای کلّی"
 msgid "Summary"
 msgstr "چکیده"
 
-#: apps/base/templates/home.scm:44
+#: apps/base/templates/home.scm:49
 msgid ""
-"<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
-"developed by the <3>GNU Project</3>—which respects the <4>freedom of "
-"computer users</4>. "
+"GNU Guix is a <1>package manager<1.1>en</1.1><1.2>Package-Management."
+"html</1.2></1> for GNU/Linux systems. It is designed to give users <2>more "
+"control</2> over their general-purpose and specialized computing "
+"environments, and make these easier to <3>reproduce over "
+"time<3.1>en</3.1><3.2>Invoking-guix-time_002dmachine.html</3.2></3> and "
+"<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
+"many devices."
 msgstr ""
-"<1>آزادی.</1> گیکس توزیعی از <2>سیستمعامل گنو</2> است که توسط <3>پروژهٔ "
-"گنو</3> توسعه داده شده است—که به <4>آزادی کاربران رایانه</4> احترام میگذارد. "
 
-#. TRANSLATORS: Package Management, Features and Using the
-#. Configuration System are section names in the English (en)
+#: apps/base/templates/home.scm:74
+msgctxt "button"
+msgid "FEATURES"
+msgstr ""
+
+#. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
-#: apps/base/templates/home.scm:65
-msgid ""
-"<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
-"html</2.2></2> transactional upgrades and roll-backs, unprivileged package "
-"management, <3>and more<3.1>en</3.1><3.2>Features.html</3.2></3>.  When used "
-"as a standalone distribution, Guix supports <4>declarative system "
-"configuration<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> "
-"for transparent and reproducible operating systems."
-msgstr ""
-"<1>قابل اتّگا.</1> گیکس از ارتقاهای تراکنشی و عقبگرد، مدیریت بسته بدون دسترسی "
-"ویژه <3>و بیش از اینها<3.1>en</3.1><3.2>Features.html</3.2></3> <2>پشتیبانی "
-"میکند<2.1>en</2.1><2.2>Package-Management.html</2.2></2>.  گیکس هنگام "
-"استفاده به عنوان توزیعی مستقل از <4>پیکربندی سامانهٔ "
-"مشروح<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> برای "
-"سیستمعاملهای شفاّف و بازتولیدپذیر پشتیبانی میکند."
+#: apps/base/templates/home.scm:77
+#, fuzzy
+#| msgid "<1>en</1>Requirements.html"
+msgid "<1>en</1>Features.html"
+msgstr "<1>en</1>Requirements.html"
 
-#. TRANSLATORS: Defining Packages and System Configuration are
-#. section names in the English (en) manual.
-#: apps/base/templates/home.scm:85
+#: apps/base/templates/home.scm:81 apps/base/templates/home.scm:305
+#: apps/base/templates/home.scm:335
+msgctxt "button"
+msgid "DOWNLOAD"
+msgstr "دانلود"
+
+#: apps/base/templates/home.scm:86
+msgctxt "button"
+msgid "CONTRIBUTE"
+msgstr "مشارکت"
+
+#: apps/base/templates/home.scm:98
+msgid "Give Users Control"
+msgstr ""
+
+#: apps/base/templates/home.scm:99
 msgid ""
-"<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-level "
-"embedded domain-specific languages (EDSLs) to <3>define "
-"packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-"system configurations<4.1>en</4.1><4.2>System-Configuration.html</4.2></4>."
+"Users on the same machine can manage their own packages independently from "
+"each other, without superuser privileges."
+msgstr ""
+
+#: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
+msgctxt "button"
+msgid "LEARN MORE"
+msgstr ""
+
+#. TRANSLATORS: Package Management is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:105
+#, fuzzy
+#| msgid "<1>en</1>Requirements.html"
+msgid "<1>en</1>Package-Management.html"
+msgstr "<1>en</1>Requirements.html"
+
+#: apps/base/templates/home.scm:122
+msgid "Reproducible Outputs"
+msgstr ""
+
+#: apps/base/templates/home.scm:123
+msgid ""
+"Guix provides <1>thousands of packages</1> which include desktop "
+"environments, applications, system tools, programming languages and their "
+"data and other digital artifacts which work as the building blocks for "
+"creating <2>reproducible<2.1/>https://en.wikipedia.org/wiki/"
+"Reproducible_builds</2> shell environments, containers and systems for "
+"different computing needs."
+msgstr ""
+
+#. TRANSLATORS: Defining Packages is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:142
+msgid "Package<1>en</1><2>Defining-Packages.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix shell is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:152
+msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix container is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:162
+msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
+msgstr ""
+
+#. TRANSLATORS: System Configuration is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:172
+#, fuzzy
+#| msgid "<1>en</1>System-Installation.html"
+msgid "Systems<1>en</1><2>System-Configuration.html</2>"
+msgstr "<1>en</1>System-Installation.html"
+
+#: apps/base/templates/home.scm:184
+msgid "Build an environment today"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix time-machine is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:188
+msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
+msgstr ""
+
+#. TRANSLATORS: The * indicates there's more information in another place.
+#: apps/base/templates/home.scm:192
+msgid "Get the same environment in the future<1>*</1>"
+msgstr ""
+
+#: apps/base/templates/home.scm:200
+#, fuzzy
+#| msgctxt "button"
+#| msgid "ALL PACKAGES"
+msgctxt "button"
+msgid "EXPLORE PACKAGES"
+msgstr "تمامی بسته‌ها"
+
+#: apps/base/templates/home.scm:213
+msgid "One Language for Everything"
+msgstr ""
+
+#: apps/base/templates/home.scm:214
+#, fuzzy
+#| msgid ""
+#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
+#| "level embedded domain-specific languages (EDSLs) to <3>define "
+#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
+#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
+#| "html</4.2></4>."
+msgid ""
+"Use Guile Scheme APIs, including high-level embedded domain-specific "
+"languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
 "<1>هکپذیر.</1> گیکس رابطهای برنامهنویسی <2>شمای اسکیم</2> را شامل زبانهای "
 "مختص دامنهٔ سطحبالا (EDSL) برای <3>تعریف بستهها<3.1>en</3.1><3.2>Defining-"
 "Packages.html</3.2></3> و <4>پیکربندیهای تمامِ سامانه<4.1>en</4.1><4.2>System-"
 "Configuration.html</4.2></4> فراهم می کند."
 
-#: apps/base/templates/home.scm:106
+#: apps/base/templates/home.scm:218
 msgctxt "button"
-msgid "DOWNLOAD"
-msgstr "دانلود"
-
-#: apps/base/templates/home.scm:111
-msgctxt "button"
-msgid "CONTRIBUTE"
-msgstr "مشارکت"
-
-#: apps/base/templates/home.scm:118
-msgid "Discover Guix"
-msgstr "کشف گیکس"
-
-#: apps/base/templates/home.scm:120
-msgid ""
-"Guix comes with thousands of packages which include applications, system "
-"tools, documentation, fonts, and other digital goods readily available for "
-"installing with the <1>GNU Guix</1> package manager."
+msgid "CHECK THE API"
 msgstr ""
-"گیکس با هزاران بسته که شامل برنامه‌ها، ابزارهای سامانه‌ای، مستندات، قلم‌ها، و "
-"دیگر کالاهای دیجیتال آماده، که برای نصب با مدیر بستهٔ <1>گیکس گنو</1> "
-"موجودند، همراه است."
 
-#: apps/base/templates/home.scm:136
+#. TRANSLATORS: Programming Interface is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:221
+#, fuzzy
+#| msgid "<1>en</1>Binary-Installation.html"
+msgid "<1>en</1>Programming-Interface.html"
+msgstr "<1>en</1>Binary-Installation.html"
+
+#: apps/base/templates/home.scm:227
 msgctxt "button"
-msgid "ALL PACKAGES"
-msgstr "تمامی بسته‌ها"
+msgid "WHAT'S GUILE"
+msgstr ""
 
-#: apps/base/templates/home.scm:142
-msgid "Instructional videos"
-msgstr "ویدیوهای آموزشی"
+#: apps/base/templates/home.scm:244
+msgid "All of It, Free Software"
+msgstr ""
 
-#: apps/base/templates/home.scm:155
-msgctxt "button"
-msgid "ALL VIDEOS"
-msgstr "همهٔ ویدیوها"
+#: apps/base/templates/home.scm:245
+msgid ""
+"Guix is a GNU Project—which respects the freedom of computer users. You are "
+"free to use, study, modify, and share Guix and all the packages it provides."
+msgstr ""
 
-#: apps/base/templates/home.scm:162
-msgid "GNU Guix in your field"
+#: apps/base/templates/home.scm:261
+msgid "GNU Guix in Your Field"
 msgstr "گیکس گنو در زمینهٔ شما"
 
-#: apps/base/templates/home.scm:164
-msgid ""
-"Read some stories about how people are using GNU Guix in\n"
-"their daily lives."
-msgstr ""
-"داستانهایی دربارهٔ این که افراد چگونه از گیکس گنو\n"
-"در زندگی روزمرهشان استفاده میکنند بخوانید."
-
-#: apps/base/templates/home.scm:175
+#: apps/base/templates/home.scm:268
 msgctxt "button"
 msgid "SOFTWARE DEVELOPMENT"
 msgstr "توسعهٔ نرم‌افزاری"
 
-#: apps/base/templates/home.scm:180
+#: apps/base/templates/home.scm:273
 msgctxt "button"
 msgid "BIOINFORMATICS"
 msgstr "زیست‌انفورماتیک"
 
-#: apps/base/templates/home.scm:185
+#: apps/base/templates/home.scm:278
 msgctxt "button"
 msgid "HIGH PERFORMANCE COMPUTING"
 msgstr "رایانش با عملکرد بالا"
 
-#: apps/base/templates/home.scm:190
+#: apps/base/templates/home.scm:283
 msgctxt "button"
 msgid "RESEARCH"
 msgstr "تحقیق"
 
-#: apps/base/templates/home.scm:195
+#: apps/base/templates/home.scm:288
 msgctxt "button"
 msgid "ALL FIELDS..."
 msgstr "همهٔ زمینه‌ها…"
 
-#: apps/base/templates/home.scm:202
-msgid "GNU Guix in other GNU/Linux distros"
-msgstr "گیکس گنو در دیگر توزیع‌های گنو/لینوکس"
+#: apps/base/templates/home.scm:300
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Guix"
+msgid "Get Guix"
+msgstr "گیکس"
 
-#: apps/base/templates/home.scm:213
+#: apps/base/templates/home.scm:301
 msgid ""
-"Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://audio-"
-"video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minute, 30 "
-"seconds)."
+"You can use Guix on top of any GNU/Linux distribution of your preference. It "
+"won't clash with your distro's package manager."
 msgstr ""
-"ویدیو: <1>آزمایش گیکس روی یک توزیع گنو/لینوکسی دیگر <1.1/>https://audio-"
-"video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (۱ دقیقه، ۳۰ "
-"ثانیه)."
 
-#: apps/base/templates/home.scm:224
+#: apps/base/templates/home.scm:322
+#, fuzzy
+#| msgctxt "download page title"
+#| msgid "GNU Guix System on Linux"
+msgid "Get the Guix System"
+msgstr "سامانهٔ گیکس گنو روی لینوکس"
+
+#: apps/base/templates/home.scm:323
 msgid ""
-"If you don't use GNU Guix as a standalone GNU/Linux distribution, you still "
-"can use it as a package manager on top of any GNU/Linux distribution. This "
-"way, you can benefit from all its conveniences."
+"A complete GNU operating system harnessing all the capabilities of the Guix "
+"software. Spawned by Guix itself."
 msgstr ""
-"اگر از گیکس گنو به عنوان یک توزیع گنو/لینوکس مستقل استفاده نکردهاید، "
-"میتوانید از آن به عنوان مدیر بستهای روی هر توزیع گنو/لینوکسی استفاده کنید. "
-"از این طریق، میتوانید از همهٔ راحتی آن بهرهمند شوید."
 
-#: apps/base/templates/home.scm:229
-msgid ""
-"Guix won't interfere with the package manager that comes with your "
-"distribution. They can live together."
-msgstr ""
-"گیکس با مدیر بستهٔ همراه توزیع‌تان دچار تداخل نمی‌شود. آن‌ها می‌توانند کنار هم "
-"زندگی کنند."
-
-#: apps/base/templates/home.scm:236
+#: apps/base/templates/home.scm:326
 msgctxt "button"
-msgid "TRY IT OUT!"
-msgstr "امتحانش کنید!"
+msgid "OVERVIEW"
+msgstr ""
 
-#: apps/base/templates/home.scm:243 apps/blog/templates/post-list.scm:50
+#. TRANSLATORS: System installation is a section name in the
+#. English (en) manual.
+#. TRANSLATORS: System Installation is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:329 apps/download/data.scm:31
+msgid "<1>en</1>System-Installation.html"
+msgstr "<1>en</1>System-Installation.html"
+
+#: apps/base/templates/home.scm:351
+msgid "Instructional Videos"
+msgstr "ویدیوهای آموزشی"
+
+#: apps/base/templates/home.scm:364
+msgctxt "button"
+msgid "ALL VIDEOS"
+msgstr "همهٔ ویدیوها"
+
+#: apps/base/templates/home.scm:372 apps/blog/templates/post-list.scm:50
 msgid "Blog"
 msgstr "بلاگ"
 
-#: apps/base/templates/home.scm:250
+#: apps/base/templates/home.scm:379
 msgctxt "button"
 msgid "ALL POSTS"
 msgstr "تمامی فرسته‌ها"
 
-#: apps/base/templates/home.scm:256 apps/base/templates/contact.scm:36
+#: apps/base/templates/home.scm:387 apps/base/templates/contact.scm:36
 msgid "Contact"
 msgstr "تماس"
 
-#: apps/base/templates/home.scm:263
+#: apps/base/templates/home.scm:394
 msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "تمامی رسانه‌های تماس"
@@ -635,8 +728,8 @@ msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
 msgstr ""
-"بحث دربارهٔ توسعهٔ گیکس گنو. <1> تا جولای ۲۰۱۳</1> فهرست پستی bug-Guix این "
-"نقش را پر می‌کرد. "
+"بحث دربارهٔ توسعهٔ گیکس گنو. <1> تا جولای ۲۰۱۳</1> فهرست پستی bug-Guix این نقش "
+"را پر می‌کرد. "
 
 #: apps/base/data.scm:82
 msgid "Patches Mailing List"
@@ -1268,14 +1361,15 @@ msgid "Releases"
 msgstr "ارائه‌ها"
 
 #: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84
+#: apps/base/templates/cuirass.scm:94
 msgid "GPG signature"
 msgstr "امضای GPG"
 
-#: apps/base/templates/cuirass.scm:85
+#: apps/base/templates/cuirass.scm:95
 msgid "Project repository"
 msgstr "مخزن پروژه"
 
-#: apps/base/templates/cuirass.scm:86
+#: apps/base/templates/cuirass.scm:96
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
@@ -1645,23 +1739,15 @@ msgid ""
 "           respective OpenPGP key:"
 msgstr ""
 
-#: apps/base/templates/security.scm:66
+#: apps/base/templates/security.scm:70
 msgid "Release signatures"
 msgstr "امضاهای ارائه"
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr "ارائه‌های گیکس با یکی از کلیدهای OpenPGP زیر امضا شده‌اند:"
 
-#: apps/base/templates/security.scm:70
-msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr "ماکسیم کورنویِر (از نگارش ۱٫۳٫۰)"
-
-#: apps/base/templates/security.scm:72
-msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "لودوویک کورتِس (تا نگارش ۱٫۲٫۰)"
-
-#: apps/base/templates/security.scm:73
+#: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
@@ -1669,11 +1755,11 @@ msgstr ""
 "کاربران باید پیش از استخراج یا اجرای بارگیریهایشان، "
 "<1>تأییدش<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> کنند."
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:85
 msgid "Security updates"
 msgstr "به‌روز رسانی‌های امنیتی"
 
-#: apps/base/templates/security.scm:82
+#: apps/base/templates/security.scm:86
 msgid ""
 "When security vulnerabilities are found in Guix or the packages provided by "
 "Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates."
@@ -1683,7 +1769,7 @@ msgid ""
 "list</3>; <4/> may also display the advisory."
 msgstr ""
 
-#: apps/base/templates/security.scm:97
+#: apps/base/templates/security.scm:101
 msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
@@ -1770,12 +1856,6 @@ msgstr "سامانهٔ گیکس گنو <1/>"
 #: apps/download/data.scm:23
 msgid "USB/DVD ISO installer of the standalone Guix System."
 msgstr "نصب‌کنندهٔ ایزوی یواس‌بی/دی‌وی‌دی برای سامانهٔ مستقل گیگس."
-
-#. TRANSLATORS: System installation is a section name in the
-#. English (en) manual.
-#: apps/download/data.scm:31
-msgid "<1>en</1>System-Installation.html"
-msgstr "<1>en</1>System-Installation.html"
 
 #: apps/download/data.scm:35
 msgctxt "download page title"
@@ -1953,6 +2033,7 @@ msgid ""
 msgstr ""
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
+#: apps/media/data.scm:113
 msgctxt "publication type"
 msgid "Conference paper"
 msgstr "مقالهٔ کنفرانس"
@@ -1977,76 +2058,87 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "فصل کتاب"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "ورود گرافیکی"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Graphical log-in screen"
 msgstr "صفحهٔ ورود گرافیکی"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "گنوم"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "GNOME desktop environment"
 msgstr "محیط میزکار گنوم"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr ""
+
+#: apps/media/data.scm:138
+#, fuzzy
+#| msgid "Xfce desktop environment"
+msgid "Plasma desktop environment"
+msgstr "محیط میزکار Xfce"
+
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:145
 msgid "Xfce desktop environment"
 msgstr "محیط میزکار Xfce"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "ماشین مجازی"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "ماشین مجازی آغاز شده با «guix system vm»"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:155
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "سوی"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
 msgstr "مدیر پنجرهٔ سوی روی وی‌لند"
 
-#: apps/media/data.scm:148
+#: apps/media/data.scm:162
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "انلایتمنت"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "انلایتمنت، اینک‌اسکیپ و متن سیریلیک"
 
-#: apps/media/data.scm:158
+#: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "‏SeaGL: استفادهٔ روزمره از گیکس"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "امنیت سامانهٔ ساخت بیت‌کوین"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:187
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "مدیریت سامانهٔ بازتولیدپذیر با گیکس گنو"
 
-#: apps/media/data.scm:180
+#: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "فراتر از بارگنج‌ها: محیط‌های نرم‌افزاری بازتولیدپذیر با گیکس گنو"
@@ -2153,6 +2245,88 @@ msgid ""
 "from different sources; some come from the project itself, some from the "
 "community of users, and some from independent reviewers and organizations."
 msgstr ""
+
+#~ msgid ""
+#~ "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating "
+#~ "system</2> developed by the <3>GNU Project</3>—which respects the "
+#~ "<4>freedom of computer users</4>. "
+#~ msgstr ""
+#~ "<1>آزادی.</1> گیکس توزیعی از <2>سیستمعامل گنو</2> است که توسط <3>پروژهٔ "
+#~ "گنو</3> توسعه داده شده است—که به <4>آزادی کاربران رایانه</4> احترام "
+#~ "میگذارد. "
+
+#~ msgid ""
+#~ "<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
+#~ "html</2.2></2> transactional upgrades and roll-backs, unprivileged "
+#~ "package management, <3>and more<3.1>en</3.1><3.2>Features."
+#~ "html</3.2></3>.  When used as a standalone distribution, Guix supports "
+#~ "<4>declarative system configuration<4.1>en</4.1><4.2>Using-the-"
+#~ "Configuration-System.html</4.2></4> for transparent and reproducible "
+#~ "operating systems."
+#~ msgstr ""
+#~ "<1>قابل اتّگا.</1> گیکس از ارتقاهای تراکنشی و عقبگرد، مدیریت بسته بدون "
+#~ "دسترسی ویژه <3>و بیش از اینها<3.1>en</3.1><3.2>Features.html</3.2></3> "
+#~ "<2>پشتیبانی میکند<2.1>en</2.1><2.2>Package-Management.html</2.2></2>.  "
+#~ "گیکس هنگام استفاده به عنوان توزیعی مستقل از <4>پیکربندی سامانهٔ "
+#~ "مشروح<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> برای "
+#~ "سیستمعاملهای شفاّف و بازتولیدپذیر پشتیبانی میکند."
+
+#~ msgid "Discover Guix"
+#~ msgstr "کشف گیکس"
+
+#~ msgid ""
+#~ "Guix comes with thousands of packages which include applications, system "
+#~ "tools, documentation, fonts, and other digital goods readily available "
+#~ "for installing with the <1>GNU Guix</1> package manager."
+#~ msgstr ""
+#~ "گیکس با هزاران بسته که شامل برنامه‌ها، ابزارهای سامانه‌ای، مستندات، قلم‌ها، "
+#~ "و دیگر کالاهای دیجیتال آماده، که برای نصب با مدیر بستهٔ <1>گیکس گنو</1> "
+#~ "موجودند، همراه است."
+
+#~ msgid ""
+#~ "Read some stories about how people are using GNU Guix in\n"
+#~ "their daily lives."
+#~ msgstr ""
+#~ "داستانهایی دربارهٔ این که افراد چگونه از گیکس گنو\n"
+#~ "در زندگی روزمرهشان استفاده میکنند بخوانید."
+
+#~ msgid "GNU Guix in other GNU/Linux distros"
+#~ msgstr "گیکس گنو در دیگر توزیع‌های گنو/لینوکس"
+
+#~ msgid ""
+#~ "Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://"
+#~ "audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 "
+#~ "minute, 30 seconds)."
+#~ msgstr ""
+#~ "ویدیو: <1>آزمایش گیکس روی یک توزیع گنو/لینوکسی دیگر <1.1/>https://audio-"
+#~ "video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (۱ دقیقه، ۳۰ "
+#~ "ثانیه)."
+
+#~ msgid ""
+#~ "If you don't use GNU Guix as a standalone GNU/Linux distribution, you "
+#~ "still can use it as a package manager on top of any GNU/Linux "
+#~ "distribution. This way, you can benefit from all its conveniences."
+#~ msgstr ""
+#~ "اگر از گیکس گنو به عنوان یک توزیع گنو/لینوکس مستقل استفاده نکردهاید، "
+#~ "میتوانید از آن به عنوان مدیر بستهای روی هر توزیع گنو/لینوکسی استفاده "
+#~ "کنید. از این طریق، میتوانید از همهٔ راحتی آن بهرهمند شوید."
+
+#~ msgid ""
+#~ "Guix won't interfere with the package manager that comes with your "
+#~ "distribution. They can live together."
+#~ msgstr ""
+#~ "گیکس با مدیر بستهٔ همراه توزیع‌تان دچار تداخل نمی‌شود. آن‌ها می‌توانند کنار هم "
+#~ "زندگی کنند."
+
+#~ msgctxt "button"
+#~ msgid "TRY IT OUT!"
+#~ msgstr "امتحانش کنید!"
+
+#~ msgid "Maxim Cournoyer (from version 1.3.0)"
+#~ msgstr "ماکسیم کورنویِر (از نگارش ۱٫۳٫۰)"
+
+#~ msgid "Ludovic Courtès (until version 1.2.0)"
+#~ msgstr "لودوویک کورتِس (تا نگارش ۱٫۲٫۰)"
 
 #~ msgctxt "unique lingua code like en or zh-cn"
 #~ msgid "en"

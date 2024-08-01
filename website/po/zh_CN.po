@@ -18,8 +18,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-06-26 12:59+0000\n"
+"POT-Creation-Date: 2024-08-02 00:36+0200\n"
+"PO-Revision-Date: 2024-08-01 23:28+0200\n"
 "Last-Translator: Yi Cao <cygauss@outlook.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_CN/>\n"
@@ -33,7 +33,7 @@ msgstr ""
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:76
+#: apps/base/utils.scm:79
 msgid "English"
 msgstr "简体中文"
 
@@ -79,166 +79,259 @@ msgstr "概览"
 msgid "Summary"
 msgstr "概要"
 
-#: apps/base/templates/home.scm:44
+#: apps/base/templates/home.scm:49
 msgid ""
-"<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
-"developed by the <3>GNU Project</3>—which respects the <4>freedom of "
-"computer users</4>. "
+"GNU Guix is a <1>package manager<1.1>en</1.1><1.2>Package-Management."
+"html</1.2></1> for GNU/Linux systems. It is designed to give users <2>more "
+"control</2> over their general-purpose and specialized computing "
+"environments, and make these easier to <3>reproduce over "
+"time<3.1>en</3.1><3.2>Invoking-guix-time_002dmachine.html</3.2></3> and "
+"<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
+"many devices."
 msgstr ""
-"<1>自由。</1>Guix 是一个由 <3>GNU 项目</3>开发的 <2>GNU 操作系统</2>发行版，"
-"它尊重<4>计算机用户的自由</4>。 "
 
-#. TRANSLATORS: Package Management, Features and Using the
-#. Configuration System are section names in the English (en)
+#: apps/base/templates/home.scm:74
+msgctxt "button"
+msgid "FEATURES"
+msgstr ""
+
+#. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
-#: apps/base/templates/home.scm:65
-msgid ""
-"<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
-"html</2.2></2> transactional upgrades and roll-backs, unprivileged package "
-"management, <3>and more<3.1>en</3.1><3.2>Features.html</3.2></3>.  When used "
-"as a standalone distribution, Guix supports <4>declarative system "
-"configuration<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> "
-"for transparent and reproducible operating systems."
-msgstr ""
-"<1>可靠。</1>Guix<2> 支持<2.1>zh-cn</2.1><2.2>Ruan-Jian-Bao-Guan-Li-."
-"html</2.2></2>事务性的升级和回滚操作、无特权包管理<3>等功能<3.1>zh-"
-"cn</3.1><3.2>Gong-Neng-.html</3.2></3>。作为独立发行版时，Guix 支持通过<4>声"
-"明系统的配置<4.1>zh-cn</4.1><4.2>Shi-Yong-Pei-Zhi-Xi-Tong-.html</4.2></4>来得"
-"到透明的和可复现的操作系统。"
+#: apps/base/templates/home.scm:77
+msgid "<1>en</1>Features.html"
+msgstr "<1>zh-cn</1>Gong-Neng-.html"
 
-#. TRANSLATORS: Defining Packages and System Configuration are
-#. section names in the English (en) manual.
-#: apps/base/templates/home.scm:85
+#: apps/base/templates/home.scm:81 apps/base/templates/home.scm:305
+#: apps/base/templates/home.scm:335
+msgctxt "button"
+msgid "DOWNLOAD"
+msgstr "下载"
+
+#: apps/base/templates/home.scm:86
+msgctxt "button"
+msgid "CONTRIBUTE"
+msgstr "贡献"
+
+#: apps/base/templates/home.scm:98
+msgid "Give Users Control"
+msgstr ""
+
+#: apps/base/templates/home.scm:99
 msgid ""
-"<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-level "
-"embedded domain-specific languages (EDSLs) to <3>define "
-"packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-"system configurations<4.1>en</4.1><4.2>System-Configuration.html</4.2></4>."
+"Users on the same machine can manage their own packages independently from "
+"each other, without superuser privileges."
+msgstr ""
+
+#: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
+msgctxt "button"
+msgid "LEARN MORE"
+msgstr ""
+
+#. TRANSLATORS: Package Management is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:105
+msgid "<1>en</1>Package-Management.html"
+msgstr "<1>zh-cn</1>Ruan-Jian-Bao-Guan-Li-.html"
+
+#: apps/base/templates/home.scm:122
+msgid "Reproducible Outputs"
+msgstr ""
+
+#: apps/base/templates/home.scm:123
+msgid ""
+"Guix provides <1>thousands of packages</1> which include desktop "
+"environments, applications, system tools, programming languages and their "
+"data and other digital artifacts which work as the building blocks for "
+"creating <2>reproducible<2.1/>https://en.wikipedia.org/wiki/"
+"Reproducible_builds</2> shell environments, containers and systems for "
+"different computing needs."
+msgstr ""
+
+#. TRANSLATORS: Defining Packages is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:142
+msgid "Package<1>en</1><2>Defining-Packages.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix shell is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:152
+msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix container is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:162
+msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
+msgstr ""
+
+#. TRANSLATORS: System Configuration is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:172
+msgid "Systems<1>en</1><2>System-Configuration.html</2>"
+msgstr "系统<1>zh-cn</1><2>Xi-Tong-Pei-Zhi-.html</2>"
+
+#: apps/base/templates/home.scm:184
+msgid "Build an environment today"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix time-machine is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:188
+msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
+msgstr ""
+
+#. TRANSLATORS: The * indicates there's more information in another place.
+#: apps/base/templates/home.scm:192
+msgid "Get the same environment in the future<1>*</1>"
+msgstr ""
+
+#: apps/base/templates/home.scm:200
+#, fuzzy
+#| msgctxt "button"
+#| msgid "ALL PACKAGES"
+msgctxt "button"
+msgid "EXPLORE PACKAGES"
+msgstr "所有软件包"
+
+#: apps/base/templates/home.scm:213
+msgid "One Language for Everything"
+msgstr ""
+
+#: apps/base/templates/home.scm:214
+#, fuzzy
+#| msgid ""
+#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
+#| "level embedded domain-specific languages (EDSLs) to <3>define "
+#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
+#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
+#| "html</4.2></4>."
+msgid ""
+"Use Guile Scheme APIs, including high-level embedded domain-specific "
+"languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
 "<1>可扩展。</1>Guix 提供 <2>Guile Scheme</2> 编程接口，以及高级嵌入式领域特定"
 "语言（EDSL），透过此您可以<3>定义软件包<3.1>zh-cn</3.1><3.2>Ding-Yi-Ruan-"
 "Jian-Bao-.html</3.2></3>和<4>整个操作系统的配置<4.1>zh-cn</4.1><4.2>Xi-Tong-"
 "Pei-Zhi-.html</4.2></4>。"
 
-#: apps/base/templates/home.scm:106
+#: apps/base/templates/home.scm:218
 msgctxt "button"
-msgid "DOWNLOAD"
-msgstr "下载"
-
-#: apps/base/templates/home.scm:111
-msgctxt "button"
-msgid "CONTRIBUTE"
-msgstr "贡献"
-
-#: apps/base/templates/home.scm:118
-msgid "Discover Guix"
-msgstr "发现 Guix"
-
-#: apps/base/templates/home.scm:120
-msgid ""
-"Guix comes with thousands of packages which include applications, system "
-"tools, documentation, fonts, and other digital goods readily available for "
-"installing with the <1>GNU Guix</1> package manager."
+msgid "CHECK THE API"
 msgstr ""
-"Guix 附带了数千个软件包，包括应用程序、系统工具、文档、字体和其他数字产品，您"
-"可以随时通过 <1>GNU Guix</1> 包管理器安装它们。"
 
-#: apps/base/templates/home.scm:136
+#. TRANSLATORS: Programming Interface is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:221
+msgid "<1>en</1>Programming-Interface.html"
+msgstr "<1>zh-cn</1>Bian-Cheng-Jie-Kou-.html"
+
+#: apps/base/templates/home.scm:227
 msgctxt "button"
-msgid "ALL PACKAGES"
-msgstr "所有软件包"
+msgid "WHAT'S GUILE"
+msgstr ""
 
-#: apps/base/templates/home.scm:142
-msgid "Instructional videos"
-msgstr "指导视频"
+#: apps/base/templates/home.scm:244
+msgid "All of It, Free Software"
+msgstr ""
 
-#: apps/base/templates/home.scm:155
-msgctxt "button"
-msgid "ALL VIDEOS"
-msgstr "所有视频"
+#: apps/base/templates/home.scm:245
+msgid ""
+"Guix is a GNU Project—which respects the freedom of computer users. You are "
+"free to use, study, modify, and share Guix and all the packages it provides."
+msgstr ""
 
-#: apps/base/templates/home.scm:162
-msgid "GNU Guix in your field"
+#: apps/base/templates/home.scm:261
+msgid "GNU Guix in Your Field"
 msgstr "GNU Guix 在您的领域中的应用"
 
-#: apps/base/templates/home.scm:164
-msgid ""
-"Read some stories about how people are using GNU Guix in\n"
-"their daily lives."
-msgstr "看看大家在各自日常生活中如何使用 GNU Guix 。"
-
-#: apps/base/templates/home.scm:175
+#: apps/base/templates/home.scm:268
 msgctxt "button"
 msgid "SOFTWARE DEVELOPMENT"
 msgstr "软件开发"
 
-#: apps/base/templates/home.scm:180
+#: apps/base/templates/home.scm:273
 msgctxt "button"
 msgid "BIOINFORMATICS"
 msgstr "生物信息学"
 
-#: apps/base/templates/home.scm:185
+#: apps/base/templates/home.scm:278
 msgctxt "button"
 msgid "HIGH PERFORMANCE COMPUTING"
 msgstr "高性能计算"
 
-#: apps/base/templates/home.scm:190
+#: apps/base/templates/home.scm:283
 msgctxt "button"
 msgid "RESEARCH"
 msgstr "科研"
 
-#: apps/base/templates/home.scm:195
+#: apps/base/templates/home.scm:288
 msgctxt "button"
 msgid "ALL FIELDS..."
 msgstr "其它领域…"
 
-#: apps/base/templates/home.scm:202
-msgid "GNU Guix in other GNU/Linux distros"
-msgstr "在其它 GNU/Linux 发行版中使用 GNU Guix"
+#: apps/base/templates/home.scm:300
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Guix"
+msgid "Get Guix"
+msgstr "Guix"
 
-#: apps/base/templates/home.scm:213
+#: apps/base/templates/home.scm:301
 msgid ""
-"Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://audio-"
-"video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minute, 30 "
-"seconds)."
+"You can use Guix on top of any GNU/Linux distribution of your preference. It "
+"won't clash with your distro's package manager."
 msgstr ""
-"视频：<1>在其它 GNU/Linux 发行版里使用 Guix 的演示<1.1/>https://audio-video."
-"gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1>（1 分 30 秒）。"
 
-#: apps/base/templates/home.scm:224
+#: apps/base/templates/home.scm:322
+#, fuzzy
+#| msgctxt "download page title"
+#| msgid "GNU Guix System on Linux"
+msgid "Get the Guix System"
+msgstr "以 Linux 为内核的 GNU Guix 系统"
+
+#: apps/base/templates/home.scm:323
 msgid ""
-"If you don't use GNU Guix as a standalone GNU/Linux distribution, you still "
-"can use it as a package manager on top of any GNU/Linux distribution. This "
-"way, you can benefit from all its conveniences."
+"A complete GNU operating system harnessing all the capabilities of the Guix "
+"software. Spawned by Guix itself."
 msgstr ""
-"如果不想把 GNU Guix 作为独立的 GNU/Linux 发行版使用，您仍然可以把它当作其它任"
-"意 GNU/Linux 发行版之上的包管理器。这样，您仍可以享受它的全部便利。"
 
-#: apps/base/templates/home.scm:229
-msgid ""
-"Guix won't interfere with the package manager that comes with your "
-"distribution. They can live together."
-msgstr "Guix 不会和其他发行版自带的包管理器冲突，它们可以共存。"
-
-#: apps/base/templates/home.scm:236
+#: apps/base/templates/home.scm:326
 msgctxt "button"
-msgid "TRY IT OUT!"
-msgstr "不妨一试！"
+msgid "OVERVIEW"
+msgstr ""
 
-#: apps/base/templates/home.scm:243 apps/blog/templates/post-list.scm:50
+#. TRANSLATORS: System installation is a section name in the
+#. English (en) manual.
+#. TRANSLATORS: System Installation is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:329 apps/download/data.scm:31
+msgid "<1>en</1>System-Installation.html"
+msgstr "<1>zh-cn</1>Xi-Tong-An-Zhuang-.html"
+
+#: apps/base/templates/home.scm:351
+msgid "Instructional Videos"
+msgstr "指导视频"
+
+#: apps/base/templates/home.scm:364
+msgctxt "button"
+msgid "ALL VIDEOS"
+msgstr "所有视频"
+
+#: apps/base/templates/home.scm:372 apps/blog/templates/post-list.scm:50
 msgid "Blog"
 msgstr "博客"
 
-#: apps/base/templates/home.scm:250
+#: apps/base/templates/home.scm:379
 msgctxt "button"
 msgid "ALL POSTS"
 msgstr "所有博客文章"
 
-#: apps/base/templates/home.scm:256 apps/base/templates/contact.scm:36
+#: apps/base/templates/home.scm:387 apps/base/templates/contact.scm:36
 msgid "Contact"
 msgstr "联系"
 
-#: apps/base/templates/home.scm:263
+#: apps/base/templates/home.scm:394
 msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "所有联系方式"
@@ -1268,14 +1361,15 @@ msgid "Releases"
 msgstr "发行"
 
 #: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84
+#: apps/base/templates/cuirass.scm:94
 msgid "GPG signature"
 msgstr "GPG 签名"
 
-#: apps/base/templates/cuirass.scm:85
+#: apps/base/templates/cuirass.scm:95
 msgid "Project repository"
 msgstr "项目仓库"
 
-#: apps/base/templates/cuirass.scm:86
+#: apps/base/templates/cuirass.scm:96
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
@@ -1647,23 +1741,15 @@ msgstr ""
 "如果想使用 OpenPGP 加密报告邮件，请使用下列 Guix 开发者的 OpenPGP 公钥加密并"
 "发送给相应的人："
 
-#: apps/base/templates/security.scm:66
+#: apps/base/templates/security.scm:70
 msgid "Release signatures"
 msgstr "发布签名"
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr "Guix 发布版本使用下列 OpenPGP 密钥之一进行签名："
 
-#: apps/base/templates/security.scm:70
-msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr "Maxim Cournoyer（自 1.3.0 版本起）"
-
-#: apps/base/templates/security.scm:72
-msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès（到 1.2.0 版本止）"
-
-#: apps/base/templates/security.scm:73
+#: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
@@ -1671,11 +1757,11 @@ msgstr ""
 "用户应该在解压和运行之前<1>验证<1.1>zh-cn</1.1><1.2>Er-Jin-Zhi-Wen-Jian-An-"
 "Zhuang.html</1.2></1>下载文件的签名。"
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:85
 msgid "Security updates"
 msgstr "安全更新"
 
-#: apps/base/templates/security.scm:82
+#: apps/base/templates/security.scm:86
 msgid ""
 "When security vulnerabilities are found in Guix or the packages provided by "
 "Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates."
@@ -1689,7 +1775,7 @@ msgstr ""
 "还会在博客和<3><3.1>info-guix</3.1>邮件列表</3>上发布安全公告，并打上<2>安全"
 "公告标签</2>。<4/>也会展示相关公告。"
 
-#: apps/base/templates/security.scm:97
+#: apps/base/templates/security.scm:101
 msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
@@ -1781,12 +1867,6 @@ msgstr "GNU Guix系统<1/>"
 #: apps/download/data.scm:23
 msgid "USB/DVD ISO installer of the standalone Guix System."
 msgstr "Guix 系统的 USB/DVD ISO 安装镜像。"
-
-#. TRANSLATORS: System installation is a section name in the
-#. English (en) manual.
-#: apps/download/data.scm:31
-msgid "<1>en</1>System-Installation.html"
-msgstr "<1>zh-cn</1>Xi-Tong-An-Zhuang-.html"
 
 #: apps/download/data.scm:35
 msgctxt "download page title"
@@ -1968,6 +2048,7 @@ msgstr ""
 "快照</3>，您可能更想使用经过充分测试的稳定版镜像，可在<4>这里</4>找到。"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
+#: apps/media/data.scm:113
 msgctxt "publication type"
 msgid "Conference paper"
 msgstr "会议文章"
@@ -1992,76 +2073,87 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "书籍章节"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "图形登录"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Graphical log-in screen"
 msgstr "图形登录界面"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "GNOME desktop environment"
 msgstr "GNOME 桌面环境"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr ""
+
+#: apps/media/data.scm:138
+#, fuzzy
+#| msgid "Xfce desktop environment"
+msgid "Plasma desktop environment"
+msgstr "Xfce 桌面环境"
+
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:145
 msgid "Xfce desktop environment"
 msgstr "Xfce 桌面环境"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "虚拟机"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "以“guix system vm”启动的虚拟机"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:155
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
 msgstr "运行在 Wayland 上的 Sway 窗口管理器"
 
-#: apps/media/data.scm:148
+#: apps/media/data.scm:162
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment、Inkscape 和 Cyrillic text"
 
-#: apps/media/data.scm:158
+#: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: 日常使用 Guix"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "比特币构建系统安全"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:187
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "使用 GNU Guix 进行可复现的系统管理"
 
-#: apps/media/data.scm:180
+#: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "超越容器：利用 GNU Guix 打造可复现的软件环境"
@@ -2170,6 +2262,79 @@ msgstr ""
 "下列视频介绍了 GNU Guix 以及其众多功能并将之用于不同的领域。这些视频有不同的"
 "来源，一些来自项目本身，另一些来自社区的用户，还有一些来自独立的评测者和组"
 "织。"
+
+#~ msgid ""
+#~ "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating "
+#~ "system</2> developed by the <3>GNU Project</3>—which respects the "
+#~ "<4>freedom of computer users</4>. "
+#~ msgstr ""
+#~ "<1>自由。</1>Guix 是一个由 <3>GNU 项目</3>开发的 <2>GNU 操作系统</2>发行"
+#~ "版，它尊重<4>计算机用户的自由</4>。 "
+
+#~ msgid ""
+#~ "<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
+#~ "html</2.2></2> transactional upgrades and roll-backs, unprivileged "
+#~ "package management, <3>and more<3.1>en</3.1><3.2>Features."
+#~ "html</3.2></3>.  When used as a standalone distribution, Guix supports "
+#~ "<4>declarative system configuration<4.1>en</4.1><4.2>Using-the-"
+#~ "Configuration-System.html</4.2></4> for transparent and reproducible "
+#~ "operating systems."
+#~ msgstr ""
+#~ "<1>可靠。</1>Guix<2> 支持<2.1>zh-cn</2.1><2.2>Ruan-Jian-Bao-Guan-Li-."
+#~ "html</2.2></2>事务性的升级和回滚操作、无特权包管理<3>等功能<3.1>zh-"
+#~ "cn</3.1><3.2>Gong-Neng-.html</3.2></3>。作为独立发行版时，Guix 支持通过<4>"
+#~ "声明系统的配置<4.1>zh-cn</4.1><4.2>Shi-Yong-Pei-Zhi-Xi-Tong-."
+#~ "html</4.2></4>来得到透明的和可复现的操作系统。"
+
+#~ msgid "Discover Guix"
+#~ msgstr "发现 Guix"
+
+#~ msgid ""
+#~ "Guix comes with thousands of packages which include applications, system "
+#~ "tools, documentation, fonts, and other digital goods readily available "
+#~ "for installing with the <1>GNU Guix</1> package manager."
+#~ msgstr ""
+#~ "Guix 附带了数千个软件包，包括应用程序、系统工具、文档、字体和其他数字产"
+#~ "品，您可以随时通过 <1>GNU Guix</1> 包管理器安装它们。"
+
+#~ msgid ""
+#~ "Read some stories about how people are using GNU Guix in\n"
+#~ "their daily lives."
+#~ msgstr "看看大家在各自日常生活中如何使用 GNU Guix 。"
+
+#~ msgid "GNU Guix in other GNU/Linux distros"
+#~ msgstr "在其它 GNU/Linux 发行版中使用 GNU Guix"
+
+#~ msgid ""
+#~ "Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://"
+#~ "audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 "
+#~ "minute, 30 seconds)."
+#~ msgstr ""
+#~ "视频：<1>在其它 GNU/Linux 发行版里使用 Guix 的演示<1.1/>https://audio-"
+#~ "video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1>（1 分 30 秒）。"
+
+#~ msgid ""
+#~ "If you don't use GNU Guix as a standalone GNU/Linux distribution, you "
+#~ "still can use it as a package manager on top of any GNU/Linux "
+#~ "distribution. This way, you can benefit from all its conveniences."
+#~ msgstr ""
+#~ "如果不想把 GNU Guix 作为独立的 GNU/Linux 发行版使用，您仍然可以把它当作其"
+#~ "它任意 GNU/Linux 发行版之上的包管理器。这样，您仍可以享受它的全部便利。"
+
+#~ msgid ""
+#~ "Guix won't interfere with the package manager that comes with your "
+#~ "distribution. They can live together."
+#~ msgstr "Guix 不会和其他发行版自带的包管理器冲突，它们可以共存。"
+
+#~ msgctxt "button"
+#~ msgid "TRY IT OUT!"
+#~ msgstr "不妨一试！"
+
+#~ msgid "Maxim Cournoyer (from version 1.3.0)"
+#~ msgstr "Maxim Cournoyer（自 1.3.0 版本起）"
+
+#~ msgid "Ludovic Courtès (until version 1.2.0)"
+#~ msgstr "Ludovic Courtès（到 1.2.0 版本止）"
 
 #~ msgctxt "unique lingua code like en or zh-cn"
 #~ msgid "en"

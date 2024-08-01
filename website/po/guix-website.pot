@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: guix-website 20210406\n"
+"Project-Id-Version: guix-website 20201117\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2021-04-06 16:44+0200\n"
+"POT-Creation-Date: 2024-08-02 00:36+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,20 +20,20 @@ msgstr ""
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:74
+#: apps/base/utils.scm:79
 #, xml-text
 msgid "English"
 msgstr ""
 
-#: apps/base/templates/home.scm:19
+#: apps/base/templates/home.scm:20
 #, xml-text
 msgctxt "webpage title"
-msgid "GNU's advanced distro and transactional package manager"
+msgid "GNU Guix transactional package manager and distribution"
 msgstr ""
 
-#: apps/base/templates/home.scm:21
+#: apps/base/templates/home.scm:22
 #, xml-text
-msgid "Guix is an advanced distribution of the GNU operating system.\n   Guix is technology that respects the freedom of computer users.\n   You are free to run the system for any purpose, study how it\n   works, improve it, and share it with the whole world."
+msgid "Guix is a distribution of the GNU operating system.\n   Guix is technology that respects the freedom of computer users.\n   You are free to run the system for any purpose, study how it\n   works, improve it, and share it with the whole world."
 msgstr ""
 
 #. TRANSLATORS: |-separated list of webpage keywords
@@ -42,169 +42,280 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#. TRANSLATORS: |-separated list of webpage keywords
-#: apps/base/templates/home.scm:27 apps/base/templates/menu.scm:20 apps/blog/templates/post-list.scm:29 apps/blog/templates/tag.scm:33 apps/media/templates/screenshot.scm:24 apps/media/templates/screenshots-overview.scm:21 apps/packages/templates/detailed-index.scm:27 apps/packages/templates/detailed-package-list.scm:30 apps/packages/templates/index.scm:27 apps/packages/templates/package-list.scm:30 apps/packages/templates/package.scm:32
+#: apps/base/templates/home.scm:28 apps/base/templates/menu.scm:20 apps/blog/templates/post-list.scm:29 apps/blog/templates/tag.scm:33 apps/media/templates/screenshot.scm:24 apps/media/templates/screenshots-overview.scm:21
 #, xml-text
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|GNU Guile|Guile Scheme|Transactional upgrades|Functional package management|Reproducibility"
 msgstr ""
 
-#: apps/base/templates/home.scm:31 apps/base/templates/components.scm:394
+#: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 #, xml-text
 msgctxt "website menu"
 msgid "Overview"
 msgstr ""
 
-#: apps/base/templates/home.scm:41
+#: apps/base/templates/home.scm:42
 #, xml-text
 msgid "Summary"
 msgstr ""
 
-#: apps/base/templates/home.scm:43
+#: apps/base/templates/home.scm:49
 #, xml-text
-msgid "<1>Liberating.</1> Guix is an advanced distribution of the <2>GNU operating system</2> developed by the <3>GNU Project</3>—which respects the <4>freedom of computer users</4>. "
+msgid "GNU Guix is a <1>package manager<1.1>en</1.1><1.2>Package-Management.html</1.2></1> for GNU/Linux systems. It is designed to give users <2>more control</2> over their general-purpose and specialized computing environments, and make these easier to <3>reproduce over time<3.1>en</3.1><3.2>Invoking-guix-time_002dmachine.html</3.2></3> and <4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or many devices."
 msgstr ""
 
-#. TRANSLATORS: Package Management, Features and Using the
-#. Configuration System are section names in the English (en)
-#. manual.
-#: apps/base/templates/home.scm:64
-#, xml-text
-msgid "<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management.html</2.2></2> transactional upgrades and roll-backs, unprivileged package management, <3>and more<3.1>en</3.1><3.2>Features.html</3.2></3>.  When used as a standalone distribution, Guix supports <4>declarative system configuration<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> for transparent and reproducible operating systems."
-msgstr ""
-
-#. TRANSLATORS: Defining Packages and System Configuration are
-#. section names in the English (en) manual.
-#: apps/base/templates/home.scm:84
-#, xml-text
-msgid "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-level embedded domain-specific languages (EDSLs) to <3>define packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-system configurations<4.1>en</4.1><4.2>System-Configuration.html</4.2></4>."
-msgstr ""
-
-#: apps/base/templates/home.scm:106
+#: apps/base/templates/home.scm:74
 #, xml-text
 msgctxt "button"
-msgid "DOWNLOAD v<1/>"
+msgid "FEATURES"
 msgstr ""
 
-#: apps/base/templates/home.scm:111
+#. TRANSLATORS: Features is a section name in the English (en)
+#. manual.
+#: apps/base/templates/home.scm:77
+#, xml-text
+msgid "<1>en</1>Features.html"
+msgstr ""
+
+#: apps/base/templates/home.scm:81 apps/base/templates/home.scm:305 apps/base/templates/home.scm:335
+#, xml-text
+msgctxt "button"
+msgid "DOWNLOAD"
+msgstr ""
+
+#: apps/base/templates/home.scm:86
 #, xml-text
 msgctxt "button"
 msgid "CONTRIBUTE"
 msgstr ""
 
-#: apps/base/templates/home.scm:118
+#: apps/base/templates/home.scm:98
 #, xml-text
-msgid "Discover Guix"
+msgid "Give Users Control"
 msgstr ""
 
-#: apps/base/templates/home.scm:120
+#: apps/base/templates/home.scm:99
 #, xml-text
-msgid "Guix comes with thousands of packages which include applications, system tools, documentation, fonts, and other digital goods readily available for installing with the <1>GNU Guix</1> package manager."
+msgid "Users on the same machine can manage their own packages independently from each other, without superuser privileges."
 msgstr ""
 
-#: apps/base/templates/home.scm:132
-#, xml-text
-msgid "Instructional videos"
-msgstr ""
-
-#: apps/base/templates/home.scm:146
+#: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
 #, xml-text
 msgctxt "button"
-msgid "ALL PACKAGES"
+msgid "LEARN MORE"
 msgstr ""
 
-#: apps/base/templates/home.scm:153
+#. TRANSLATORS: Package Management is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:105
 #, xml-text
-msgid "GNU Guix in your field"
+msgid "<1>en</1>Package-Management.html"
 msgstr ""
 
-#: apps/base/templates/home.scm:155
+#: apps/base/templates/home.scm:122
 #, xml-text
-msgid "Read some stories about how people are using GNU Guix in\ntheir daily lives."
+msgid "Reproducible Outputs"
 msgstr ""
 
-#: apps/base/templates/home.scm:166
+#: apps/base/templates/home.scm:123
+#, xml-text
+msgid "Guix provides <1>thousands of packages</1> which include desktop environments, applications, system tools, programming languages and their data and other digital artifacts which work as the building blocks for creating <2>reproducible<2.1/>https://en.wikipedia.org/wiki/Reproducible_builds</2> shell environments, containers and systems for different computing needs."
+msgstr ""
+
+#. TRANSLATORS: Defining Packages is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:142
+#, xml-text
+msgid "Package<1>en</1><2>Defining-Packages.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix shell is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:152
+#, xml-text
+msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix container is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:162
+#, xml-text
+msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
+msgstr ""
+
+#. TRANSLATORS: System Configuration is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:172
+#, xml-text
+msgid "Systems<1>en</1><2>System-Configuration.html</2>"
+msgstr ""
+
+#: apps/base/templates/home.scm:184
+#, xml-text
+msgid "Build an environment today"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix time-machine is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:188
+#, xml-text
+msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
+msgstr ""
+
+#. TRANSLATORS: The * indicates there's more information in another place.
+#: apps/base/templates/home.scm:192
+#, xml-text
+msgid "Get the same environment in the future<1>*</1>"
+msgstr ""
+
+#: apps/base/templates/home.scm:200
 #, xml-text
 msgctxt "button"
-msgid "SOFTWARE DEVELOPMENT"
+msgid "EXPLORE PACKAGES"
 msgstr ""
 
-#: apps/base/templates/home.scm:171
+#: apps/base/templates/home.scm:213
+#, xml-text
+msgid "One Language for Everything"
+msgstr ""
+
+#: apps/base/templates/home.scm:214
+#, xml-text
+msgid "Use Guile Scheme APIs, including high-level embedded domain-specific languages (EDSLs) to define packages and whole-system configurations."
+msgstr ""
+
+#: apps/base/templates/home.scm:218
 #, xml-text
 msgctxt "button"
-msgid "BIOINFORMATICS"
+msgid "CHECK THE API"
 msgstr ""
 
-#: apps/base/templates/home.scm:176
+#. TRANSLATORS: Programming Interface is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:221
 #, xml-text
-msgctxt "button"
-msgid "HIGH PERFORMANCE COMPUTING"
-msgstr ""
-
-#: apps/base/templates/home.scm:181
-#, xml-text
-msgctxt "button"
-msgid "RESEARCH"
-msgstr ""
-
-#: apps/base/templates/home.scm:186
-#, xml-text
-msgctxt "button"
-msgid "ALL FIELDS..."
-msgstr ""
-
-#: apps/base/templates/home.scm:193
-#, xml-text
-msgid "GNU Guix in other GNU/Linux distros"
-msgstr ""
-
-#: apps/base/templates/home.scm:204
-#, xml-text
-msgid "Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minute, 30 seconds)."
-msgstr ""
-
-#: apps/base/templates/home.scm:215
-#, xml-text
-msgid "If you don't use GNU Guix as a standalone GNU/Linux distribution, you still can use it as a package manager on top of any GNU/Linux distribution. This way, you can benefit from all its conveniences."
-msgstr ""
-
-#: apps/base/templates/home.scm:220
-#, xml-text
-msgid "Guix won't interfere with the package manager that comes with your distribution. They can live together."
+msgid "<1>en</1>Programming-Interface.html"
 msgstr ""
 
 #: apps/base/templates/home.scm:227
 #, xml-text
 msgctxt "button"
-msgid "TRY IT OUT!"
+msgid "WHAT'S GUILE"
 msgstr ""
 
-#: apps/base/templates/home.scm:234 apps/blog/templates/post-list.scm:50
+#: apps/base/templates/home.scm:244
+#, xml-text
+msgid "All of It, Free Software"
+msgstr ""
+
+#: apps/base/templates/home.scm:245
+#, xml-text
+msgid "Guix is a GNU Project—which respects the freedom of computer users. You are free to use, study, modify, and share Guix and all the packages it provides."
+msgstr ""
+
+#: apps/base/templates/home.scm:261
+#, xml-text
+msgid "GNU Guix in Your Field"
+msgstr ""
+
+#: apps/base/templates/home.scm:268
+#, xml-text
+msgctxt "button"
+msgid "SOFTWARE DEVELOPMENT"
+msgstr ""
+
+#: apps/base/templates/home.scm:273
+#, xml-text
+msgctxt "button"
+msgid "BIOINFORMATICS"
+msgstr ""
+
+#: apps/base/templates/home.scm:278
+#, xml-text
+msgctxt "button"
+msgid "HIGH PERFORMANCE COMPUTING"
+msgstr ""
+
+#: apps/base/templates/home.scm:283
+#, xml-text
+msgctxt "button"
+msgid "RESEARCH"
+msgstr ""
+
+#: apps/base/templates/home.scm:288
+#, xml-text
+msgctxt "button"
+msgid "ALL FIELDS..."
+msgstr ""
+
+#: apps/base/templates/home.scm:300
+#, xml-text
+msgid "Get Guix"
+msgstr ""
+
+#: apps/base/templates/home.scm:301
+#, xml-text
+msgid "You can use Guix on top of any GNU/Linux distribution of your preference. It won't clash with your distro's package manager."
+msgstr ""
+
+#: apps/base/templates/home.scm:322
+#, xml-text
+msgid "Get the Guix System"
+msgstr ""
+
+#: apps/base/templates/home.scm:323
+#, xml-text
+msgid "A complete GNU operating system harnessing all the capabilities of the Guix software. Spawned by Guix itself."
+msgstr ""
+
+#: apps/base/templates/home.scm:326
+#, xml-text
+msgctxt "button"
+msgid "OVERVIEW"
+msgstr ""
+
+#. TRANSLATORS: System installation is a section name in the
+#. English (en) manual.
+#. TRANSLATORS: System Installation is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:329 apps/download/data.scm:31
+#, xml-text
+msgid "<1>en</1>System-Installation.html"
+msgstr ""
+
+#: apps/base/templates/home.scm:351
+#, xml-text
+msgid "Instructional Videos"
+msgstr ""
+
+#: apps/base/templates/home.scm:364
+#, xml-text
+msgctxt "button"
+msgid "ALL VIDEOS"
+msgstr ""
+
+#: apps/base/templates/home.scm:372 apps/blog/templates/post-list.scm:50
 #, xml-text
 msgid "Blog"
 msgstr ""
 
-#: apps/base/templates/home.scm:241
+#: apps/base/templates/home.scm:379
 #, xml-text
 msgctxt "button"
 msgid "ALL POSTS"
 msgstr ""
 
-#: apps/base/templates/home.scm:247 apps/base/templates/contact.scm:36
+#: apps/base/templates/home.scm:387 apps/base/templates/contact.scm:36
 #, xml-text
 msgid "Contact"
 msgstr ""
 
-#: apps/base/templates/home.scm:254
+#: apps/base/templates/home.scm:394
 #, xml-text
 msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr ""
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:418 apps/base/templates/components.scm:421 apps/base/templates/about.scm:27 apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26 apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24 apps/base/templates/security.scm:28
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:474 apps/base/templates/components.scm:477 apps/base/templates/about.scm:27 apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26 apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24 apps/base/templates/security.scm:31
 #, xml-text
 msgctxt "website menu"
 msgid "About"
@@ -222,132 +333,192 @@ msgctxt "webpage title"
 msgid "GNU Guix — Activity Feed"
 msgstr ""
 
-#: apps/base/templates/theme.scm:144
+#: apps/base/templates/theme.scm:151
 #, xml-text
 msgid "Made with <1>♥</1> by humans and powered by <2>GNU Guile</2>.  <3>Source code</3> under the <4>GNU AGPL</4>."
 msgstr ""
 
-#: apps/base/templates/components.scm:49
+#: apps/base/templates/components.scm:51
 #, xml-text
 msgid "Your location:"
 msgstr ""
 
-#: apps/base/templates/components.scm:51
+#: apps/base/templates/components.scm:53
 #, xml-text
 msgid "Home"
 msgstr ""
 
-#: apps/base/templates/components.scm:155
+#: apps/base/templates/components.scm:157
 #, xml-text
 msgid "archive"
 msgstr ""
 
-#: apps/base/templates/components.scm:384
+#: apps/base/templates/components.scm:392
 #, xml-text
 msgctxt "website menu"
 msgid "Guix"
 msgstr ""
 
-#: apps/base/templates/components.scm:388
+#: apps/base/templates/components.scm:396
 #, xml-text
 msgid "website menu:"
 msgstr ""
 
-#: apps/base/templates/components.scm:396 apps/download/templates/download.scm:43 apps/download/templates/download.scm:47 apps/download/templates/download-latest.scm:134 apps/download/templates/download-latest.scm:138
+#: apps/base/templates/components.scm:404 apps/download/templates/download.scm:43 apps/download/templates/download.scm:47 apps/download/templates/download-latest.scm:156 apps/download/templates/download-latest.scm:161
 #, xml-text
 msgctxt "website menu"
 msgid "Download"
 msgstr ""
 
-#: apps/base/templates/components.scm:402
+#: apps/base/templates/components.scm:410
 #, xml-text
 msgctxt "website menu"
-msgid "Stable"
+msgid "Standard"
 msgstr ""
 
-#: apps/base/templates/components.scm:405 apps/download/templates/download-latest.scm:139
+#: apps/base/templates/components.scm:413 apps/download/templates/download-latest.scm:162
 #, xml-text
 msgctxt "website menu"
 msgid "Latest"
 msgstr ""
 
-#: apps/base/templates/components.scm:406 apps/base/templates/help.scm:26 apps/base/templates/help.scm:30
+#: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28 apps/base/templates/help.scm:32
 #, xml-text
 msgctxt "website menu"
 msgid "Help"
 msgstr ""
 
-#: apps/base/templates/components.scm:407 apps/packages/templates/detailed-index.scm:31 apps/packages/templates/detailed-index.scm:38 apps/packages/templates/detailed-package-list.scm:34 apps/packages/templates/detailed-package-list.scm:43 apps/packages/templates/index.scm:31 apps/packages/templates/index.scm:37 apps/packages/templates/package-list.scm:35 apps/packages/templates/package-list.scm:41 apps/packages/templates/package.scm:36 apps/packages/templates/package.scm:41
+#: apps/base/templates/components.scm:422
 #, xml-text
 msgctxt "website menu"
-msgid "Packages"
+msgid "All"
 msgstr ""
 
-#: apps/base/templates/components.scm:408 apps/blog/templates/post-list.scm:34 apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:29 apps/blog/templates/post.scm:35 apps/blog/templates/tag.scm:38 apps/blog/templates/tag.scm:44
+#: apps/base/templates/components.scm:424
 #, xml-text
 msgctxt "website menu"
-msgid "Blog"
+msgid "GNU Guix Manual <1/>"
 msgstr ""
 
-#: apps/base/templates/components.scm:410 apps/media/templates/screenshot.scm:28 apps/media/templates/screenshots-overview.scm:25 apps/media/templates/video.scm:29 apps/media/templates/video-list.scm:29
+#: apps/base/templates/components.scm:429
 #, xml-text
 msgctxt "website menu"
-msgid "Media"
+msgid "GNU Guix Manual (latest)"
 msgstr ""
 
-#: apps/base/templates/components.scm:413 apps/media/templates/video.scm:33 apps/media/templates/video-list.scm:33
+#: apps/base/templates/components.scm:432
+#, xml-text
+msgctxt "website menu"
+msgid "Guix Reference Card"
+msgstr ""
+
+#: apps/base/templates/components.scm:435 apps/base/templates/components.scm:464 apps/media/templates/video.scm:46 apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34 apps/media/templates/video-list.scm:38
 #, xml-text
 msgctxt "website menu"
 msgid "Videos"
 msgstr ""
 
-#: apps/base/templates/components.scm:414
+#: apps/base/templates/components.scm:438
+#, xml-text
+msgctxt "website menu"
+msgid "Cookbook"
+msgstr ""
+
+#: apps/base/templates/components.scm:441
+#, xml-text
+msgctxt "website menu"
+msgid "GNU Manuals"
+msgstr ""
+
+#: apps/base/templates/components.scm:445
+#, xml-text
+msgctxt "website menu"
+msgid "Wiki"
+msgstr ""
+
+#: apps/base/templates/components.scm:448
+#, xml-text
+msgctxt "website menu"
+msgid "IRC Chat"
+msgstr ""
+
+#: apps/base/templates/components.scm:451
+#, xml-text
+msgctxt "website menu"
+msgid "Mailing Lists"
+msgstr ""
+
+#: apps/base/templates/components.scm:456
+#, xml-text
+msgctxt "website menu"
+msgid "Packages"
+msgstr ""
+
+#: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34 apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30 apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38 apps/blog/templates/tag.scm:44
+#, xml-text
+msgctxt "website menu"
+msgid "Blog"
+msgstr ""
+
+#: apps/base/templates/components.scm:459 apps/media/templates/screenshot.scm:28 apps/media/templates/screenshots-overview.scm:25
+#, xml-text
+msgctxt "website menu"
+msgid "Media"
+msgstr ""
+
+#: apps/base/templates/components.scm:467
 #, xml-text
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr ""
 
-#: apps/base/templates/components.scm:416 apps/base/templates/donate.scm:26 apps/base/templates/donate.scm:29
+#: apps/base/templates/components.scm:470
+#, xml-text
+msgctxt "website menu"
+msgid "Publications"
+msgstr ""
+
+#: apps/base/templates/components.scm:472 apps/base/templates/donate.scm:26 apps/base/templates/donate.scm:29
 #, xml-text
 msgctxt "website menu"
 msgid "Donate"
 msgstr ""
 
-#: apps/base/templates/components.scm:423 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
 #, xml-text
 msgctxt "website menu"
 msgid "Contact"
 msgstr ""
 
-#: apps/base/templates/components.scm:424 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:480 apps/base/templates/contribute.scm:30
 #, xml-text
 msgctxt "website menu"
 msgid "Contribute"
 msgstr ""
 
-#: apps/base/templates/components.scm:425 apps/base/templates/security.scm:31
+#: apps/base/templates/components.scm:481 apps/base/templates/security.scm:34
 #, xml-text
 msgctxt "website menu"
 msgid "Security"
 msgstr ""
 
-#: apps/base/templates/components.scm:426 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:482 apps/base/templates/graphics.scm:27
 #, xml-text
 msgctxt "website menu"
 msgid "Graphics"
 msgstr ""
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:505
 #, xml-text
 msgid "Translate"
 msgstr ""
 
-#: apps/base/templates/components.scm:468
+#: apps/base/templates/components.scm:525
 #, xml-text
 msgid " (Page <1/> of <2/>)"
 msgstr ""
 
-#: apps/base/templates/components.scm:492
+#: apps/base/templates/components.scm:549
 #, xml-text
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr ""
@@ -360,7 +531,7 @@ msgstr ""
 
 #: apps/base/templates/about.scm:19
 #, xml-text
-msgid "Guix is an advanced distribution of the GNU operating system.\n    Guix is technology that respects the freedom of computer users.\n    You are free to run the system for any purpose, study how it\n    works, improve it, and share it with the whole world."
+msgid "Guix is a distribution of the GNU operating system.\n    Guix is technology that respects the freedom of computer users.\n    You are free to run the system for any purpose, study how it\n    works, improve it, and share it with the whole world."
 msgstr ""
 
 #. TRANSLATORS: |-separated list of webpage keywords
@@ -381,7 +552,7 @@ msgstr ""
 
 #: apps/base/templates/about.scm:46
 #, xml-text
-msgid "Guix System is an advanced distribution of the <1>GNU operating system</1>.  It uses the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being worked on.  As a GNU distribution, it is committed\n            to respecting and enhancing <4>the freedom of its users</4>.  As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
+msgid "Guix System is a distribution of the <1>GNU operating system</1>.  It uses the <2>Linux-libre</2> kernel, and support for <3>the Hurd</3> is being worked on.  As a GNU distribution, it is committed\n            to respecting and enhancing <4>the freedom of its users</4>.  As such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
 
 #. TRANSLATORS: Features and Defining Packages are section names
@@ -399,22 +570,22 @@ msgstr ""
 msgid "Guix takes that a step further by additionally supporting stateless,\n           reproducible <1>operating system configurations<1.1>en</1.1><1.2>Using-the-Configuration-System.html</1.2></1>. This time the whole system is hackable in Scheme, from the <2>initial RAM disk<2.1>en</2.1><2.2>Initial-RAM-Disk.html</2.2></2> to the <3>initialization system</3>, and to the <4>system services<4.1>en</4.1><4.2>Defining-Services.html</4.2></4>."
 msgstr ""
 
-#: apps/base/templates/about.scm:106 apps/base/data.scm:212
+#: apps/base/templates/about.scm:106 apps/base/data.scm:149
 #, xml-text
 msgid "Maintainers"
 msgstr ""
 
 #: apps/base/templates/about.scm:108
 #, xml-text
-msgid "Guix is currently maintained by Ludovic Courtès, Marius Bakke, Maxim\nCournoyer, Tobias Geerinckx-Rice and Mathieu Othacehe.  Please use the <1>mailing lists</1> for contact.  For sensitive issues, you can reach them using the <2/> private alias."
+msgid "Guix is currently maintained by Efraim Flashner, Mathieu Othacehe, Maxim Cournoyer and Tobias Geerinckx-Rice.  Please use the <1>mailing lists</1> for contact.  For sensitive issues, you can reach them using the <2/> private alias."
 msgstr ""
 
-#: apps/base/templates/about.scm:117
+#: apps/base/templates/about.scm:116
 #, xml-text
 msgid "Licensing"
 msgstr ""
 
-#: apps/base/templates/about.scm:119
+#: apps/base/templates/about.scm:118
 #, xml-text
 msgid "Guix is free software; you can redistribute it and/or modify\n          it under the terms of the <1>GNU General Public License</1> as published by the Free Software Foundation; either\n          version 3 of the License, or (at your option) any later\n          version. "
 msgstr ""
@@ -426,278 +597,287 @@ msgstr ""
 
 #: apps/base/data.scm:26
 #, xml-text
-msgid "Join the <1/> channel on the Freenode IRC network to chat\n       with the community about GNU Guix or to get help in\n       real-time."
+msgid "Join the <1/> channel on the Libera Chat IRC network to\nchat with the community about GNU Guix or to get help in real-time."
 msgstr ""
 
-#: apps/base/data.scm:35
+#: apps/base/data.scm:34
 #, xml-text
 msgid "Info Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:37
+#: apps/base/data.scm:36
 #, xml-text
 msgid "Subscribe to the <1/> low-traffic mailing\nlist to receive important announcements sent by the project maintainers (in\nEnglish)."
 msgstr ""
 
-#: apps/base/data.scm:46
+#: apps/base/data.scm:45
 #, xml-text
 msgid "Help Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:51
+#: apps/base/data.scm:47
 #, xml-text
 msgid "Subscribe to the Help mailing list to get support\nfrom the GNU Guix community via email.  You can post messages in English\nthough we also accept other languages."
 msgstr ""
 
-#: apps/base/data.scm:55
-#, xml-text
-msgctxt "unique lingua code like en or zh-cn"
-msgid "en"
-msgstr ""
-
-#: apps/base/data.scm:119
+#: apps/base/data.scm:56
 #, xml-text
 msgid "Bug Reporting"
 msgstr ""
 
-#: apps/base/data.scm:121
+#: apps/base/data.scm:58
 #, xml-text
 msgid "If you found a bug in Guix, check whether the bug is\n       already in the <1>bug database</1>. If it is not, please <2>report it.</2>"
 msgstr ""
 
-#: apps/base/data.scm:133
+#: apps/base/data.scm:70
 #, xml-text
 msgid "Development Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:135
+#: apps/base/data.scm:72
 #, xml-text
 msgid "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the bug-Guix mailing list filled that role. "
 msgstr ""
 
-#: apps/base/data.scm:145
+#: apps/base/data.scm:82
 #, xml-text
 msgid "Patches Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:147
+#: apps/base/data.scm:84
 #, xml-text
 msgid "Submission of patches.  Every message sent to this mailing list\n       leads to a new entry in our <1>patch tracking tool</1>.  See <2>this page</2> for more information on how to use it; see <3>the manual<3.1>en</3.1><3.2>Submitting-Patches.html</3.2></3> for more information on how to submit a patch.  <4>Until February 2017</4>, the guix-devel mailing list filled that role."
 msgstr ""
 
-#: apps/base/data.scm:166
+#: apps/base/data.scm:103
 #, xml-text
 msgid "Science Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:168
+#: apps/base/data.scm:105
 #, xml-text
 msgid "Discussions about using GNU Guix for scientific purposes: reproducible research, high-performance computing (HPC), and more."
 msgstr ""
 
-#: apps/base/data.scm:176
+#: apps/base/data.scm:113
 #, xml-text
 msgid "Commits Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:178
+#: apps/base/data.scm:115
 #, xml-text
 msgid "Notifications of commits made to the <1>Git repositories</1>."
 msgstr ""
 
-#: apps/base/data.scm:187
+#: apps/base/data.scm:124
 #, xml-text
 msgid "Security Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:189
+#: apps/base/data.scm:126
 #, xml-text
 msgid "This is a private mailing list that anyone can post to to <1>report security issues</1> in Guix itself or in the <2>packages</2> it provides.  Posting here allows Guix developers to address\n       the problem before it is widely publicized."
 msgstr ""
 
-#: apps/base/data.scm:201
+#: apps/base/data.scm:138
 #, xml-text
 msgid "Sysadmin Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:203
+#: apps/base/data.scm:140
 #, xml-text
 msgid "Private mailing list for the <1>build farm</1> system administration."
 msgstr ""
 
-#: apps/base/data.scm:214
+#: apps/base/data.scm:151
 #, xml-text
 msgid "Private alias to reach the <1>maintainer collective</1>.  This should generally not be used to discuss technical issues."
 msgstr ""
 
-#: apps/base/data.scm:226
+#: apps/base/data.scm:163
 #, xml-text
 msgid "GNU System Discuss Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:228
+#: apps/base/data.scm:165
 #, xml-text
 msgid "Discussion about the development of the broader GNU system."
 msgstr ""
 
-#: apps/base/data.scm:233
+#: apps/base/data.scm:170
 #, xml-text
 msgid "GNU/Linux-libre Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:235
+#: apps/base/data.scm:172
 #, xml-text
 msgid "Workgroup for fully free GNU/Linux distributions."
 msgstr ""
 
-#: apps/base/data.scm:240
+#: apps/base/data.scm:177
 #, xml-text
 msgid "GNU Info Mailing List"
 msgstr ""
 
-#: apps/base/data.scm:242
+#: apps/base/data.scm:179
 #, xml-text
 msgid "GNU software announcements."
 msgstr ""
 
-#: apps/base/templates/help.scm:17
+#: apps/base/templates/help.scm:19
 #, xml-text
 msgctxt "webpage title"
 msgid "Help"
 msgstr ""
 
-#: apps/base/templates/help.scm:19
+#: apps/base/templates/help.scm:21
 #, xml-text
 msgid "A list of resources about how to use GNU Guix, plus\n   information about getting help from the community of users and\n   developers."
 msgstr ""
 
 #. TRANSLATORS: |-separated list of webpage keywords
-#: apps/base/templates/help.scm:24
+#: apps/base/templates/help.scm:26
 #, xml-text
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|Help resources"
 msgstr ""
 
-#: apps/base/templates/help.scm:35
+#: apps/base/templates/help.scm:37
 #, xml-text
 msgid "Help"
 msgstr ""
 
-#: apps/base/templates/help.scm:46
+#: apps/base/templates/help.scm:48
 #, xml-text
-msgid "GNU Guix Manual"
+msgid "GNU Guix Manual <1/>"
 msgstr ""
 
-#: apps/base/templates/help.scm:47
+#: apps/base/templates/help.scm:49
 #, xml-text
 msgid "Documentation for GNU Guix is available\n            online.  You may also find more information about Guix by running <1>info guix</1>."
 msgstr ""
 
-#: apps/base/templates/help.scm:53
+#: apps/base/templates/help.scm:55
 #, xml-text
-msgid "Read Guix manual"
+msgid "Read manual <1/>"
 msgstr ""
 
-#: apps/base/templates/help.scm:64
+#: apps/base/templates/help.scm:67
 #, xml-text
 msgid "Get Guix reference card"
 msgstr ""
 
-#: apps/base/templates/help.scm:72
+#: apps/base/templates/help.scm:76
+#, xml-text
+msgid "GNU Guix Manual (Latest)"
+msgstr ""
+
+#: apps/base/templates/help.scm:77
+#, xml-text
+msgid "This version of the manual is updated frequently to\n            include the latest changes from Guix's source files. It is\n            more up-to-date than the manual for the release of Guix."
+msgstr ""
+
+#: apps/base/templates/help.scm:83
+#, xml-text
+msgid "Read latest manual"
+msgstr ""
+
+#: apps/base/templates/help.scm:91 apps/media/templates/video.scm:40 apps/media/templates/video-list.scm:44
 #, xml-text
 msgid "Videos"
 msgstr ""
 
-#: apps/base/templates/help.scm:73
+#: apps/base/templates/help.scm:92
 #, xml-text
 msgid "The collection of videos includes instructional material\n            to help you get started with every day use of GNU Guix as\n            well as other topics that present advanced features of the\n            system."
 msgstr ""
 
-#: apps/base/templates/help.scm:81
+#: apps/base/templates/help.scm:100
 #, xml-text
 msgid "Browse all videos"
 msgstr ""
 
-#: apps/base/templates/help.scm:89
+#: apps/base/templates/help.scm:108
 #, xml-text
 msgid "Cookbook"
 msgstr ""
 
-#: apps/base/templates/help.scm:90
+#: apps/base/templates/help.scm:109
 #, xml-text
 msgid "Tutorials, how-to guides and examples contributed by the\n            Guix community which show you how to use the system and its\n            collection of packages to achieve common and not-so-common\n            goals users may have."
 msgstr ""
 
-#: apps/base/templates/help.scm:98
+#: apps/base/templates/help.scm:117
 #, xml-text
 msgid "Browse the recipes"
 msgstr ""
 
-#: apps/base/templates/help.scm:106
+#: apps/base/templates/help.scm:125
 #, xml-text
 msgid "GNU Manuals"
 msgstr ""
 
-#: apps/base/templates/help.scm:107
+#: apps/base/templates/help.scm:126
 #, xml-text
 msgid "Guix is a distribution of the <1>GNU operating system</1>.  Documentation for GNU packages is\n            available online in various formats. "
 msgstr ""
 
-#: apps/base/templates/help.scm:115
+#: apps/base/templates/help.scm:134
 #, xml-text
 msgid "Browse GNU manuals"
 msgstr ""
 
-#: apps/base/templates/help.scm:123
+#: apps/base/templates/help.scm:142
 #, xml-text
 msgid "Wiki"
 msgstr ""
 
-#: apps/base/templates/help.scm:124
+#: apps/base/templates/help.scm:143
 #, xml-text
 msgid "The LibrePlanet Wiki provides a collaborative space for people to share additional information about the Guix project and its subprojects. It may contain help information, feature proposals, and notes about work in progress (among other things)."
 msgstr ""
 
-#: apps/base/templates/help.scm:133
+#: apps/base/templates/help.scm:152
 #, xml-text
 msgid "Browse the wiki"
 msgstr ""
 
-#: apps/base/templates/help.scm:141
+#: apps/base/templates/help.scm:160
 #, xml-text
 msgid "IRC Chat"
 msgstr ""
 
-#: apps/base/templates/help.scm:142
+#: apps/base/templates/help.scm:161
 #, xml-text
-msgid "For real-time support from the community, you can connect\n            to the <1/> channel on irc.freenode.net. There\n            you can get help about anything related to GNU Guix."
+msgid "For real-time support from the community, you can connect\n            to the <1/> channel on irc.libera.chat. There\n            you can get help about anything related to GNU Guix."
 msgstr ""
 
-#: apps/base/templates/help.scm:147
+#: apps/base/templates/help.scm:166
 #, xml-text
 msgid "The <1/> channel is logged. Previous\n            conversations can be browsed online. See the <2>channel logs</2>. "
 msgstr ""
 
-#: apps/base/templates/help.scm:154
+#: apps/base/templates/help.scm:173
 #, xml-text
 msgid "Connect"
 msgstr ""
 
-#: apps/base/templates/help.scm:162
+#: apps/base/templates/help.scm:181
 #, xml-text
 msgid "Mailing lists"
 msgstr ""
 
-#: apps/base/templates/help.scm:163
+#: apps/base/templates/help.scm:182
 #, xml-text
 msgid "Email support from the community is also available through\n            several mailing list. The messages sent to the lists are\n            public and archived online."
 msgstr ""
 
-#: apps/base/templates/help.scm:171
+#: apps/base/templates/help.scm:190
 #, xml-text
 msgid "See all lists"
 msgstr ""
 
-#: apps/base/templates/contact.scm:17 apps/base/templates/irc.scm:18 apps/base/templates/irc.scm:29
+#: apps/base/templates/contact.scm:17 apps/base/templates/irc.scm:18 apps/base/templates/irc.scm:27
 #, xml-text
 msgctxt "webpage title"
 msgid "Contact"
@@ -712,6 +892,16 @@ msgstr ""
 #: apps/base/templates/contact.scm:23
 #, xml-text
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|Community|Mailing lists|IRC channels|Bug reports|Help"
+msgstr ""
+
+#: apps/base/templates/contact.scm:38 apps/base/templates/contribute.scm:51
+#, xml-text
+msgid "We want to provide a warm, friendly, and harassment-free environment,\n           so that anyone can contribute to the best of their abilities.  To\n           this end our project uses a “Contributor Covenant”, which was adapted\n           from <1>https://contributor-covenant.org/</1>.  You can find the full pledge in the <2>CODE-OF-CONDUCT</2> file."
+msgstr ""
+
+#: apps/base/templates/contact.scm:54
+#, xml-text
+msgid "Participation to the project communication channels listed below\n            is subject to this code of conduct."
 msgstr ""
 
 #: apps/base/templates/contribute.scm:17
@@ -738,12 +928,7 @@ msgstr ""
 
 #: apps/base/templates/contribute.scm:37
 #, xml-text
-msgid "GNU Guix is a large project developed\n           mostly by volunteers from all around the world. You are welcome\n           to join us in the <1>development mailing list</1> or in the <2>#guix channel</2> in IRC Freenode. Tell us how would you like to help, and we\n          will do our best to guide you. "
-msgstr ""
-
-#: apps/base/templates/contribute.scm:51
-#, xml-text
-msgid "We want to provide a warm, friendly, and harassment-free environment,\n           so that anyone can contribute to the best of their abilities.  To\n           this end our project uses a “Contributor Covenant”, which was adapted\n           from <1>https://contributor-covenant.org/</1>.  You can find the full pledge in the <2>CODE-OF-CONDUCT</2> file."
+msgid "GNU Guix is a large project developed\n           mostly by volunteers from all around the world. You are welcome\n           to join us in the <1>development mailing list</1> or in the <2>#guix channel</2> on the Libera Chat IRC network. Tell us how would you like to help,\n           and we will do our best to guide you. "
 msgstr ""
 
 #: apps/base/templates/contribute.scm:72
@@ -801,7 +986,7 @@ msgstr ""
 msgid "Start writing"
 msgstr ""
 
-#: apps/base/templates/contribute.scm:138 apps/packages/templates/detailed-index.scm:43 apps/packages/templates/index.scm:42
+#: apps/base/templates/contribute.scm:138
 #, xml-text
 msgid "Packages"
 msgstr ""
@@ -815,7 +1000,7 @@ msgstr ""
 #. English (en) manual.
 #: apps/base/templates/contribute.scm:147
 #, xml-text
-msgid "Information on how to add packages to the distribution can\n            be found <1>in the manual<1.1>en</1.1><1.2>Packaging-Guidelines.html</1.2></1>. "
+msgid "Information on how to add packages to the distribution can\n            be found <1>in the manual<1.1>en</1.1><1.2>Contributing.html</1.2></1>. "
 msgstr ""
 
 #: apps/base/templates/contribute.scm:157
@@ -979,7 +1164,7 @@ msgstr ""
 
 #: apps/base/templates/cuirass.scm:58
 #, xml-text
-msgid "Cuirass documentation is accessible <1>here</1>."
+msgid "Learn more about Cuirass from the <1>Cuirass manual</1>."
 msgstr ""
 
 #: apps/base/templates/cuirass.scm:63
@@ -987,19 +1172,19 @@ msgstr ""
 msgid "Releases"
 msgstr ""
 
-#: apps/base/templates/cuirass.scm:74
+#: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84 apps/base/templates/cuirass.scm:94
 #, xml-text
 msgid "GPG signature"
 msgstr ""
 
-#: apps/base/templates/cuirass.scm:75
+#: apps/base/templates/cuirass.scm:95
 #, xml-text
 msgid "Project repository"
 msgstr ""
 
-#: apps/base/templates/cuirass.scm:76
+#: apps/base/templates/cuirass.scm:96
 #, xml-text
-msgid "Cuirass source code is hosted at <1>git://git.sv.gnu.org/guix/guix-cuirass.git</1>."
+msgid "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-cuirass.git</1>."
 msgstr ""
 
 #: apps/base/templates/donate.scm:17
@@ -1092,17 +1277,17 @@ msgstr ""
 
 #: apps/base/templates/donate.scm:118
 #, xml-text
-msgid "<1>berlin.guixsd.org</1><2>build farm with 25 build nodes for x86_64-linux and\ni686-linux, and dedicated storage</2><3><3.1>Max Delbrück Center for Molecular Medicine</3.1> (hardware and hosting)</3>"
+msgid "<1>berlin.guix.gnu.org</1><2>build farm with 25 build nodes for x86_64-linux and\ni686-linux, and dedicated storage</2><3><3.1>Max Delbrück Center for Molecular Medicine</3.1> (hardware and hosting)</3>"
 msgstr ""
 
 #: apps/base/templates/donate.scm:130
 #, xml-text
-msgid "<1>overdrive1.guixsd.org</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
+msgid "<1>overdrive1</1><2>aarch64-linux</2><3><3.1>ARM Holdings</3.1></3>"
 msgstr ""
 
 #: apps/base/templates/donate.scm:140
 #, xml-text
-msgid "<1>bayfront.guixsd.org</1><2>new build farm front-end (WIP)</2><3>Igalia</3>"
+msgid "<1>bayfront</1><2>new build farm front-end (WIP)</2><3>Igalia</3>"
 msgstr ""
 
 #: apps/base/templates/donate.scm:152
@@ -1137,7 +1322,7 @@ msgstr ""
 
 #: apps/base/templates/donate.scm:224
 #, xml-text
-msgid "Other organizations and individuals helped Guix with hardware and\nhosting in the past and we thank them: <1>Free Software Foundation</1>, <2>GNU España</2>, <3>FSF France</3>, <4>Free Secure Network Systems Group</4> at the <5>Technische Universität München</5>."
+msgid "Other organizations and individuals helped Guix with hardware and\nhosting in the past and we thank them: <1>Free Software Foundation</1>, GNU España, <2>FSF France</2>, and the Free Secure Network Systems Group at the <3>Technische Universität München</3>."
 msgstr ""
 
 #: apps/base/templates/graphics.scm:16
@@ -1187,7 +1372,7 @@ msgstr ""
 msgid "The source files (SVG) for these logotypes, their variants, and\n          other artwork used in the different components of the GNU Guix\n          project are available in the <1>guix-artwork</1> repository, including the previous GNU Guix logotype designed\n          by Nikita Karetnikov in 2013 and <2>superseded</2> by the golden GNU in 2016."
 msgstr ""
 
-#: apps/base/templates/irc.scm:17 apps/base/templates/irc.scm:30
+#: apps/base/templates/irc.scm:17 apps/base/templates/irc.scm:28
 #, xml-text
 msgctxt "webpage title"
 msgid "IRC"
@@ -1204,14 +1389,19 @@ msgstr ""
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|IRC|chat"
 msgstr ""
 
-#: apps/base/templates/irc.scm:35
+#: apps/base/templates/irc.scm:33
 #, xml-text
-msgid "IRC"
+msgid "Chat on IRC"
 msgstr ""
 
-#: apps/base/templates/irc.scm:37
+#: apps/base/templates/irc.scm:35
 #, xml-text
-msgid "Join the <1/> channel on the <2>Freenode IRC network</2> to chat with the GNU Guix community or to get help\n          in real-time. You can use the chat widget below, or just use\n          the <3>IRC client</3> of your preference. Note that the conversations that happen\n          on the <4/> channel are logged (<5>browse the log</5>)."
+msgid "Chat with the GNU Guix community or get help\n          in real time. Join us from an <1>IRC client in your Web browser</1>, or use one of many <2>other clients</2> to join the <3/> channel on the <4>Libera Chat IRC network.</4>"
+msgstr ""
+
+#: apps/base/templates/irc.scm:49
+#, xml-text
+msgid " Note that the conversations that happen\n          on the <1/> channel are logged (<2>browse the log</2>)."
 msgstr ""
 
 #: apps/base/templates/menu.scm:16
@@ -1231,102 +1421,107 @@ msgctxt "website menu"
 msgid "Menu"
 msgstr ""
 
-#: apps/base/templates/security.scm:19
+#: apps/base/templates/security.scm:22
 #, xml-text
 msgctxt "webpage title"
 msgid "Security"
 msgstr ""
 
-#: apps/base/templates/security.scm:21
+#: apps/base/templates/security.scm:24
 #, xml-text
 msgid "Important information about getting security updates\n   for your GNU Guix installation, and instructions on how\n   to report security issues."
 msgstr ""
 
 #. TRANSLATORS: |-separated list of webpage keywords
-#: apps/base/templates/security.scm:26
+#: apps/base/templates/security.scm:29
 #, xml-text
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|Security updates"
 msgstr ""
 
-#: apps/base/templates/security.scm:36
+#: apps/base/templates/security.scm:39
 #, xml-text
 msgid "Security"
 msgstr ""
 
-#: apps/base/templates/security.scm:38
+#: apps/base/templates/security.scm:41
 #, xml-text
 msgid "How to report security issues"
 msgstr ""
 
-#: apps/base/templates/security.scm:39
+#: apps/base/templates/security.scm:42
 #, xml-text
 msgid "To report sensitive security issues in Guix itself or the\n           packages it provides, you can write to the private mailing list <1/>.  This list is monitored by a\n           small team of Guix developers."
 msgstr ""
 
-#: apps/base/templates/security.scm:46
+#: apps/base/templates/security.scm:49
 #, xml-text
 msgid "If you prefer to send your report using OpenPGP encrypted email,\n           please send it to one of the following Guix developers using their\n           respective OpenPGP key:"
 msgstr ""
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:70
 #, xml-text
 msgid "Release signatures"
 msgstr ""
 
-#: apps/base/templates/security.scm:68
+#: apps/base/templates/security.scm:71
 #, xml-text
-msgid "Releases of Guix are signed using the OpenPGP key with the fingerprint <1/>.  Users should <2>verify<2.1>en</2.1><2.2>Binary-Installation.html</2.2></2> their downloads before extracting or running them."
+msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr ""
 
-#: apps/base/templates/security.scm:80
+#: apps/base/templates/security.scm:77
+#, xml-text
+msgid "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> their downloads before extracting or running them."
+msgstr ""
+
+#: apps/base/templates/security.scm:85
 #, xml-text
 msgid "Security updates"
 msgstr ""
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:86
 #, xml-text
 msgid "When security vulnerabilities are found in Guix or the packages provided by Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates.html</1.2></1> quickly and with minimal disruption for users.  When appropriate, a security advisory is published on the blog with the <2>Security Advisory tag</2> and on the <3><3.1>info-guix</3.1> mailing list</3>; <4/> may also display the advisory."
 msgstr ""
 
-#: apps/base/templates/security.scm:96
+#: apps/base/templates/security.scm:101
 #, xml-text
 msgid "Guix uses a “rolling release” model.  All security bug-fixes are pushed directly to the master branch.  There is no “stable” branch that only receives security fixes."
 msgstr ""
 
-#: apps/blog/templates/components.scm:33 apps/blog/templates/post.scm:46
+#: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 #, xml-text
 msgctxt "SRFI-19 date->string format"
 msgid "~B ~e, ~Y"
 msgstr ""
 
-#: apps/blog/templates/components.scm:37
+#: apps/blog/templates/components.scm:40
 #, xml-text
 msgctxt "blog post summary ellipsis"
 msgid "…"
 msgstr ""
 
-#: apps/blog/templates/components.scm:48
+#: apps/blog/templates/components.scm:51
 #, xml-text
 msgid "Blog menu: "
 msgstr ""
 
-#: apps/blog/templates/components.scm:53
+#: apps/blog/templates/components.scm:56
 #, xml-text
 msgid "Get topic updates"
 msgstr ""
 
-#: apps/blog/templates/components.scm:54
+#: apps/blog/templates/components.scm:57
 #, xml-text
 msgid "Get blog updates"
 msgstr ""
 
-#: apps/blog/templates/components.scm:66
+#: apps/blog/templates/components.scm:69
 #, xml-text
 msgctxt "button"
 msgid "Atom feed"
 msgstr ""
 
-#: apps/blog/templates/components.scm:68
+#: apps/blog/templates/components.scm:71
 #, xml-text
 msgid "Posts by topic"
 msgstr ""
@@ -1337,25 +1532,30 @@ msgctxt "feed author name"
 msgid "GNU Guix"
 msgstr ""
 
-#: apps/blog/templates/post-list.scm:23 apps/blog/templates/post-list.scm:41 apps/blog/templates/tag.scm:25 apps/blog/templates/tag.scm:46 apps/packages/templates/detailed-package-list.scm:24 apps/packages/templates/detailed-package-list.scm:47 apps/packages/templates/package-list.scm:24 apps/packages/templates/package-list.scm:45
+#: apps/blog/templates/post-list.scm:23 apps/blog/templates/post-list.scm:41 apps/blog/templates/tag.scm:25 apps/blog/templates/tag.scm:46
 #, xml-text
 msgid "Page <1/>"
 msgstr ""
 
-#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:25 apps/blog/templates/tag.scm:26
+#: apps/blog/templates/post-list.scm:24 apps/blog/templates/post.scm:26 apps/blog/templates/tag.scm:26
 #, xml-text
 msgctxt "webpage title"
 msgid "Blog"
 msgstr ""
 
-#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:27
+#: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 #, xml-text
 msgid "Blog posts about GNU Guix."
 msgstr ""
 
-#: apps/blog/templates/post.scm:53
+#: apps/blog/templates/post.scm:54
 #, xml-text
 msgid "Related topics:"
+msgstr ""
+
+#: apps/blog/templates/post.scm:67
+#, xml-text
+msgid "Unless otherwise stated, blog posts on this site are\ncopyrighted by their respective authors and published under the terms of\nthe <1>CC-BY-SA 4.0</1> license and those of the <2>GNU Free Documentation License</2> (version 1.3 or later, with no Invariant Sections, no\nFront-Cover Texts, and no Back-Cover Texts)."
 msgstr ""
 
 #: apps/blog/templates/tag.scm:28
@@ -1377,13 +1577,6 @@ msgstr ""
 #: apps/download/data.scm:23
 #, xml-text
 msgid "USB/DVD ISO installer of the standalone Guix System."
-msgstr ""
-
-#. TRANSLATORS: System installation is a section name in the
-#. English (en) manual.
-#: apps/download/data.scm:31
-#, xml-text
-msgid "<1>en</1>System-Installation.html"
 msgstr ""
 
 #: apps/download/data.scm:35
@@ -1410,37 +1603,37 @@ msgctxt "download page title"
 msgid "GNU Guix <1/> Binary"
 msgstr ""
 
-#: apps/download/data.scm:51 apps/download/templates/download-latest.scm:67
+#: apps/download/data.scm:51 apps/download/templates/download-latest.scm:88
 #, xml-text
 msgid "Self-contained tarball providing binaries for Guix and its\n       dependencies, to be installed on top of your Linux-based system."
 msgstr ""
 
 #. TRANSLATORS: Binary Installation is a section name in the
 #. English (en) manual.
-#: apps/download/data.scm:64
+#: apps/download/data.scm:65
 #, xml-text
 msgid "<1>en</1>Binary-Installation.html"
 msgstr ""
 
-#: apps/download/data.scm:68
+#: apps/download/data.scm:69
 #, xml-text
 msgctxt "download page title"
 msgid "GNU Guix <1/> Source"
 msgstr ""
 
-#: apps/download/data.scm:69
+#: apps/download/data.scm:70
 #, xml-text
 msgid "Source code distribution."
 msgstr ""
 
 #. TRANSLATORS: Requirements is a section name in the English (en)
 #. manual.
-#: apps/download/data.scm:76
+#: apps/download/data.scm:77
 #, xml-text
 msgid "<1>en</1>Requirements.html"
 msgstr ""
 
-#: apps/download/templates/components.scm:25 apps/download/templates/download-latest.scm:102
+#: apps/download/templates/components.scm:25 apps/download/templates/download-latest.scm:121
 #, xml-text
 msgid "Download options:"
 msgstr ""
@@ -1468,7 +1661,7 @@ msgstr ""
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
-#: apps/download/templates/download.scm:40 apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download.scm:40 apps/download/templates/download-latest.scm:153
 #, xml-text
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|Installer|Source code|Package manager"
 msgstr ""
@@ -1490,224 +1683,259 @@ msgstr ""
 msgid "Source code and binaries for the Guix System distribution ISO\n          image as well as GNU Guix can be found on the GNU servers at <1/>.  Older releases can still be found on <2/>."
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:50
+#: apps/download/templates/download-latest.scm:69
 #, xml-text
 msgctxt "download page title"
 msgid "GNU Guix System on Linux"
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:51
+#: apps/download/templates/download-latest.scm:70
 #, xml-text
 msgid "USB/DVD ISO installer of the standalone Guix System on Linux."
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:58
+#: apps/download/templates/download-latest.scm:78
 #, xml-text
 msgctxt "download page title"
 msgid "GNU Guix System on GNU Hurd"
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:59
+#: apps/download/templates/download-latest.scm:79
 #, xml-text
 msgid "Virtual machine image of the standalone Guix System on GNU Hurd."
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:66
+#: apps/download/templates/download-latest.scm:87
 #, xml-text
 msgctxt "download page title"
 msgid "GNU Guix binary"
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:111
+#: apps/download/templates/download-latest.scm:97
+#, xml-text
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for Pinebook Pro"
+msgstr ""
+
+#: apps/download/templates/download-latest.scm:98
+#, xml-text
+msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
+msgstr ""
+
+#: apps/download/templates/download-latest.scm:131
 #, xml-text
 msgid "Build details: "
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:125
+#: apps/download/templates/download-latest.scm:147
 #, xml-text
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:127
+#: apps/download/templates/download-latest.scm:149
 #, xml-text
-msgid "Download latest GNU Guix System images built by the Cuirass continuous\nintegration system."
+msgid "Download latest development GNU Guix System images built\nby the Cuirass continuous integration system."
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:144
+#: apps/download/templates/download-latest.scm:167
 #, xml-text
-msgid "Download latest images"
+msgid "Download latest development images"
 msgstr ""
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:170
 #, xml-text
-msgid "Download latest GNU Guix System images built by the <1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous integration system at <2/>. These images are <3>development snapshots</3>, you might prefer to use stable images that can be found <4>here.</4>"
+msgid "Download latest GNU Guix System images built by the <1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous integration system at <2/>. These images are <3>development snapshots</3>, you might prefer to use well-tested released images\nthat can be found <4>here.</4>"
 msgstr ""
 
-#: apps/media/data.scm:25
+#: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39 apps/media/data.scm:113
 #, xml-text
-msgctxt "video title"
-msgid "Installation from Script"
+msgctxt "publication type"
+msgid "Conference paper"
 msgstr ""
 
-#: apps/media/data.scm:28
+#: apps/media/data.scm:31
 #, xml-text
-msgid "Explains how to install Guix on distributions not running\nGNU Guix."
+msgid "Ludovic Courtès, Ricardo Wurmus"
 msgstr ""
 
-#: apps/media/data.scm:36
+#: apps/media/data.scm:45 apps/media/data.scm:58
 #, xml-text
-msgctxt "video title"
-msgid "Everyday use of GNU Guix, Part One"
+msgctxt "publication type"
+msgid "Article"
 msgstr ""
 
-#: apps/media/data.scm:39
+#: apps/media/data.scm:52 apps/media/data.scm:73 apps/media/data.scm:79 apps/media/data.scm:92 apps/media/data.scm:99 apps/media/data.scm:106
 #, xml-text
-msgid "How to install packages and how to manage software package\ngenerations."
+msgctxt "publication type"
+msgid "Journal article"
 msgstr ""
 
-#: apps/media/data.scm:45
+#: apps/media/data.scm:67 apps/media/data.scm:85
 #, xml-text
-msgctxt "video title"
-msgid "Everyday use of GNU Guix, Part Two"
+msgctxt "publication type"
+msgid "Book chapter"
 msgstr ""
 
-#: apps/media/data.scm:48
-#, xml-text
-msgid "How to upgrade software and how to reclaim storage space."
-msgstr ""
-
-#: apps/media/data.scm:55
-#, xml-text
-msgctxt "video title"
-msgid "Demonstration of the Guix System graphical installer"
-msgstr ""
-
-#: apps/media/data.scm:58
-#, xml-text
-msgid "Walks you through the graphical installer of GNU Guix System."
-msgstr ""
-
-#: apps/media/data.scm:65
-#, xml-text
-msgctxt "video title"
-msgid "Asking for help"
-msgstr ""
-
-#: apps/media/data.scm:68
-#, xml-text
-msgid "How to get help from the Guix community."
-msgstr ""
-
-#: apps/media/data.scm:74
-#, xml-text
-msgctxt "video title"
-msgid "Packaging, Part One"
-msgstr ""
-
-#: apps/media/data.scm:77
-#, xml-text
-msgid "How to set up a development environment for GNU Guix."
-msgstr ""
-
-#: apps/media/data.scm:82
-#, xml-text
-msgctxt "video title"
-msgid "Packaging, Part Two"
-msgstr ""
-
-#: apps/media/data.scm:85
-#, xml-text
-msgid "How to create a package recipe for not yet packaged software."
-msgstr ""
-
-#: apps/media/data.scm:90
-#, xml-text
-msgctxt "video title"
-msgid "Packaging, Part Three"
-msgstr ""
-
-#: apps/media/data.scm:93
-#, xml-text
-msgid "How to submit a package for inclusion in the GNU Guix\ndistribution."
-msgstr ""
-
-#: apps/media/data.scm:103
+#: apps/media/data.scm:120
 #, xml-text
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr ""
 
-#: apps/media/data.scm:107
+#: apps/media/data.scm:124
 #, xml-text
 msgid "Graphical log-in screen"
 msgstr ""
 
-#: apps/media/data.scm:110
+#: apps/media/data.scm:127
 #, xml-text
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr ""
 
-#: apps/media/data.scm:114
+#: apps/media/data.scm:131
 #, xml-text
 msgid "GNOME desktop environment"
 msgstr ""
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:134
+#, xml-text
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr ""
+
+#: apps/media/data.scm:138
+#, xml-text
+msgid "Plasma desktop environment"
+msgstr ""
+
+#: apps/media/data.scm:141
 #, xml-text
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr ""
 
-#: apps/media/data.scm:121
+#: apps/media/data.scm:145
 #, xml-text
 msgid "Xfce desktop environment"
 msgstr ""
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:148
 #, xml-text
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr ""
 
-#: apps/media/data.scm:128
+#: apps/media/data.scm:152
 #, xml-text
 msgid "Virtual machine started with 'guix system vm'"
 msgstr ""
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:155
 #, xml-text
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr ""
 
-#: apps/media/data.scm:135
+#: apps/media/data.scm:159
 #, xml-text
 msgid "Sway window manager running wayland"
 msgstr ""
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:162
 #, xml-text
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr ""
 
-#: apps/media/data.scm:142
+#: apps/media/data.scm:166
 #, xml-text
-msgid "Enlightenment, Inkscape, and Serbian text"
+msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr ""
 
-#: apps/media/templates/components.scm:70
+#: apps/media/data.scm:172
 #, xml-text
-msgid "Download video: "
+msgctxt "video title"
+msgid "SeaGL: Everyday use of Guix"
 msgstr ""
 
-#: apps/media/templates/components.scm:101
+#: apps/media/data.scm:180
 #, xml-text
-msgid "Last updated: <1/>"
+msgctxt "video title"
+msgid "Bitcoin Build System Security"
+msgstr ""
+
+#: apps/media/data.scm:187
+#, xml-text
+msgctxt "video title"
+msgid "Reproducible System Administration with GNU Guix"
+msgstr ""
+
+#: apps/media/data.scm:194
+#, xml-text
+msgctxt "video title"
+msgid "Beyond containers: Reproducible software environments with GNU Guix"
+msgstr ""
+
+#: apps/media/templates/components.scm:37 apps/media/templates/components.scm:85 apps/media/templates/components.scm:158 apps/media/templates/video.scm:32
+#, xml-text
+msgctxt "SRFI-19 date->string format"
+msgid "~b ~d, ~Y"
+msgstr ""
+
+#: apps/media/templates/components.scm:65
+#, xml-text
+msgid "Playlist: "
+msgstr ""
+
+#: apps/media/templates/components.scm:66
+#, xml-text
+msgid "Playlist"
+msgstr ""
+
+#. TRANSLATORS: <1/> is a date, <2/> is a list of authors.
+#. TRANSLATORS: <1/> is a date, <2/> is a list of authors.
+#: apps/media/templates/components.scm:73 apps/media/templates/components.scm:203
+#, xml-text
+msgid "Published <1/> by <2/>"
+msgstr ""
+
+#. TRANSLATORS: This is a tag that indicates a
+#. publication is scientific.
+#: apps/media/templates/components.scm:100
+#, xml-text
+msgid "[Scientific]"
+msgstr ""
+
+#. TRANSLATORS: This is a help text indicating a
+#. publication is scientific.
+#: apps/media/templates/components.scm:103
+#, xml-text
+msgid "Scientific"
+msgstr ""
+
+#. TRANSLATORS: <1/> is a publication type, <2/> is a date, and
+#. <3/> is a list of authors.
+#: apps/media/templates/components.scm:112
+#, xml-text
+msgid "<1/>. Published <2/> by <3/>. "
+msgstr ""
+
+#. TRANSLATORS: Alternative text indicating that
+#. a video is playing.
+#: apps/media/templates/components.scm:190
+#, xml-text
+msgid "Playing: "
+msgstr ""
+
+#. TRANSLATORS: Tool tip indicating that a video
+#. is playing.
+#: apps/media/templates/components.scm:194
+#, xml-text
+msgid "Playing"
 msgstr ""
 
 #: apps/media/templates/screenshot.scm:20 apps/media/templates/screenshots-overview.scm:17
@@ -1721,153 +1949,41 @@ msgstr ""
 msgid "Overview of all screenshots."
 msgstr ""
 
-#: apps/media/templates/video.scm:22
-#, xml-text
-msgctxt "webpage title"
-msgid "Video"
-msgstr ""
-
-#: apps/media/templates/video.scm:24 apps/media/templates/video-list.scm:24
-#, xml-text
-msgid "Video about GNU Guix."
-msgstr ""
-
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
-#: apps/media/templates/video.scm:27 apps/media/templates/video-list.scm:27
+#: apps/media/templates/video.scm:44 apps/media/templates/video-list.scm:32
 #, xml-text
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|Help resources|Videos"
 msgstr ""
 
-#: apps/media/templates/video.scm:45
+#: apps/media/templates/video.scm:74
 #, xml-text
-msgctxt "button"
-msgid "← Previous"
+msgid "It seems your browser can't read this video."
 msgstr ""
 
-#: apps/media/templates/video.scm:50
+#: apps/media/templates/video.scm:76
 #, xml-text
-msgctxt "button"
-msgid "Next →"
+msgid "Download video"
 msgstr ""
 
-#: apps/media/templates/video-list.scm:22
+#. TRANSLATORS: <1/> is a date, <2/> is a list of authors.
+#: apps/media/templates/video.scm:87
+#, xml-text
+msgid "Published <1/> by <2/>. "
+msgstr ""
+
+#: apps/media/templates/video-list.scm:27
 #, xml-text
 msgctxt "webpage title"
 msgid "Videos"
 msgstr ""
 
-#: apps/packages/templates/components.scm:61 apps/packages/templates/package.scm:56
+#: apps/media/templates/video-list.scm:29
 #, xml-text
-msgid "This is a GNU package.  "
+msgid "Videos about GNU Guix."
 msgstr ""
 
-#: apps/packages/templates/components.scm:68
+#: apps/media/templates/video-list.scm:47
 #, xml-text
-msgid "<1>License:</1> <2/>."
-msgstr ""
-
-#: apps/packages/templates/components.scm:72
-#, xml-text
-msgid "<1>Website:</1> <2/>."
-msgstr ""
-
-#: apps/packages/templates/components.scm:76
-#, xml-text
-msgid "<1>Package source:</1> <2/>."
-msgstr ""
-
-#: apps/packages/templates/components.scm:80
-#, xml-text
-msgid "<1>Patches:</1> <2/>."
-msgstr ""
-
-#: apps/packages/templates/components.scm:84
-#, xml-text
-msgid "<1>Lint issues:</1> <2/>."
-msgstr ""
-
-#: apps/packages/templates/components.scm:91
-#, xml-text
-msgid "<1>Builds:</1> <2/>."
-msgstr ""
-
-#: apps/packages/templates/components.scm:106
-#, xml-text
-msgid " issue"
-msgid_plural " issues"
-msgstr[0] ""
-msgstr[1] ""
-
-#: apps/packages/templates/components.scm:117 apps/packages/templates/components.scm:224
-#, xml-text
-msgid "Packages menu: "
-msgstr ""
-
-#: apps/packages/templates/components.scm:119 apps/packages/templates/components.scm:226
-#, xml-text
-msgid "Browse alphabetically"
-msgstr ""
-
-#: apps/packages/templates/components.scm:207
-#, xml-text
-msgctxt "patches"
-msgid "None"
-msgstr ""
-
-#: apps/packages/templates/components.scm:271
-#, xml-text
-msgctxt "systems"
-msgid "None"
-msgstr ""
-
-#: apps/packages/templates/detailed-index.scm:22 apps/packages/templates/detailed-package-list.scm:25 apps/packages/templates/index.scm:22 apps/packages/templates/package-list.scm:25 apps/packages/templates/package.scm:28
-#, xml-text
-msgctxt "webpage title"
-msgid "Packages"
-msgstr ""
-
-#: apps/packages/templates/detailed-index.scm:24 apps/packages/templates/detailed-package-list.scm:27 apps/packages/templates/index.scm:24
-#, xml-text
-msgid "List of packages available through GNU Guix."
-msgstr ""
-
-#: apps/packages/templates/detailed-index.scm:45 apps/packages/templates/index.scm:44
-#, xml-text
-msgid "GNU Guix provides <1/> packages transparently <2>available as pre-built binaries</2>. These pages provide a complete list of the packages.  Our <3>continuous integration system</3> shows their current build status (updated <4/>)."
-msgstr ""
-
-#: apps/packages/templates/detailed-package-list.scm:56 apps/packages/templates/package-list.scm:54
-#, xml-text
-msgid "Packages — "
-msgstr ""
-
-#: apps/packages/templates/package.scm:62
-#, xml-text
-msgid "<1>Website: </1>"
-msgstr ""
-
-#: apps/packages/templates/package.scm:65
-#, xml-text
-msgid "<1>License: </1>"
-msgstr ""
-
-#: apps/packages/templates/package.scm:67
-#, xml-text
-msgid "<1>Package source: </1>"
-msgstr ""
-
-#: apps/packages/templates/package.scm:69
-#, xml-text
-msgid "<1>Patches: </1>"
-msgstr ""
-
-#: apps/packages/templates/package.scm:71
-#, xml-text
-msgid "<1>Builds: </1>"
-msgstr ""
-
-#: apps/packages/templates/package.scm:77
-#, xml-text
-msgid "<1>Lint issues</1><2><2.1/>. See <2.2>package definition</2.2> in Guix source code.</2>"
+msgid "The following is a list of videos introducing GNU Guix and its many features as well as showing how it is used in different fields. These videos come from different sources; some come from the project itself, some from the community of users, and some from independent reviewers and organizations."
 msgstr ""

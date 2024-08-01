@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20240316\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-06-01 03:18Z\n"
-"PO-Revision-Date: 2024-05-07 10:06+0000\n"
+"POT-Creation-Date: 2024-08-02 00:36+0200\n"
+"PO-Revision-Date: 2024-08-01 23:47+0200\n"
 "Last-Translator: Rey Lopezch <taodeking@tutanota.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/guix/"
 "website/sv/>\n"
@@ -72,43 +72,142 @@ msgstr "Översikt"
 msgid "Summary"
 msgstr "Summering"
 
-#: apps/base/templates/home.scm:44
+#: apps/base/templates/home.scm:49
 msgid ""
-"<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
-"developed by the <3>GNU Project</3>—which respects the <4>freedom of "
-"computer users</4>. "
+"GNU Guix is a <1>package manager<1.1>en</1.1><1.2>Package-Management."
+"html</1.2></1> for GNU/Linux systems. It is designed to give users <2>more "
+"control</2> over their general-purpose and specialized computing "
+"environments, and make these easier to <3>reproduce over "
+"time<3.1>en</3.1><3.2>Invoking-guix-time_002dmachine.html</3.2></3> and "
+"<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
+"many devices."
 msgstr ""
-"<1>Befriande.</1> Guix är en distribution av <2>operativsystemet GNU</2> "
-"utvecklat av <3>GNU-projektet</3>—vilket respekterar <4>datoranvändarnas "
-"frihet</4>. "
 
-#. TRANSLATORS: Package Management, Features and Using the
-#. Configuration System are section names in the English (en)
+#: apps/base/templates/home.scm:74
+msgctxt "button"
+msgid "FEATURES"
+msgstr ""
+
+#. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
-#: apps/base/templates/home.scm:65
-msgid ""
-"<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
-"html</2.2></2> transactional upgrades and roll-backs, unprivileged package "
-"management, <3>and more<3.1>en</3.1><3.2>Features.html</3.2></3>.  When used "
-"as a standalone distribution, Guix supports <4>declarative system "
-"configuration<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> "
-"for transparent and reproducible operating systems."
-msgstr ""
-"<1>Pålitlig.</1> Guix <2>stödjer<2.1>en</2.1><2.2>Package-Management."
-"html</2.2></2> transaktionella uppgraderingar och tillbakarullningar, "
-"opriviligierad pakethantering <3>med mera<3.1>en</3.1><3.2>Features."
-"html</3.2></3>.  När Guix används som en fristående distribution stödjer den "
-"<4>deklarativ systemkonfiguration<4.1>en</4.1><4.2>Using-the-Configuration-"
-"System.html</4.2></4> för transparenta och reproducerbara operativsystem."
+#: apps/base/templates/home.scm:77
+#, fuzzy
+#| msgid "<1>en</1>Requirements.html"
+msgid "<1>en</1>Features.html"
+msgstr "<1>en</1>Requirements.html"
 
-#. TRANSLATORS: Defining Packages and System Configuration are
-#. section names in the English (en) manual.
-#: apps/base/templates/home.scm:85
+#: apps/base/templates/home.scm:81 apps/base/templates/home.scm:305
+#: apps/base/templates/home.scm:335
+msgctxt "button"
+msgid "DOWNLOAD"
+msgstr "HÄMTA"
+
+#: apps/base/templates/home.scm:86
+msgctxt "button"
+msgid "CONTRIBUTE"
+msgstr "BIDRA"
+
+#: apps/base/templates/home.scm:98
+msgid "Give Users Control"
+msgstr ""
+
+#: apps/base/templates/home.scm:99
 msgid ""
-"<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-level "
-"embedded domain-specific languages (EDSLs) to <3>define "
-"packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-"system configurations<4.1>en</4.1><4.2>System-Configuration.html</4.2></4>."
+"Users on the same machine can manage their own packages independently from "
+"each other, without superuser privileges."
+msgstr ""
+
+#: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
+msgctxt "button"
+msgid "LEARN MORE"
+msgstr ""
+
+#. TRANSLATORS: Package Management is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:105
+#, fuzzy
+#| msgid "<1>en</1>Requirements.html"
+msgid "<1>en</1>Package-Management.html"
+msgstr "<1>en</1>Requirements.html"
+
+#: apps/base/templates/home.scm:122
+msgid "Reproducible Outputs"
+msgstr ""
+
+#: apps/base/templates/home.scm:123
+msgid ""
+"Guix provides <1>thousands of packages</1> which include desktop "
+"environments, applications, system tools, programming languages and their "
+"data and other digital artifacts which work as the building blocks for "
+"creating <2>reproducible<2.1/>https://en.wikipedia.org/wiki/"
+"Reproducible_builds</2> shell environments, containers and systems for "
+"different computing needs."
+msgstr ""
+
+#. TRANSLATORS: Defining Packages is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:142
+msgid "Package<1>en</1><2>Defining-Packages.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix shell is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:152
+msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix container is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:162
+msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
+msgstr ""
+
+#. TRANSLATORS: System Configuration is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:172
+#, fuzzy
+#| msgid "<1>en</1>System-Installation.html"
+msgid "Systems<1>en</1><2>System-Configuration.html</2>"
+msgstr "<1>en</1>System-Installation.html"
+
+#: apps/base/templates/home.scm:184
+msgid "Build an environment today"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix time-machine is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:188
+msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
+msgstr ""
+
+#. TRANSLATORS: The * indicates there's more information in another place.
+#: apps/base/templates/home.scm:192
+msgid "Get the same environment in the future<1>*</1>"
+msgstr ""
+
+#: apps/base/templates/home.scm:200
+#, fuzzy
+#| msgctxt "button"
+#| msgid "ALL PACKAGES"
+msgctxt "button"
+msgid "EXPLORE PACKAGES"
+msgstr "ALLA PAKET"
+
+#: apps/base/templates/home.scm:213
+msgid "One Language for Everything"
+msgstr ""
+
+#: apps/base/templates/home.scm:214
+#, fuzzy
+#| msgid ""
+#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
+#| "level embedded domain-specific languages (EDSLs) to <3>define "
+#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
+#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
+#| "html</4.2></4>."
+msgid ""
+"Use Guile Scheme APIs, including high-level embedded domain-specific "
+"languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
 "<1>Hackningsbar.</1> Guix tillhandahåller <2>Guile Scheme</2>-api:er vilket "
 "inkluderar högnivåinbäddade domänspecifika språk (edsl:er) för att "
@@ -116,133 +215,125 @@ msgstr ""
 "och <4>hela systemkonfigurationer<4.1>en</4.1><4.2>System-Configuration."
 "html</4.2></4>."
 
-#: apps/base/templates/home.scm:106
+#: apps/base/templates/home.scm:218
 msgctxt "button"
-msgid "DOWNLOAD"
-msgstr "HÄMTA"
-
-#: apps/base/templates/home.scm:111
-msgctxt "button"
-msgid "CONTRIBUTE"
-msgstr "BIDRA"
-
-#: apps/base/templates/home.scm:118
-msgid "Discover Guix"
-msgstr "Upptäck Guix"
-
-#: apps/base/templates/home.scm:120
-msgid ""
-"Guix comes with thousands of packages which include applications, system "
-"tools, documentation, fonts, and other digital goods readily available for "
-"installing with the <1>GNU Guix</1> package manager."
+msgid "CHECK THE API"
 msgstr ""
-"Guix tillhandahåller tusentals paket bestående av program, systemverktyg, "
-"dokumentation, typsnitt, och andra digitala saker som enkelt kan installeras "
-"med pakethanteraren <1>GNU Guix</1>."
 
-#: apps/base/templates/home.scm:136
+#. TRANSLATORS: Programming Interface is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:221
+#, fuzzy
+#| msgid "<1>en</1>Binary-Installation.html"
+msgid "<1>en</1>Programming-Interface.html"
+msgstr "<1>en</1>Binary-Installation.html"
+
+#: apps/base/templates/home.scm:227
 msgctxt "button"
-msgid "ALL PACKAGES"
-msgstr "ALLA PAKET"
+msgid "WHAT'S GUILE"
+msgstr ""
 
-#: apps/base/templates/home.scm:142
-msgid "Instructional videos"
-msgstr "Instruktionsvideor"
+#: apps/base/templates/home.scm:244
+msgid "All of It, Free Software"
+msgstr ""
 
-#: apps/base/templates/home.scm:155
-msgctxt "button"
-msgid "ALL VIDEOS"
-msgstr "ALLA VIDEOR"
+#: apps/base/templates/home.scm:245
+msgid ""
+"Guix is a GNU Project—which respects the freedom of computer users. You are "
+"free to use, study, modify, and share Guix and all the packages it provides."
+msgstr ""
 
-#: apps/base/templates/home.scm:162
-msgid "GNU Guix in your field"
+#: apps/base/templates/home.scm:261
+msgid "GNU Guix in Your Field"
 msgstr "GNU Guix inom ditt område"
 
-#: apps/base/templates/home.scm:164
-msgid ""
-"Read some stories about how people are using GNU Guix in\n"
-"their daily lives."
-msgstr ""
-"Läs några historier om hur människor använder\n"
-"GNU Guix i sina dagliga liv."
-
-#: apps/base/templates/home.scm:175
+#: apps/base/templates/home.scm:268
 msgctxt "button"
 msgid "SOFTWARE DEVELOPMENT"
 msgstr "PROGRAMVARUUTVECKLING"
 
-#: apps/base/templates/home.scm:180
+#: apps/base/templates/home.scm:273
 msgctxt "button"
 msgid "BIOINFORMATICS"
 msgstr "BIOINFORMATIK"
 
-#: apps/base/templates/home.scm:185
+#: apps/base/templates/home.scm:278
 msgctxt "button"
 msgid "HIGH PERFORMANCE COMPUTING"
 msgstr "HÖGPRESTERANDE DATABEHANDLING"
 
-#: apps/base/templates/home.scm:190
+#: apps/base/templates/home.scm:283
 msgctxt "button"
 msgid "RESEARCH"
 msgstr "FORSKNING"
 
-#: apps/base/templates/home.scm:195
+#: apps/base/templates/home.scm:288
 msgctxt "button"
 msgid "ALL FIELDS..."
 msgstr "ALLA OMRÅDEN..."
 
-#: apps/base/templates/home.scm:202
-msgid "GNU Guix in other GNU/Linux distros"
-msgstr "GNU Guix i andra GNU/Linux-distributioner"
+#: apps/base/templates/home.scm:300
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Guix"
+msgid "Get Guix"
+msgstr "Guix"
 
-#: apps/base/templates/home.scm:213
+#: apps/base/templates/home.scm:301
 msgid ""
-"Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://audio-"
-"video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minute, 30 "
-"seconds)."
+"You can use Guix on top of any GNU/Linux distribution of your preference. It "
+"won't clash with your distro's package manager."
 msgstr ""
-"Video: <1> Demo av Guix i en annan GNU/Linux-distribution<1.1/>https://audio-"
-"video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minut, 30 "
-"sekunder)."
 
-#: apps/base/templates/home.scm:224
+#: apps/base/templates/home.scm:322
+#, fuzzy
+#| msgctxt "download page title"
+#| msgid "GNU Guix System on Linux"
+msgid "Get the Guix System"
+msgstr "GNU Guix System på Linux"
+
+#: apps/base/templates/home.scm:323
 msgid ""
-"If you don't use GNU Guix as a standalone GNU/Linux distribution, you still "
-"can use it as a package manager on top of any GNU/Linux distribution. This "
-"way, you can benefit from all its conveniences."
+"A complete GNU operating system harnessing all the capabilities of the Guix "
+"software. Spawned by Guix itself."
 msgstr ""
-"Om du inte använder GNU Guix som en fristående GNU/Linux-distribution kan du "
-"ändå fortsätta använda den som en pakethanterare ovanpå vilken GNU/Linux-"
-"distribution som helst. På detta vis kan du dra nytta av alla dess "
-"bekvämligheter."
 
-#: apps/base/templates/home.scm:229
-msgid ""
-"Guix won't interfere with the package manager that comes with your "
-"distribution. They can live together."
-msgstr ""
-"Guix kommer inte att störa den pakethanterare som följer med din "
-"distribution. De kan fungera tillsammans."
-
-#: apps/base/templates/home.scm:236
+#: apps/base/templates/home.scm:326
 msgctxt "button"
-msgid "TRY IT OUT!"
-msgstr "TESTA GUIX!"
+msgid "OVERVIEW"
+msgstr ""
 
-#: apps/base/templates/home.scm:243 apps/blog/templates/post-list.scm:50
+#. TRANSLATORS: System installation is a section name in the
+#. English (en) manual.
+#. TRANSLATORS: System Installation is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:329 apps/download/data.scm:31
+msgid "<1>en</1>System-Installation.html"
+msgstr "<1>en</1>System-Installation.html"
+
+#: apps/base/templates/home.scm:351
+msgid "Instructional Videos"
+msgstr "Instruktionsvideor"
+
+#: apps/base/templates/home.scm:364
+msgctxt "button"
+msgid "ALL VIDEOS"
+msgstr "ALLA VIDEOR"
+
+#: apps/base/templates/home.scm:372 apps/blog/templates/post-list.scm:50
 msgid "Blog"
 msgstr "Blogg"
 
-#: apps/base/templates/home.scm:250
+#: apps/base/templates/home.scm:379
 msgctxt "button"
 msgid "ALL POSTS"
 msgstr "ALLA INLÄGG"
 
-#: apps/base/templates/home.scm:256 apps/base/templates/contact.scm:36
+#: apps/base/templates/home.scm:387 apps/base/templates/contact.scm:36
 msgid "Contact"
 msgstr "Kontakt"
 
-#: apps/base/templates/home.scm:263
+#: apps/base/templates/home.scm:394
 msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "ALLA KONTAKTMEDIER"
@@ -1928,12 +2019,6 @@ msgstr "GNU Guix System <1/>"
 msgid "USB/DVD ISO installer of the standalone Guix System."
 msgstr "USB/DVD ISO-installerare för det fristående Guix System."
 
-#. TRANSLATORS: System installation is a section name in the
-#. English (en) manual.
-#: apps/download/data.scm:31
-msgid "<1>en</1>System-Installation.html"
-msgstr "<1>en</1>System-Installation.html"
-
 #: apps/download/data.scm:35
 msgctxt "download page title"
 msgid "GNU Guix <1/> QEMU Image"
@@ -2338,3 +2423,81 @@ msgstr ""
 "samt visar hur det kan användas inom olika områden. Dessa videor kommer från "
 "olika källor; några från projektet självt, några från användargemenskapen, "
 "och några från oberoende recensenter och organisationer."
+
+#~ msgid ""
+#~ "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating "
+#~ "system</2> developed by the <3>GNU Project</3>—which respects the "
+#~ "<4>freedom of computer users</4>. "
+#~ msgstr ""
+#~ "<1>Befriande.</1> Guix är en distribution av <2>operativsystemet GNU</2> "
+#~ "utvecklat av <3>GNU-projektet</3>—vilket respekterar <4>datoranvändarnas "
+#~ "frihet</4>. "
+
+#~ msgid ""
+#~ "<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
+#~ "html</2.2></2> transactional upgrades and roll-backs, unprivileged "
+#~ "package management, <3>and more<3.1>en</3.1><3.2>Features."
+#~ "html</3.2></3>.  When used as a standalone distribution, Guix supports "
+#~ "<4>declarative system configuration<4.1>en</4.1><4.2>Using-the-"
+#~ "Configuration-System.html</4.2></4> for transparent and reproducible "
+#~ "operating systems."
+#~ msgstr ""
+#~ "<1>Pålitlig.</1> Guix <2>stödjer<2.1>en</2.1><2.2>Package-Management."
+#~ "html</2.2></2> transaktionella uppgraderingar och tillbakarullningar, "
+#~ "opriviligierad pakethantering <3>med mera<3.1>en</3.1><3.2>Features."
+#~ "html</3.2></3>.  När Guix används som en fristående distribution stödjer "
+#~ "den <4>deklarativ systemkonfiguration<4.1>en</4.1><4.2>Using-the-"
+#~ "Configuration-System.html</4.2></4> för transparenta och reproducerbara "
+#~ "operativsystem."
+
+#~ msgid "Discover Guix"
+#~ msgstr "Upptäck Guix"
+
+#~ msgid ""
+#~ "Guix comes with thousands of packages which include applications, system "
+#~ "tools, documentation, fonts, and other digital goods readily available "
+#~ "for installing with the <1>GNU Guix</1> package manager."
+#~ msgstr ""
+#~ "Guix tillhandahåller tusentals paket bestående av program, systemverktyg, "
+#~ "dokumentation, typsnitt, och andra digitala saker som enkelt kan "
+#~ "installeras med pakethanteraren <1>GNU Guix</1>."
+
+#~ msgid ""
+#~ "Read some stories about how people are using GNU Guix in\n"
+#~ "their daily lives."
+#~ msgstr ""
+#~ "Läs några historier om hur människor använder\n"
+#~ "GNU Guix i sina dagliga liv."
+
+#~ msgid "GNU Guix in other GNU/Linux distros"
+#~ msgstr "GNU Guix i andra GNU/Linux-distributioner"
+
+#~ msgid ""
+#~ "Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://"
+#~ "audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 "
+#~ "minute, 30 seconds)."
+#~ msgstr ""
+#~ "Video: <1> Demo av Guix i en annan GNU/Linux-distribution<1.1/>https://"
+#~ "audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 "
+#~ "minut, 30 sekunder)."
+
+#~ msgid ""
+#~ "If you don't use GNU Guix as a standalone GNU/Linux distribution, you "
+#~ "still can use it as a package manager on top of any GNU/Linux "
+#~ "distribution. This way, you can benefit from all its conveniences."
+#~ msgstr ""
+#~ "Om du inte använder GNU Guix som en fristående GNU/Linux-distribution kan "
+#~ "du ändå fortsätta använda den som en pakethanterare ovanpå vilken GNU/"
+#~ "Linux-distribution som helst. På detta vis kan du dra nytta av alla dess "
+#~ "bekvämligheter."
+
+#~ msgid ""
+#~ "Guix won't interfere with the package manager that comes with your "
+#~ "distribution. They can live together."
+#~ msgstr ""
+#~ "Guix kommer inte att störa den pakethanterare som följer med din "
+#~ "distribution. De kan fungera tillsammans."
+
+#~ msgctxt "button"
+#~ msgid "TRY IT OUT!"
+#~ msgstr "TESTA GUIX!"

@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220219\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2023-06-12 03:18Z\n"
-"PO-Revision-Date: 2023-07-27 16:21+0000\n"
+"POT-Creation-Date: 2024-08-02 00:36+0200\n"
+"PO-Revision-Date: 2024-08-01 23:52+0200\n"
 "Last-Translator: Denys Nykula <vegan@libre.net.ua>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/guix/"
 "website/uk/>\n"
@@ -27,7 +27,7 @@ msgstr ""
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
 #. translations for the same language.
-#: apps/base/utils.scm:76
+#: apps/base/utils.scm:79
 msgid "English"
 msgstr "Українська"
 
@@ -76,43 +76,142 @@ msgstr "Огляд"
 msgid "Summary"
 msgstr "Підсумок"
 
-#: apps/base/templates/home.scm:44
+#: apps/base/templates/home.scm:49
 msgid ""
-"<1>Liberating.</1> Guix is a distribution of the <2>GNU operating system</2> "
-"developed by the <3>GNU Project</3>—which respects the <4>freedom of "
-"computer users</4>. "
+"GNU Guix is a <1>package manager<1.1>en</1.1><1.2>Package-Management."
+"html</1.2></1> for GNU/Linux systems. It is designed to give users <2>more "
+"control</2> over their general-purpose and specialized computing "
+"environments, and make these easier to <3>reproduce over "
+"time<3.1>en</3.1><3.2>Invoking-guix-time_002dmachine.html</3.2></3> and "
+"<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
+"many devices."
 msgstr ""
-"<1>Визволення.</1> Guix — це розроблений <3>проєктом GNU</3> дистрибутив "
-"<2>операційної системи GNU</2>, яка поважає <4>свободу користувач_ок "
-"комп'ютерів</4>. "
 
-#. TRANSLATORS: Package Management, Features and Using the
-#. Configuration System are section names in the English (en)
+#: apps/base/templates/home.scm:74
+msgctxt "button"
+msgid "FEATURES"
+msgstr ""
+
+#. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
-#: apps/base/templates/home.scm:65
-msgid ""
-"<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
-"html</2.2></2> transactional upgrades and roll-backs, unprivileged package "
-"management, <3>and more<3.1>en</3.1><3.2>Features.html</3.2></3>.  When used "
-"as a standalone distribution, Guix supports <4>declarative system "
-"configuration<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> "
-"for transparent and reproducible operating systems."
-msgstr ""
-"<1>Надійність.</1> Guix <2>підтримує<2.1>en</2.1><2.2>Package-Management."
-"html</2.2></2> транзакційні оновлення та відкоти, керування пакунками без "
-"адміністраційних прав <3>тощо<3.1>en</3.1><3.2>Features.html</3.2></3>. Guix "
-"можна використовувати як самостійний дистрибутив, щоб <4>декларативно "
-"налаштовувати<4.1>en</4.1><4.2>Using-the-Configuration-System.html</4.2></4> "
-"операційну систему — прозоро й відтворювано."
+#: apps/base/templates/home.scm:77
+#, fuzzy
+#| msgid "<1>en</1>Requirements.html"
+msgid "<1>en</1>Features.html"
+msgstr "<1>en</1>Requirements.html"
 
-#. TRANSLATORS: Defining Packages and System Configuration are
-#. section names in the English (en) manual.
-#: apps/base/templates/home.scm:85
+#: apps/base/templates/home.scm:81 apps/base/templates/home.scm:305
+#: apps/base/templates/home.scm:335
+msgctxt "button"
+msgid "DOWNLOAD"
+msgstr "ЗАВАНТАЖИТИ"
+
+#: apps/base/templates/home.scm:86
+msgctxt "button"
+msgid "CONTRIBUTE"
+msgstr "ДОЛУЧИТИСЯ"
+
+#: apps/base/templates/home.scm:98
+msgid "Give Users Control"
+msgstr ""
+
+#: apps/base/templates/home.scm:99
 msgid ""
-"<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-level "
-"embedded domain-specific languages (EDSLs) to <3>define "
-"packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-"system configurations<4.1>en</4.1><4.2>System-Configuration.html</4.2></4>."
+"Users on the same machine can manage their own packages independently from "
+"each other, without superuser privileges."
+msgstr ""
+
+#: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
+msgctxt "button"
+msgid "LEARN MORE"
+msgstr ""
+
+#. TRANSLATORS: Package Management is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:105
+#, fuzzy
+#| msgid "<1>en</1>Requirements.html"
+msgid "<1>en</1>Package-Management.html"
+msgstr "<1>en</1>Requirements.html"
+
+#: apps/base/templates/home.scm:122
+msgid "Reproducible Outputs"
+msgstr ""
+
+#: apps/base/templates/home.scm:123
+msgid ""
+"Guix provides <1>thousands of packages</1> which include desktop "
+"environments, applications, system tools, programming languages and their "
+"data and other digital artifacts which work as the building blocks for "
+"creating <2>reproducible<2.1/>https://en.wikipedia.org/wiki/"
+"Reproducible_builds</2> shell environments, containers and systems for "
+"different computing needs."
+msgstr ""
+
+#. TRANSLATORS: Defining Packages is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:142
+msgid "Package<1>en</1><2>Defining-Packages.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix shell is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:152
+msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix container is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:162
+msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
+msgstr ""
+
+#. TRANSLATORS: System Configuration is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:172
+#, fuzzy
+#| msgid "<1>en</1>System-Installation.html"
+msgid "Systems<1>en</1><2>System-Configuration.html</2>"
+msgstr "<1>en</1>System-Installation.html"
+
+#: apps/base/templates/home.scm:184
+msgid "Build an environment today"
+msgstr ""
+
+#. TRANSLATORS: Invoking guix time-machine is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:188
+msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
+msgstr ""
+
+#. TRANSLATORS: The * indicates there's more information in another place.
+#: apps/base/templates/home.scm:192
+msgid "Get the same environment in the future<1>*</1>"
+msgstr ""
+
+#: apps/base/templates/home.scm:200
+#, fuzzy
+#| msgctxt "button"
+#| msgid "ALL PACKAGES"
+msgctxt "button"
+msgid "EXPLORE PACKAGES"
+msgstr "УСІ ПАКУНКИ"
+
+#: apps/base/templates/home.scm:213
+msgid "One Language for Everything"
+msgstr ""
+
+#: apps/base/templates/home.scm:214
+#, fuzzy
+#| msgid ""
+#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
+#| "level embedded domain-specific languages (EDSLs) to <3>define "
+#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
+#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
+#| "html</4.2></4>."
+msgid ""
+"Use Guile Scheme APIs, including high-level embedded domain-specific "
+"languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
 "<1>Програмованість.</1> Guix надає <2>Guile Scheme</2> API для <3>створення "
 "пакунків<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> і <4>налаштування "
@@ -120,132 +219,125 @@ msgstr ""
 "високорівневою мовою загального призначення; використовується підхід EDSL — "
 "вбудованої предметно-орієнтованої мови програмування."
 
-#: apps/base/templates/home.scm:106
+#: apps/base/templates/home.scm:218
 msgctxt "button"
-msgid "DOWNLOAD"
-msgstr "ЗАВАНТАЖИТИ"
-
-#: apps/base/templates/home.scm:111
-msgctxt "button"
-msgid "CONTRIBUTE"
-msgstr "ДОЛУЧИТИСЯ"
-
-#: apps/base/templates/home.scm:118
-msgid "Discover Guix"
-msgstr "Відкрийте для себе Guix"
-
-#: apps/base/templates/home.scm:120
-msgid ""
-"Guix comes with thousands of packages which include applications, system "
-"tools, documentation, fonts, and other digital goods readily available for "
-"installing with the <1>GNU Guix</1> package manager."
+msgid "CHECK THE API"
 msgstr ""
-"Guix робить доступними тисячі пакунків: програм, системних інструментів, "
-"документації, шрифтів та інших цифрових праць — які легко встановити за "
-"допомогою менеджера пакунків <1>GNU Guix</1>."
 
-#: apps/base/templates/home.scm:136
+#. TRANSLATORS: Programming Interface is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:221
+#, fuzzy
+#| msgid "<1>en</1>Binary-Installation.html"
+msgid "<1>en</1>Programming-Interface.html"
+msgstr "<1>en</1>Binary-Installation.html"
+
+#: apps/base/templates/home.scm:227
 msgctxt "button"
-msgid "ALL PACKAGES"
-msgstr "УСІ ПАКУНКИ"
+msgid "WHAT'S GUILE"
+msgstr ""
 
-#: apps/base/templates/home.scm:142
-msgid "Instructional videos"
-msgstr "Відеоінструкції"
+#: apps/base/templates/home.scm:244
+msgid "All of It, Free Software"
+msgstr ""
 
-#: apps/base/templates/home.scm:155
-msgctxt "button"
-msgid "ALL VIDEOS"
-msgstr "УСІ ВІДЕО"
+#: apps/base/templates/home.scm:245
+msgid ""
+"Guix is a GNU Project—which respects the freedom of computer users. You are "
+"free to use, study, modify, and share Guix and all the packages it provides."
+msgstr ""
 
-#: apps/base/templates/home.scm:162
-msgid "GNU Guix in your field"
+#: apps/base/templates/home.scm:261
+msgid "GNU Guix in Your Field"
 msgstr "GNU Guix у вашій галузі"
 
-#: apps/base/templates/home.scm:164
-msgid ""
-"Read some stories about how people are using GNU Guix in\n"
-"their daily lives."
-msgstr ""
-"Прочитайте кілька історій, як люди застосовують GNU Guix у повсякденному "
-"житті."
-
-#: apps/base/templates/home.scm:175
+#: apps/base/templates/home.scm:268
 msgctxt "button"
 msgid "SOFTWARE DEVELOPMENT"
 msgstr "РОЗРОБКА ПРОГРАМ"
 
-#: apps/base/templates/home.scm:180
+#: apps/base/templates/home.scm:273
 msgctxt "button"
 msgid "BIOINFORMATICS"
 msgstr "БІОІНФОРМАТИКА"
 
-#: apps/base/templates/home.scm:185
+#: apps/base/templates/home.scm:278
 msgctxt "button"
 msgid "HIGH PERFORMANCE COMPUTING"
 msgstr "ШВИДКІСНІ ОБЧИСЛЕННЯ"
 
-#: apps/base/templates/home.scm:190
+#: apps/base/templates/home.scm:283
 msgctxt "button"
 msgid "RESEARCH"
 msgstr "ДОСЛІДЖЕННЯ"
 
-#: apps/base/templates/home.scm:195
+#: apps/base/templates/home.scm:288
 msgctxt "button"
 msgid "ALL FIELDS..."
 msgstr "УСІ ГАЛУЗІ…"
 
-#: apps/base/templates/home.scm:202
-msgid "GNU Guix in other GNU/Linux distros"
-msgstr "GNU Guix на інших дистрибутивах GNU/Linux"
+#: apps/base/templates/home.scm:300
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Guix"
+msgid "Get Guix"
+msgstr "Guix"
 
-#: apps/base/templates/home.scm:213
+#: apps/base/templates/home.scm:301
 msgid ""
-"Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://audio-"
-"video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 minute, 30 "
-"seconds)."
+"You can use Guix on top of any GNU/Linux distribution of your preference. It "
+"won't clash with your distro's package manager."
 msgstr ""
-"Відео: <1>Демонстрація Guix на іншому дистрибутиві GNU/Linux<1.1/>https"
-"://audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 "
-"хвилина 30 секунд)."
 
-#: apps/base/templates/home.scm:224
+#: apps/base/templates/home.scm:322
+#, fuzzy
+#| msgctxt "download page title"
+#| msgid "GNU Guix System on Linux"
+msgid "Get the Guix System"
+msgstr "Система GNU Guix на Linux"
+
+#: apps/base/templates/home.scm:323
 msgid ""
-"If you don't use GNU Guix as a standalone GNU/Linux distribution, you still "
-"can use it as a package manager on top of any GNU/Linux distribution. This "
-"way, you can benefit from all its conveniences."
+"A complete GNU operating system harnessing all the capabilities of the Guix "
+"software. Spawned by Guix itself."
 msgstr ""
-"GNU Guix можливо використовувати як окремий дистрибутив GNU/Linux або як "
-"менеджер пакунків над іншим дистрибутивом GNU/Linux. В обох випадках вам "
-"доступні всі його зручності."
 
-#: apps/base/templates/home.scm:229
-msgid ""
-"Guix won't interfere with the package manager that comes with your "
-"distribution. They can live together."
-msgstr ""
-"Guix не заважатиме менеджеру пакунків вашого дистрибутива. Вони можуть "
-"співіснувати."
-
-#: apps/base/templates/home.scm:236
+#: apps/base/templates/home.scm:326
 msgctxt "button"
-msgid "TRY IT OUT!"
-msgstr "СПРОБУЙТЕ!"
+msgid "OVERVIEW"
+msgstr ""
 
-#: apps/base/templates/home.scm:243 apps/blog/templates/post-list.scm:50
+#. TRANSLATORS: System installation is a section name in the
+#. English (en) manual.
+#. TRANSLATORS: System Installation is a section name in the
+#. English (en) manual.
+#: apps/base/templates/home.scm:329 apps/download/data.scm:31
+msgid "<1>en</1>System-Installation.html"
+msgstr "<1>en</1>System-Installation.html"
+
+#: apps/base/templates/home.scm:351
+msgid "Instructional Videos"
+msgstr "Відеоінструкції"
+
+#: apps/base/templates/home.scm:364
+msgctxt "button"
+msgid "ALL VIDEOS"
+msgstr "УСІ ВІДЕО"
+
+#: apps/base/templates/home.scm:372 apps/blog/templates/post-list.scm:50
 msgid "Blog"
 msgstr "Блог"
 
-#: apps/base/templates/home.scm:250
+#: apps/base/templates/home.scm:379
 msgctxt "button"
 msgid "ALL POSTS"
 msgstr "УСІ ДОПИСИ"
 
-#: apps/base/templates/home.scm:256 apps/base/templates/contact.scm:36
+#: apps/base/templates/home.scm:387 apps/base/templates/contact.scm:36
 msgid "Contact"
 msgstr "Зв'язок"
 
-#: apps/base/templates/home.scm:263
+#: apps/base/templates/home.scm:394
 msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "ВСІ ЗАСОБИ ЗВ'ЯЗКУ"
@@ -274,8 +366,8 @@ msgid ""
 "Made with <1>♥</1> by humans and powered by <2>GNU Guile</2>.  <3>Source "
 "code</3> under the <4>GNU AGPL</4>."
 msgstr ""
-"Зроблено людьми з <1>♥</1> на основі <2>GNU Guile</2>. Ліцензія <3>сирців</"
-"3> — <4>GNU AGPL</4>."
+"Зроблено людьми з <1>♥</1> на основі <2>GNU Guile</2>. Ліцензія "
+"<3>сирців</3> — <4>GNU AGPL</4>."
 
 #: apps/base/templates/components.scm:51
 msgid "Your location:"
@@ -494,10 +586,10 @@ msgid ""
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
 "Guix System — це дистрибутив <1>операційної системи GNU</1>. Він "
-"використовує ядро <2>Linux-libre</2>, також у розробці підтримка <3>Hurd</"
-"3>. Як дистрибутив GNU, він зобов'язується поважати й розширювати свободу "
-"користувач_ок, а також дотримується <5>Рекомендацій GNU для дистрибутивів "
-"вільних систем</5>."
+"використовує ядро <2>Linux-libre</2>, також у розробці підтримка "
+"<3>Hurd</3>. Як дистрибутив GNU, він зобов'язується поважати й розширювати "
+"свободу користувач_ок, а також дотримується <5>Рекомендацій GNU для "
+"дистрибутивів вільних систем</5>."
 
 #. TRANSLATORS: Features and Defining Packages are section names
 #. in the English (en) manual.
@@ -513,14 +605,14 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix забезпечує <1>найсучасніші можливості керування пакунками<1.1>en</1."
-"1><1.2>Features.html</1.2></1>, зокрема транзакційні оновлення й відкоти, "
-"середовища для відтворюваних збірок — і керування пакунками окремо для "
-"кожно_ї користувач_ки без адміністраційних прав. Він використовує "
-"низькорівневі механізми системи керування пакунками <2>Nix</2>, але його "
-"<3>означення пакунків<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> — це "
-"рідні модулі <4>Guile</4>, що розширюють мову <5>Scheme</5>, завдяки чому їх "
-"приємно програмувати."
+"GNU Guix забезпечує <1>найсучасніші можливості керування "
+"пакунками<1.1>en</1.1><1.2>Features.html</1.2></1>, зокрема транзакційні "
+"оновлення й відкоти, середовища для відтворюваних збірок — і керування "
+"пакунками окремо для кожно_ї користувач_ки без адміністраційних прав. Він "
+"використовує низькорівневі механізми системи керування пакунками <2>Nix</2>, "
+"але його <3>означення пакунків<3.1>en</3.1><3.2>Defining-Packages."
+"html</3.2></3> — це рідні модулі <4>Guile</4>, що розширюють мову "
+"<5>Scheme</5>, завдяки чому їх приємно програмувати."
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -539,8 +631,8 @@ msgstr ""
 "системи<1.1>en</1.1><1.2>Using-the-Configuration-System.html</1.2></1> "
 "відтворювано, без опори на змінний стан. Ви можете програмувати на Scheme "
 "усю систему: від <2>початкового RAM-диску<2.1>en</2.1><2.2>Initial-RAM-Disk."
-"html</2.2></2> до <3>системи запуску</3> й <4>системних служб<4.1>en</4.1><4."
-"2>Defining-Services.html</4.2></4>."
+"html</2.2></2> до <3>системи запуску</3> й <4>системних "
+"служб<4.1>en</4.1><4.2>Defining-Services.html</4.2></4>."
 
 #: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
@@ -584,8 +676,8 @@ msgid ""
 "Join the <1/> channel on the Libera Chat IRC network to\n"
 "chat with the community about GNU Guix or to get help in real-time."
 msgstr ""
-"Приєднуйтесь до каналу <1/> в IRC-мережі Libera Chat, щоб обговорити GNU "
-"Guix зі спільнотою чи отримати допомогу наживо."
+"Приєднуйтесь до каналу <1/> в IRC-мережі Libera Chat, щоб обговорити "
+"GNU Guix зі спільнотою чи отримати допомогу наживо."
 
 #: apps/base/data.scm:34
 msgid "Info Mailing List"
@@ -886,8 +978,8 @@ msgid ""
 "            to the <1/> channel on irc.libera.chat. There\n"
 "            you can get help about anything related to GNU Guix."
 msgstr ""
-"Щоб отримати підтримку спільноти наживо, з'єднайтеся з каналом <1/> на "
-"irc.libera.chat. Там вам можуть допомогти з будь-чим, що стосується GNU Guix."
+"Щоб отримати підтримку спільноти наживо, з'єднайтеся з каналом <1/> на irc."
+"libera.chat. Там вам можуть допомогти з будь-чим, що стосується GNU Guix."
 
 #: apps/base/templates/help.scm:166
 msgid ""
@@ -1136,8 +1228,8 @@ msgid ""
 "as the main programming and extension language for the\n"
 "            components of the system. "
 msgstr ""
-"Сирці — в <1>головному Git-репозиторії</1>. Ми використовуємо <2>GNU Guile</"
-"2> як основну мову програмування й розширення складників системи. "
+"Сирці — в <1>головному Git-репозиторії</1>. Ми використовуємо <2>GNU "
+"Guile</2> як основну мову програмування й розширення складників системи. "
 
 #. TRANSLATORS: Contributing is a section name in the English
 #. (en) manual.
@@ -1333,14 +1425,15 @@ msgid "Releases"
 msgstr "Випуски"
 
 #: apps/base/templates/cuirass.scm:74 apps/base/templates/cuirass.scm:84
+#: apps/base/templates/cuirass.scm:94
 msgid "GPG signature"
 msgstr "GPG-підпис"
 
-#: apps/base/templates/cuirass.scm:85
+#: apps/base/templates/cuirass.scm:95
 msgid "Project repository"
 msgstr "Репозиторій проєкту"
 
-#: apps/base/templates/cuirass.scm:86
+#: apps/base/templates/cuirass.scm:96
 msgid ""
 "Cuirass source code is hosted at <1>https://git.sv.gnu.org/git/guix/guix-"
 "cuirass.git</1>."
@@ -1394,9 +1487,9 @@ msgid ""
 "          FSF-hosted page:"
 msgstr ""
 "У 2015 році ми <1>провели кампанію зі збору коштів</1> на посилення нашої "
-"ферми збірки за <2>підтримки Фонду вільного програмного забезпечення (FSF)</"
-"2>. Фінансова підтримка дає змогу проєкту Guix продовжувати роботу. Ви "
-"можете допомогти, зробивши пожертву на цій сторінці, яку розміщує FSF:"
+"ферми збірки за <2>підтримки Фонду вільного програмного забезпечення "
+"(FSF)</2>. Фінансова підтримка дає змогу проєкту Guix продовжувати роботу. "
+"Ви можете допомогти, зробивши пожертву на цій сторінці, яку розміщує FSF:"
 
 #: apps/base/templates/donate.scm:63
 msgctxt "button"
@@ -1495,8 +1588,8 @@ msgid ""
 "<1>fosshost1.guix.gnu.org, fosshost2.guix.gnu.org</1><2>x86_64-linux, i686-"
 "linux</2><3>Fosshost</3>"
 msgstr ""
-"<1>fosshost1.guix.gnu.org, fosshost2.guix.gnu.org</1><2>x86_64-linux, "
-"i686-linux</2><3>Fosshost</3>"
+"<1>fosshost1.guix.gnu.org, fosshost2.guix.gnu.org</1><2>x86_64-linux, i686-"
+"linux</2><3>Fosshost</3>"
 
 #: apps/base/templates/donate.scm:164
 msgid ""
@@ -1511,16 +1604,16 @@ msgid ""
 "<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang "
 "(hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
 msgstr ""
-"<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang (обладнання)</"
-"3.1><3.2>Mark H Weaver (хостинг)</3.2></3>"
+"<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang "
+"(обладнання)</3.1><3.2>Mark H Weaver (хостинг)</3.2></3>"
 
 #: apps/base/templates/donate.scm:184
 msgid ""
 "<1>hydra-slave2</1><2>armhf-linux</2><3><3.1><3.1.1>Harmon "
 "Instruments</3.1.1> (hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
 msgstr ""
-"<1>hydra-slave2</1><2>armhf-linux</2><3><3.1><3.1.1>Harmon Instruments</"
-"3.1.1> (обладнання)</3.1><3.2>Mark H Weaver (хостинг)</3.2></3>"
+"<1>hydra-slave2</1><2>armhf-linux</2><3><3.1><3.1.1>Harmon "
+"Instruments</3.1.1> (обладнання)</3.1><3.2>Mark H Weaver (хостинг)</3.2></3>"
 
 #: apps/base/templates/donate.scm:197
 msgid ""
@@ -1546,9 +1639,9 @@ msgid ""
 "<3>Technische Universität München</3>."
 msgstr ""
 "Хочемо також подякувати іншим організаціям та особам, що колись допомагали "
-"Guix обладнанням і хостингом: <1>Фонду вільного програмного забезпечення</"
-"1>, GNU España, <2>FSF France</2> і гуртку вільних безпечних мережних систем "
-"у <3>Мюнхенському технічному університеті</3>."
+"Guix обладнанням і хостингом: <1>Фонду вільного програмного "
+"забезпечення</1>, GNU España, <2>FSF France</2> і гуртку вільних безпечних "
+"мережних систем у <3>Мюнхенському технічному університеті</3>."
 
 #: apps/base/templates/graphics.scm:16
 msgctxt "webpage title"
@@ -1581,8 +1674,8 @@ msgid ""
 "For questions regarding the graphics listed in this page,\n"
 "          please contact <1>help-guix@gnu.org</1>."
 msgstr ""
-"З питань щодо графіки, переліченої на цій сторінці, можете написати на <1"
-">help-guix@gnu.org</1>."
+"З питань щодо графіки, переліченої на цій сторінці, можете написати на "
+"<1>help-guix@gnu.org</1>."
 
 #: apps/base/templates/graphics.scm:44
 msgid "GNU Guix logotype"
@@ -1617,10 +1710,10 @@ msgid ""
 "GNU in 2016."
 msgstr ""
 "Файли сирців (SVG) цих логотипів, їхні варіанти й інші художні твори, "
-"використані в різних складниках проєкту GNU Guix, доступні в репозиторії <1"
-">guix-artwork</1>, зокрема попередній логотип GNU Guix, який розробив Nikita "
-"Karetnikov у 2013 році й на зміну якому <2>прийшов</2> золотий GNU в 2016 "
-"році."
+"використані в різних складниках проєкту GNU Guix, доступні в репозиторії "
+"<1>guix-artwork</1>, зокрема попередній логотип GNU Guix, який розробив "
+"Nikita Karetnikov у 2013 році й на зміну якому <2>прийшов</2> золотий GNU в "
+"2016 році."
 
 #: apps/base/templates/irc.scm:17 apps/base/templates/irc.scm:28
 msgctxt "webpage title"
@@ -1653,8 +1746,8 @@ msgid ""
 msgstr ""
 "Поговоріть зі спільнотою GNU Guix чи отримайте допомогу наживо. Долучіться "
 "до нас за допомогою <1>IRC-клієнта в своєму вебпереглядачі</1> — або "
-"використайте один із багатьох <2>інших клієнтів</2>, щоб долучитись каналу <"
-"3/> в IRC-мережі <4>Libera Chat.</4>"
+"використайте один із багатьох <2>інших клієнтів</2>, щоб долучитись каналу "
+"<3/> в IRC-мережі <4>Libera Chat.</4>"
 
 #: apps/base/templates/irc.scm:49
 msgid ""
@@ -1731,23 +1824,15 @@ msgstr ""
 "шифруванням, будь ласка, надішліть його комусь із цих розробни_ць Guix, "
 "використавши відповідний OpenPGP-ключ:"
 
-#: apps/base/templates/security.scm:66
+#: apps/base/templates/security.scm:70
 msgid "Release signatures"
 msgstr "Підписи випусків"
 
-#: apps/base/templates/security.scm:67
+#: apps/base/templates/security.scm:71
 msgid "Releases of Guix are signed using one of the following OpenPGP keys:"
 msgstr "Кожен випуск Guix підписано одним із наступних OpenPGP-ключів:"
 
-#: apps/base/templates/security.scm:70
-msgid "Maxim Cournoyer (from version 1.3.0)"
-msgstr "Maxim Cournoyer (версія 1.3.0 та новіше)"
-
-#: apps/base/templates/security.scm:72
-msgid "Ludovic Courtès (until version 1.2.0)"
-msgstr "Ludovic Courtès (до версії 1.2.0)"
-
-#: apps/base/templates/security.scm:73
+#: apps/base/templates/security.scm:77
 msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
@@ -1755,11 +1840,11 @@ msgstr ""
 "<1>Звіряйте<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "завантаження, перш ніж розпаковувати чи запускати їх."
 
-#: apps/base/templates/security.scm:81
+#: apps/base/templates/security.scm:85
 msgid "Security updates"
 msgstr "Оновлення безпеки"
 
-#: apps/base/templates/security.scm:82
+#: apps/base/templates/security.scm:86
 msgid ""
 "When security vulnerabilities are found in Guix or the packages provided by "
 "Guix, we will provide <1>security updates<1.1>en</1.1><1.2>Security-Updates."
@@ -1775,7 +1860,7 @@ msgstr ""
 "Advisory</2> й у <3>розсилку <3.1>info-guix</3.1></3>; <4/> також може "
 "показати сповіщення."
 
-#: apps/base/templates/security.scm:97
+#: apps/base/templates/security.scm:101
 msgid ""
 "Guix uses a “rolling release” model.  All security bug-fixes are pushed "
 "directly to the master branch.  There is no “stable” branch that only "
@@ -1849,9 +1934,9 @@ msgid ""
 "Front-Cover Texts, and no Back-Cover Texts)."
 msgstr ""
 "Де не вказано іншого, блогові дописи на цьому сайті захищено авторським "
-"правом тих, хто їх написали, й оприлюднено на умовах ліцензій <1>CC-BY-SA 4."
-"0</1> та <2>GNU Free Documentation License</2> (версії 1.3 або новішої, без "
-"незмінних розділів, обкладинок і анотацій)."
+"правом тих, хто їх написали, й оприлюднено на умовах ліцензій <1>CC-BY-SA "
+"4.0</1> та <2>GNU Free Documentation License</2> (версії 1.3 або новішої, "
+"без незмінних розділів, обкладинок і анотацій)."
 
 #: apps/blog/templates/tag.scm:28
 msgid "Blog posts about <1/> on GNU Guix."
@@ -1869,12 +1954,6 @@ msgstr "Система GNU Guix <1/>"
 #: apps/download/data.scm:23
 msgid "USB/DVD ISO installer of the standalone Guix System."
 msgstr "ISO-інсталятор (для флешки чи DVD-диска) самостійної Guix System."
-
-#. TRANSLATORS: System installation is a section name in the
-#. English (en) manual.
-#: apps/download/data.scm:31
-msgid "<1>en</1>System-Installation.html"
-msgstr "<1>en</1>System-Installation.html"
 
 #: apps/download/data.scm:35
 msgctxt "download page title"
@@ -1977,11 +2056,11 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
-"Самостійну Guix System версії <1/> <2>можна встановити<2.1>en</2.1><2.2"
-">System-Installation.html</2.2></2> на комп'ютер i686, x86_64, ARMv7 чи "
-"AArch64. Вона використовує ядро <3>Linux-Libre</3> і систему запуску <4>GNU "
-"Shepherd</4>. Або можна встановити GNU Guix як додатковий менеджер пакунків "
-"над уже встановленою системою на основі Linux."
+"Самостійну Guix System версії <1/> <2>можна "
+"встановити<2.1>en</2.1><2.2>System-Installation.html</2.2></2> на комп'ютер "
+"i686, x86_64, ARMv7 чи AArch64. Вона використовує ядро <3>Linux-Libre</3> і "
+"систему запуску <4>GNU Shepherd</4>. Або можна встановити GNU Guix як "
+"додатковий менеджер пакунків над уже встановленою системою на основі Linux."
 
 #: apps/download/templates/download.scm:74
 msgid ""
@@ -2064,6 +2143,7 @@ msgstr ""
 "випробувані <4>образи випусків.</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
+#: apps/media/data.scm:113
 msgctxt "publication type"
 msgid "Conference paper"
 msgstr "Стаття конференції"
@@ -2088,76 +2168,87 @@ msgctxt "publication type"
 msgid "Book chapter"
 msgstr "Розділ книги"
 
-#: apps/media/data.scm:113
+#: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
 msgstr "Графічний вхід"
 
-#: apps/media/data.scm:117
+#: apps/media/data.scm:124
 msgid "Graphical log-in screen"
 msgstr "Графічний екран входу"
 
-#: apps/media/data.scm:120
+#: apps/media/data.scm:127
 msgctxt "screenshot title"
 msgid "GNOME"
 msgstr "GNOME"
 
-#: apps/media/data.scm:124
+#: apps/media/data.scm:131
 msgid "GNOME desktop environment"
 msgstr "Стільничне середовище GNOME"
 
-#: apps/media/data.scm:127
+#: apps/media/data.scm:134
+msgctxt "screenshot title"
+msgid "Plasma"
+msgstr ""
+
+#: apps/media/data.scm:138
+#, fuzzy
+#| msgid "Xfce desktop environment"
+msgid "Plasma desktop environment"
+msgstr "Стільничне середовище Xfce"
+
+#: apps/media/data.scm:141
 msgctxt "screenshot title"
 msgid "Xfce"
 msgstr "Xfce"
 
-#: apps/media/data.scm:131
+#: apps/media/data.scm:145
 msgid "Xfce desktop environment"
 msgstr "Стільничне середовище Xfce"
 
-#: apps/media/data.scm:134
+#: apps/media/data.scm:148
 msgctxt "screenshot title"
 msgid "Virtual machine"
 msgstr "Віртуальна машина"
 
-#: apps/media/data.scm:138
+#: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
 msgstr "Віртуальна машина, запущена командою «guix system vm»"
 
-#: apps/media/data.scm:141
+#: apps/media/data.scm:155
 msgctxt "screenshot title"
 msgid "Sway"
 msgstr "Sway"
 
-#: apps/media/data.scm:145
+#: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
 msgstr "Менеджер вікон Sway, що працює на wayland"
 
-#: apps/media/data.scm:148
+#: apps/media/data.scm:162
 msgctxt "screenshot title"
 msgid "Enlightenment"
 msgstr "Enlightenment"
 
-#: apps/media/data.scm:152
+#: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
 msgstr "Enlightenment, Inkscape і кириличний текст"
 
-#: apps/media/data.scm:158
+#: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
 msgstr "SeaGL: повсякденне застосування Guix"
 
-#: apps/media/data.scm:166
+#: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
 msgstr "Безпека системи збірки Bitcoin"
 
-#: apps/media/data.scm:173
+#: apps/media/data.scm:187
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
 msgstr "Адміністрування відтворюваних систем із GNU Guix"
 
-#: apps/media/data.scm:180
+#: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
 msgstr "Більше, ніж контейнери: відтворювані програмні середовища з GNU Guix"
@@ -2267,6 +2358,88 @@ msgstr ""
 "також способи його застосування в різних галузях. Ці відео походять із "
 "різних джерел: від самого проєкту, спільноти користувач_ок, незалежних "
 "дослідни_ць і організацій."
+
+#~ msgid ""
+#~ "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating "
+#~ "system</2> developed by the <3>GNU Project</3>—which respects the "
+#~ "<4>freedom of computer users</4>. "
+#~ msgstr ""
+#~ "<1>Визволення.</1> Guix — це розроблений <3>проєктом GNU</3> дистрибутив "
+#~ "<2>операційної системи GNU</2>, яка поважає <4>свободу користувач_ок "
+#~ "комп'ютерів</4>. "
+
+#~ msgid ""
+#~ "<1>Dependable.</1> Guix <2>supports<2.1>en</2.1><2.2>Package-Management."
+#~ "html</2.2></2> transactional upgrades and roll-backs, unprivileged "
+#~ "package management, <3>and more<3.1>en</3.1><3.2>Features."
+#~ "html</3.2></3>.  When used as a standalone distribution, Guix supports "
+#~ "<4>declarative system configuration<4.1>en</4.1><4.2>Using-the-"
+#~ "Configuration-System.html</4.2></4> for transparent and reproducible "
+#~ "operating systems."
+#~ msgstr ""
+#~ "<1>Надійність.</1> Guix <2>підтримує<2.1>en</2.1><2.2>Package-Management."
+#~ "html</2.2></2> транзакційні оновлення та відкоти, керування пакунками без "
+#~ "адміністраційних прав <3>тощо<3.1>en</3.1><3.2>Features.html</3.2></3>. "
+#~ "Guix можна використовувати як самостійний дистрибутив, щоб "
+#~ "<4>декларативно налаштовувати<4.1>en</4.1><4.2>Using-the-Configuration-"
+#~ "System.html</4.2></4> операційну систему — прозоро й відтворювано."
+
+#~ msgid "Discover Guix"
+#~ msgstr "Відкрийте для себе Guix"
+
+#~ msgid ""
+#~ "Guix comes with thousands of packages which include applications, system "
+#~ "tools, documentation, fonts, and other digital goods readily available "
+#~ "for installing with the <1>GNU Guix</1> package manager."
+#~ msgstr ""
+#~ "Guix робить доступними тисячі пакунків: програм, системних інструментів, "
+#~ "документації, шрифтів та інших цифрових праць — які легко встановити за "
+#~ "допомогою менеджера пакунків <1>GNU Guix</1>."
+
+#~ msgid ""
+#~ "Read some stories about how people are using GNU Guix in\n"
+#~ "their daily lives."
+#~ msgstr ""
+#~ "Прочитайте кілька історій, як люди застосовують GNU Guix у повсякденному "
+#~ "житті."
+
+#~ msgid "GNU Guix in other GNU/Linux distros"
+#~ msgstr "GNU Guix на інших дистрибутивах GNU/Linux"
+
+#~ msgid ""
+#~ "Video: <1>Demo of Guix in another GNU/Linux distribution<1.1/>https://"
+#~ "audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 "
+#~ "minute, 30 seconds)."
+#~ msgstr ""
+#~ "Відео: <1>Демонстрація Guix на іншому дистрибутиві GNU/Linux<1.1/>https://"
+#~ "audio-video.gnu.org/video/misc/2016-07__GNU_Guix_Demo_2.webm</1> (1 "
+#~ "хвилина 30 секунд)."
+
+#~ msgid ""
+#~ "If you don't use GNU Guix as a standalone GNU/Linux distribution, you "
+#~ "still can use it as a package manager on top of any GNU/Linux "
+#~ "distribution. This way, you can benefit from all its conveniences."
+#~ msgstr ""
+#~ "GNU Guix можливо використовувати як окремий дистрибутив GNU/Linux або як "
+#~ "менеджер пакунків над іншим дистрибутивом GNU/Linux. В обох випадках вам "
+#~ "доступні всі його зручності."
+
+#~ msgid ""
+#~ "Guix won't interfere with the package manager that comes with your "
+#~ "distribution. They can live together."
+#~ msgstr ""
+#~ "Guix не заважатиме менеджеру пакунків вашого дистрибутива. Вони можуть "
+#~ "співіснувати."
+
+#~ msgctxt "button"
+#~ msgid "TRY IT OUT!"
+#~ msgstr "СПРОБУЙТЕ!"
+
+#~ msgid "Maxim Cournoyer (from version 1.3.0)"
+#~ msgstr "Maxim Cournoyer (версія 1.3.0 та новіше)"
+
+#~ msgid "Ludovic Courtès (until version 1.2.0)"
+#~ msgstr "Ludovic Courtès (до версії 1.2.0)"
 
 #~ msgctxt "unique lingua code like en or zh-cn"
 #~ msgid "en"
