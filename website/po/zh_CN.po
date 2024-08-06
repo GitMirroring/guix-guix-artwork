@@ -12,15 +12,16 @@
 # yangyangdaji <1504305527@qq.com>, 2022.
 # Wen Wu Song <iyzsong@envs.net>, 2023.
 # 宋文武 <iyzsong@envs.net>, 2023.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
 # Yi Cao <cygauss@outlook.com>, 2023.
+# li han <naza993@outlook.com>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-08-02 00:36+0200\n"
-"PO-Revision-Date: 2024-08-01 23:28+0200\n"
-"Last-Translator: Yi Cao <cygauss@outlook.com>\n"
+"POT-Creation-Date: 2024-08-02 03:18Z\n"
+"PO-Revision-Date: 2024-08-04 01:23+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_CN/>\n"
 "Language: zh_CN\n"
@@ -28,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.18.1\n"
+"X-Generator: Weblate 5.6.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -2094,13 +2095,11 @@ msgstr "GNOME 桌面环境"
 #: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Plasma"
-msgstr ""
+msgstr "Plasma"
 
 #: apps/media/data.scm:138
-#, fuzzy
-#| msgid "Xfce desktop environment"
 msgid "Plasma desktop environment"
-msgstr "Xfce 桌面环境"
+msgstr "Plasma 桌面环境"
 
 #: apps/media/data.scm:141
 msgctxt "screenshot title"
@@ -2329,6 +2328,11 @@ msgstr ""
 #~ msgctxt "button"
 #~ msgid "TRY IT OUT!"
 #~ msgstr "不妨一试！"
+
+#, fuzzy
+#~| msgid "Ludovic Courtès, Ricardo Wurmus"
+#~ msgid "Ludovic Courtès"
+#~ msgstr "Ludovic Courtès、Ricardo Wurmus"
 
 #~ msgid "Maxim Cournoyer (from version 1.3.0)"
 #~ msgstr "Maxim Cournoyer（自 1.3.0 版本起）"

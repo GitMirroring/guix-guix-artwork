@@ -8,13 +8,14 @@
 # Nikolay Korotkiy <sikmir@disroot.org>, 2021.
 # Nikita Epifanov <nikgreens@protonmail.com>, 2022.
 # A D <drozdov@portalenergy.tech>, 2022.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
+# Aleksei Chepugov <a.chepugov@gmail.com>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-08-02 00:36+0200\n"
-"PO-Revision-Date: 2024-08-01 23:44+0200\n"
+"POT-Creation-Date: 2024-08-02 03:18Z\n"
+"PO-Revision-Date: 2024-08-06 15:22+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Russian <https://translate.fedoraproject.org/projects/guix/"
 "website/ru/>\n"
@@ -24,7 +25,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 5.6.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -130,7 +131,7 @@ msgstr ""
 #. English (en) manual.
 #: apps/base/templates/home.scm:105
 msgid "<1>en</1>Package-Management.html"
-msgstr ""
+msgstr "<1>ru</1>Upravlenie-paketami.html"
 
 #: apps/base/templates/home.scm:122
 msgid "Reproducible Outputs"
@@ -150,7 +151,7 @@ msgstr ""
 #. English (en) manual.
 #: apps/base/templates/home.scm:142
 msgid "Package<1>en</1><2>Defining-Packages.html</2>"
-msgstr ""
+msgstr "Паке́т<1>ru</1><2>Opisanie-paketov.html</2>"
 
 #. TRANSLATORS: Invoking guix shell is a section name in the
 #. English (en) manual.
@@ -224,7 +225,7 @@ msgstr ""
 #. English (en) manual.
 #: apps/base/templates/home.scm:221
 msgid "<1>en</1>Programming-Interface.html"
-msgstr ""
+msgstr "<1>ru</1>Programmnyi-interfeis.html"
 
 #: apps/base/templates/home.scm:227
 msgctxt "button"
@@ -1907,6 +1908,12 @@ msgid ""
 "<2>Security Advisory tag</2> and on the <3><3.1>info-guix</3.1> mailing "
 "list</3>; <4/> may also display the advisory."
 msgstr ""
+"При обнаружении уязвимостей безопасности в Guix или пакетах, предоставляемых "
+"Guix, мы предоставляем <1>обновления безопасности<1.1>ru</1.1><1.2>Security-"
+"Updates.html</1.2></1> быстро и с минимальными неудобствами для "
+"пользователей. При необходимости рекомендации по безопасности публикуются в "
+"блоге с тегом <2>Рекомендации по безопасности</2> и в списке рассылки "
+"<3><3.1>info-guix</3.1></3>; <4/> также могут быть показаны рекомендации."
 
 #: apps/base/templates/security.scm:101
 msgid ""
@@ -1914,6 +1921,9 @@ msgid ""
 "directly to the master branch.  There is no “stable” branch that only "
 "receives security fixes."
 msgstr ""
+"Guix использует модель «скользящего выпуска». Все исправления ошибок "
+"безопасности передаются непосредственно в главную ветку. Не существует "
+"«стабильной» ветки, которая получает только исправления безопасности."
 
 #: apps/blog/templates/components.scm:36 apps/blog/templates/post.scm:47
 msgctxt "SRFI-19 date->string format"
@@ -1927,24 +1937,25 @@ msgstr "…"
 
 #: apps/blog/templates/components.scm:51
 msgid "Blog menu: "
-msgstr ""
+msgstr "Меню блога: "
 
 #: apps/blog/templates/components.scm:56
 msgid "Get topic updates"
-msgstr ""
+msgstr "Получить обновления тем"
 
 #: apps/blog/templates/components.scm:57
 msgid "Get blog updates"
-msgstr ""
+msgstr "Получить обновления блога"
 
 #: apps/blog/templates/components.scm:69
+#, fuzzy
 msgctxt "button"
 msgid "Atom feed"
-msgstr ""
+msgstr "Подписка Atom"
 
 #: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
-msgstr ""
+msgstr "Публикации по темам"
 
 #: apps/blog/templates/feed.scm:32
 msgctxt "feed author name"
@@ -1973,6 +1984,7 @@ msgid "Related topics:"
 msgstr "Похожие темы:"
 
 #: apps/blog/templates/post.scm:67
+#, fuzzy
 msgid ""
 "Unless otherwise stated, blog posts on this site are\n"
 "copyrighted by their respective authors and published under the terms of\n"
@@ -1980,6 +1992,11 @@ msgid ""
 "License</2> (version 1.3 or later, with no Invariant Sections, no\n"
 "Front-Cover Texts, and no Back-Cover Texts)."
 msgstr ""
+"Если не указано иное, сообщения в блогах на этом сайте защищены авторскими "
+"правами соответствующих авторов и опубликованы на условиях\n"
+"лицензии <1>CC-BY-SA 4.0</1> и <2> свободной лицензией документации GNU</2> "
+"(версия 1.3 или более поздняя, без инвариантных разделов, без текстов на "
+"передней обложке и текстов на задней обложке)."
 
 #: apps/blog/templates/tag.scm:28
 #, fuzzy
@@ -1998,7 +2015,7 @@ msgstr "Система GNU Guix <1/>"
 
 #: apps/download/data.scm:23
 msgid "USB/DVD ISO installer of the standalone Guix System."
-msgstr ""
+msgstr "ISO-установщик автономной системы Guix для USB/DVD."
 
 #: apps/download/data.scm:35
 msgctxt "download page title"
@@ -2007,41 +2024,37 @@ msgstr "GNU Guix <1/> QEMU образ"
 
 #: apps/download/data.scm:38
 msgid "QCOW2 virtual machine (VM) image."
-msgstr ""
+msgstr "Образ виртуальной машины (VM) QCOW2."
 
 #. TRANSLATORS: Running Guix in a VM is a section name in the
 #. English (en) manual.
 #: apps/download/data.scm:45
 msgid "<1>en</1>Running-Guix-in-a-VM.html"
-msgstr ""
+msgstr "<1>ru</1>Zapusk-Guix-na-virtualxnoi-mashine.html"
 
 #: apps/download/data.scm:49
-#, fuzzy
-#| msgctxt "download page title"
-#| msgid "GNU Guix <1/> QEMU Image"
 msgctxt "download page title"
 msgid "GNU Guix <1/> Binary"
-msgstr "GNU Guix <1/> QEMU образ"
+msgstr "GNU Guix <1/> Бинарный образ"
 
 #: apps/download/data.scm:51 apps/download/templates/download-latest.scm:88
 msgid ""
 "Self-contained tarball providing binaries for Guix and its\n"
 "       dependencies, to be installed on top of your Linux-based system."
 msgstr ""
+"Автономный архив, содержащий двоичные файлы для Guix и его зависимостей, "
+"которые будут установлены поверх вашей системы на базе Linux."
 
 #. TRANSLATORS: Binary Installation is a section name in the
 #. English (en) manual.
 #: apps/download/data.scm:65
 msgid "<1>en</1>Binary-Installation.html"
-msgstr ""
+msgstr "<1>ru</1>Binarnaya-ustanovka.html"
 
 #: apps/download/data.scm:69
-#, fuzzy
-#| msgctxt "download page title"
-#| msgid "GNU Guix <1/> QEMU Image"
 msgctxt "download page title"
 msgid "GNU Guix <1/> Source"
-msgstr "GNU Guix <1/> QEMU образ"
+msgstr "GNU Guix <1/> Исходный код"
 
 #: apps/download/data.scm:70
 msgid "Source code distribution."
@@ -2470,6 +2483,11 @@ msgstr ""
 #~ msgctxt "button"
 #~ msgid "TRY IT OUT!"
 #~ msgstr "ПОПРОБУЙТЕ!"
+
+#, fuzzy
+#~| msgid "Ludovic Courtès, Ricardo Wurmus"
+#~ msgid "Ludovic Courtès"
+#~ msgstr "Ludovic Courtès, Ricardo Wurmus"
 
 #~ msgid "Maxim Cournoyer (from version 1.3.0)"
 #~ msgstr "Maxim Cournoyer (с версии 1.3.0)"
