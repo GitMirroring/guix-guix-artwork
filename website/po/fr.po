@@ -1,20 +1,21 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2021 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
-# Julien Lepiller <fedora-account@lepiller.eu>, 2021, 2022, 2023.
+# Julien Lepiller <fedora-account@lepiller.eu>, 2021, 2022, 2023, 2024.
 # Julien Lepiller <julien@lepiller.eu>, 2021.
 # Aurelien Coussat <acoussat@mail.fr>, 2022.
 # Rostislav Svoboda <Rostislav.Svoboda@gmail.com>, 2023.
 # Noe Lopez <noelopez@free.fr>, 2024.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2024.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2024.
+# Léopard Tache <leopard_tache@hotmail.com>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2024-08-02 03:18Z\n"
-"PO-Revision-Date: 2024-08-17 18:32+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"PO-Revision-Date: 2024-09-02 06:33+0000\n"
+"Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
 "Language-Team: French <https://translate.fedoraproject.org/projects/guix/"
 "website/fr/>\n"
 "Language: fr\n"
@@ -22,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 5.7.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -233,7 +234,7 @@ msgstr "<1>fr</1>Interface-de-programmation.html"
 #: apps/base/templates/home.scm:227
 msgctxt "button"
 msgid "WHAT'S GUILE"
-msgstr "QU’EST-CE QUE GUILE ?"
+msgstr "QU’EST-CE QUE GUILE"
 
 #: apps/base/templates/home.scm:244
 msgid "All of It, Free Software"
@@ -282,12 +283,12 @@ msgid "Get Guix"
 msgstr "Obtenir Guix"
 
 #: apps/base/templates/home.scm:301
-#, fuzzy
 msgid ""
 "You can use Guix on top of any GNU/Linux distribution of your preference. It "
 "won't clash with your distro's package manager."
 msgstr ""
-"Guix n'interférera pas avec le gestionnaire de paquets qui vient avec votre "
+"Vous pouvez utiliser Guix sur n'importe quelle distribution GNU/Linux de "
+"votre choix. Il n'interférera pas avec le gestionnaire de paquets de votre "
 "distribution."
 
 #: apps/base/templates/home.scm:322
