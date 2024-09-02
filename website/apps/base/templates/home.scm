@@ -248,7 +248,7 @@ computer users. You are free to use, study, modify, and share Guix and \
 all the packages it provides."))
         ,(button-big
           #:label (C_ "button" "LEARN MORE")
-          #:url (gnu-url "philosophy/free-sw.en.html")))
+          #:url (gnu-url (G_ "philosophy/free-sw.en.html"))))
 
        (img
         (@ (src ,(guix-url "static/base/img/people-focused.svg"))
