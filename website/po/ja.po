@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220109\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-08-02 03:18Z\n"
-"PO-Revision-Date: 2024-08-06 15:22+0000\n"
+"POT-Creation-Date: 2024-09-03 03:18Z\n"
+"PO-Revision-Date: 2024-09-04 11:59+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Japanese <https://translate.fedoraproject.org/projects/guix/"
 "website/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 5.7.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -85,13 +85,13 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
-"GNU Guix はGNU/Linuxシステムのための<1>パッケージマネージャ<1.1>en</1.1><1.2"
-">Package-Management.html</1.2></1> です。汎用的な計算環境か特殊な計算環境かに"
-"かかわらず、各ユーザが自身の計算環境を<2>より制御</2>できるようデザインされて"
-"います。また計算環境の<3>長期的な再現<3.1>en</3.1><3.2>Invoking-guix-"
-"time_002dmachine.html</3.2></3> "
-"や、単一もしくは複数のデバイスへの<4>デプロイ<4.1>en</4.1><4.2>Invoking-guix-"
-"deploy.html</4.2></4> が簡単にできるようにデザインされています。"
+"GNU Guix はGNU/Linuxシステムのための<1>パッケージマネージャ"
+"<1.1>en</1.1><1.2>Package-Management.html</1.2></1> です。汎用的な計算環境か"
+"特殊な計算環境かにかかわらず、各ユーザが自身の計算環境を<2>より制御</2>できる"
+"ようデザインされています。また計算環境の<3>長期的な再現"
+"<3.1>en</3.1><3.2>Invoking-guix-time_002dmachine.html</3.2></3> や、単一もし"
+"くは複数のデバイスへの<4>デプロイ<4.1>en</4.1><4.2>Invoking-guix-deploy."
+"html</4.2></4> が簡単にできるようにデザインされています。"
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
@@ -123,7 +123,8 @@ msgstr "各ユーザが自分の環境を制御可能"
 msgid ""
 "Users on the same machine can manage their own packages independently from "
 "each other, without superuser privileges."
-msgstr "スーパユーザ権限なしで、同じマシン上の各ユーザが自身のパッケージを互いに独立"
+msgstr ""
+"スーパユーザ権限なしで、同じマシン上の各ユーザが自身のパッケージを互いに独立"
 "して管理できます。"
 
 #: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
@@ -153,8 +154,8 @@ msgstr ""
 "Guixはデスクトップ環境、アプリケーション、システムツール、プログラミング言語"
 "とそのデータ、その他のデジタル成果物など、<1>数千</1>ものパッケージを提供しま"
 "す。これらのパッケージは<2>再現性のある<2.1/>https://en.wikipedia.org/wiki/"
-"Reproducible_builds</2> "
-"シェル環境、コンテナ、そしてシステムを構成するブロックの役割を果たします。"
+"Reproducible_builds</2> シェル環境、コンテナ、そしてシステムを構成するブロッ"
+"クの役割を果たします。"
 
 #. TRANSLATORS: Defining Packages is a section name in the
 #. English (en) manual.
@@ -242,6 +243,10 @@ msgstr ""
 "由を尊重します。GuixとGuixが提供する全てのパッケージは、自由に利用、学習、改"
 "変、共有することができます。"
 
+#: apps/base/templates/home.scm:250
+msgid "philosophy/free-sw.en.html"
+msgstr "philosophy/free-sw.ja.html"
+
 #: apps/base/templates/home.scm:261
 msgid "GNU Guix in Your Field"
 msgstr "用途別 GNU Guix"
@@ -279,7 +284,8 @@ msgstr "Guixを手に入れる"
 msgid ""
 "You can use Guix on top of any GNU/Linux distribution of your preference. It "
 "won't clash with your distro's package manager."
-msgstr "お好みのGNU/LinuxディストリビューションでGuixを利用することが可能です。ディス"
+msgstr ""
+"お好みのGNU/LinuxディストリビューションでGuixを利用することが可能です。ディス"
 "トロのパッケージマネージャを壊すことはありません。"
 
 #: apps/base/templates/home.scm:322
@@ -290,7 +296,8 @@ msgstr "Guix Systemを手に入れる"
 msgid ""
 "A complete GNU operating system harnessing all the capabilities of the Guix "
 "software. Spawned by Guix itself."
-msgstr "Guixの機能を全て活かした完全なGNUオペレーティングシステムです。Guix自身によっ"
+msgstr ""
+"Guixの機能を全て活かした完全なGNUオペレーティングシステムです。Guix自身によっ"
 "て生成されます。"
 
 #: apps/base/templates/home.scm:326

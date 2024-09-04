@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the guix-website package.
 # Nicolas Bruche <nbruche@riseup.net>, 2021.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2021, 2022.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-08-02 00:36+0200\n"
-"PO-Revision-Date: 2024-08-01 21:56+0200\n"
+"POT-Creation-Date: 2024-09-03 03:18Z\n"
+"PO-Revision-Date: 2024-09-04 11:59+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Esperanto <https://translate.fedoraproject.org/projects/guix/"
 "website/eo/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.15.2\n"
+"X-Generator: Weblate 5.7.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -245,6 +245,10 @@ msgid ""
 "Guix is a GNU Project—which respects the freedom of computer users. You are "
 "free to use, study, modify, and share Guix and all the packages it provides."
 msgstr ""
+
+#: apps/base/templates/home.scm:250
+msgid "philosophy/free-sw.en.html"
+msgstr "philosophy/free-sw.eo.html"
 
 #: apps/base/templates/home.scm:261
 msgid "GNU Guix in Your Field"
@@ -2482,6 +2486,11 @@ msgstr ""
 #~ msgctxt "button"
 #~ msgid "TRY IT OUT!"
 #~ msgstr "PROVU ĜIN!"
+
+#, fuzzy
+#~| msgid "Ludovic Courtès, Ricardo Wurmus"
+#~ msgid "Ludovic Courtès"
+#~ msgstr "Ludovic Courtès, Ricardo Wurmus"
 
 #~ msgid "Maxim Cournoyer (from version 1.3.0)"
 #~ msgstr "Maxim Cournoyer (ekde versio 1.3.0)"

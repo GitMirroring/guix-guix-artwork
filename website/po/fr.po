@@ -13,9 +13,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-08-02 03:18Z\n"
-"PO-Revision-Date: 2024-09-02 06:33+0000\n"
-"Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
+"POT-Creation-Date: 2024-09-03 03:18Z\n"
+"PO-Revision-Date: 2024-09-04 11:59+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: French <https://translate.fedoraproject.org/projects/guix/"
 "website/fr/>\n"
 "Language: fr\n"
@@ -248,6 +248,10 @@ msgstr ""
 "Guix est un projet GNU — qui respecte les libertés des utilisateurs. Vous "
 "êtes libre d’utiliser, étudier, modifier et partager Guix ainsi que tous les "
 "paquets fournis."
+
+#: apps/base/templates/home.scm:250
+msgid "philosophy/free-sw.en.html"
+msgstr "philosophy/free-sw.fr.html"
 
 #: apps/base/templates/home.scm:261
 msgid "GNU Guix in Your Field"

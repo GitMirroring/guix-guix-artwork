@@ -2,14 +2,14 @@
 # Copyright (C) 2021 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
 # Marek Felšöci <marek@felsoci.sk>, 2021, 2022, 2023, 2024.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2022, 2023.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2022, 2023, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-08-02 00:36+0200\n"
-"PO-Revision-Date: 2024-08-01 23:45+0200\n"
-"Last-Translator: Marek Felšöci <marek@felsoci.sk>\n"
+"POT-Creation-Date: 2024-09-03 03:18Z\n"
+"PO-Revision-Date: 2024-09-04 11:59+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/guix/"
 "website/sk/>\n"
 "Language: sk\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.5.5\n"
+"X-Generator: Weblate 5.7.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -241,6 +241,10 @@ msgid ""
 "Guix is a GNU Project—which respects the freedom of computer users. You are "
 "free to use, study, modify, and share Guix and all the packages it provides."
 msgstr ""
+
+#: apps/base/templates/home.scm:250
+msgid "philosophy/free-sw.en.html"
+msgstr "philosophy/free-sw.sk.html"
 
 #: apps/base/templates/home.scm:261
 msgid "GNU Guix in Your Field"
