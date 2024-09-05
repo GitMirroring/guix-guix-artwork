@@ -443,7 +443,7 @@ manual.
          (C_ "website menu"
              (menu-item #:label "Cookbook"
                         #:active-item active-item
-                        #:url (guix-url "cookbook/")))
+                        #:url (guix-url "cookbook/" #:append-locale #t)))
          (C_ "website menu"
              (menu-item #:label "GNU Manuals"
                         #:active-item active-item
