@@ -114,7 +114,8 @@
   (string-append "https://git.savannah.gnu.org/cgit/guix.git/tree/" subpath))
 
 
-(define* (guix-url #:optional (subpath "") #:key (localize #t))
+(define* (guix-url #:optional (subpath "") #:key (localize #t)
+                   (append-locale #f))
   "Append SUBPATH to GNU Guix root URL path (see guix-root-url-path).
 
    SUBPATH (string)
@@ -125,10 +126,16 @@
      Whether to prepend the result of 'localized-root-path' to the URL path.
 
    RETURN VALUE (string)
-     A URL path. For example: /software/guix/packages/icecat-XYZ/."
+     A URL path. For example: /software/guix/packages/icecat-XYZ/.
+
+   APPEND LOCALE (boolean)
+     If true, append the locale rather than prepending."
   (string-append (guix-root-url-path)
-                 (if localize (localized-root-path subpath) "")
-                 subpath))
+                 (if (and localize (not append-locale))
+                     (localized-root-path subpath) "")
+                 subpath
+                 (if (and localize append-locale)
+                     (localized-root-path subpath) "")))
 
 
 (define* (manual-url #:optional (subpath "")

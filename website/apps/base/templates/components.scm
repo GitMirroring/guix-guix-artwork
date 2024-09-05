@@ -427,11 +427,11 @@ manual.
                                 (string-append "GNU Guix Manual "
                                                (latest-guix-version) ""))
                     #:active-item active-item
-                    #:url (guix-url "manual/"))
+                    #:url (guix-url "manual/" #:append-locale #t))
          (C_ "website menu"
              (menu-item #:label "GNU Guix Manual (latest)"
                         #:active-item active-item
-                        #:url (guix-url "manual/devel/")))
+                        #:url (guix-url "manual/devel/" #:append-locale #t)))
          (C_ "website menu"
              (menu-item #:label "Guix Reference Card"
                         #:active-item active-item
