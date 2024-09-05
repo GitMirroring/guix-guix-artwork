@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: guix-website 20201117\n"
+"Project-Id-Version: guix-website 20240905\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-08-02 00:36+0200\n"
+"POT-Creation-Date: 2024-09-05 21:41+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -212,6 +212,11 @@ msgstr ""
 msgid "Guix is a GNU Project—which respects the freedom of computer users. You are free to use, study, modify, and share Guix and all the packages it provides."
 msgstr ""
 
+#: apps/base/templates/home.scm:250
+#, xml-text
+msgid "philosophy/free-sw.en.html"
+msgstr ""
+
 #: apps/base/templates/home.scm:261
 #, xml-text
 msgid "GNU Guix in Your Field"
@@ -315,7 +320,7 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr ""
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:474 apps/base/templates/components.scm:477 apps/base/templates/about.scm:27 apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26 apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24 apps/base/templates/security.scm:31
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:483 apps/base/templates/components.scm:486 apps/base/templates/about.scm:27 apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26 apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24 apps/base/templates/security.scm:31
 #, xml-text
 msgctxt "website menu"
 msgid "About"
@@ -400,125 +405,149 @@ msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr ""
 
+#. TRANSLATORS: This is the stable manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
 #: apps/base/templates/components.scm:429
+#, xml-text
+msgid "manual/en/"
+msgstr ""
+
+#: apps/base/templates/components.scm:430
 #, xml-text
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr ""
 
-#: apps/base/templates/components.scm:432
+#. TRANSLATORS: This is the latest manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
+#: apps/base/templates/components.scm:435
 #, xml-text
-msgctxt "website menu"
-msgid "Guix Reference Card"
-msgstr ""
-
-#: apps/base/templates/components.scm:435 apps/base/templates/components.scm:464 apps/media/templates/video.scm:46 apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34 apps/media/templates/video-list.scm:38
-#, xml-text
-msgctxt "website menu"
-msgid "Videos"
+msgid "manual/devel/en/"
 msgstr ""
 
 #: apps/base/templates/components.scm:438
 #, xml-text
 msgctxt "website menu"
+msgid "Guix Reference Card"
+msgstr ""
+
+#: apps/base/templates/components.scm:441 apps/base/templates/components.scm:473 apps/media/templates/video.scm:46 apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34 apps/media/templates/video-list.scm:38
+#, xml-text
+msgctxt "website menu"
+msgid "Videos"
+msgstr ""
+
+#: apps/base/templates/components.scm:442
+#, xml-text
+msgctxt "website menu"
 msgid "Cookbook"
 msgstr ""
 
-#: apps/base/templates/components.scm:441
+#. TRANSLATORS: This is the cookbook link in
+#. the header bar.  Please choose the English (en)
+#. cookbook or a more appropriate translation.
+#: apps/base/templates/components.scm:447
+#, xml-text
+msgid "cookbook/en/"
+msgstr ""
+
+#: apps/base/templates/components.scm:450
 #, xml-text
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr ""
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:454
 #, xml-text
 msgctxt "website menu"
 msgid "Wiki"
 msgstr ""
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:457
 #, xml-text
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr ""
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:460
 #, xml-text
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr ""
 
-#: apps/base/templates/components.scm:456
+#: apps/base/templates/components.scm:465
 #, xml-text
 msgctxt "website menu"
 msgid "Packages"
 msgstr ""
 
-#: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34 apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30 apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38 apps/blog/templates/tag.scm:44
+#: apps/base/templates/components.scm:466 apps/blog/templates/post-list.scm:34 apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30 apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38 apps/blog/templates/tag.scm:44
 #, xml-text
 msgctxt "website menu"
 msgid "Blog"
 msgstr ""
 
-#: apps/base/templates/components.scm:459 apps/media/templates/screenshot.scm:28 apps/media/templates/screenshots-overview.scm:25
+#: apps/base/templates/components.scm:468 apps/media/templates/screenshot.scm:28 apps/media/templates/screenshots-overview.scm:25
 #, xml-text
 msgctxt "website menu"
 msgid "Media"
 msgstr ""
 
-#: apps/base/templates/components.scm:467
+#: apps/base/templates/components.scm:476
 #, xml-text
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr ""
 
-#: apps/base/templates/components.scm:470
+#: apps/base/templates/components.scm:479
 #, xml-text
 msgctxt "website menu"
 msgid "Publications"
 msgstr ""
 
-#: apps/base/templates/components.scm:472 apps/base/templates/donate.scm:26 apps/base/templates/donate.scm:29
+#: apps/base/templates/components.scm:481 apps/base/templates/donate.scm:26 apps/base/templates/donate.scm:29
 #, xml-text
 msgctxt "website menu"
 msgid "Donate"
 msgstr ""
 
-#: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:488 apps/base/templates/contact.scm:31
 #, xml-text
 msgctxt "website menu"
 msgid "Contact"
 msgstr ""
 
-#: apps/base/templates/components.scm:480 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:489 apps/base/templates/contribute.scm:30
 #, xml-text
 msgctxt "website menu"
 msgid "Contribute"
 msgstr ""
 
-#: apps/base/templates/components.scm:481 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:490 apps/base/templates/security.scm:34
 #, xml-text
 msgctxt "website menu"
 msgid "Security"
 msgstr ""
 
-#: apps/base/templates/components.scm:482 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:491 apps/base/templates/graphics.scm:27
 #, xml-text
 msgctxt "website menu"
 msgid "Graphics"
 msgstr ""
 
-#: apps/base/templates/components.scm:505
+#: apps/base/templates/components.scm:514
 #, xml-text
 msgid "Translate"
 msgstr ""
 
-#: apps/base/templates/components.scm:525
+#: apps/base/templates/components.scm:534
 #, xml-text
 msgid " (Page <1/> of <2/>)"
 msgstr ""
 
-#: apps/base/templates/components.scm:549
+#: apps/base/templates/components.scm:558
 #, xml-text
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr ""

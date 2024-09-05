@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-03 03:18Z\n"
+"POT-Creation-Date: 2024-09-05 21:41+0200\n"
 "PO-Revision-Date: 2024-09-04 11:59+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/guix/"
@@ -342,8 +342,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "모든 연락 미디어"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:474
-#: apps/base/templates/components.scm:477 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:483
+#: apps/base/templates/components.scm:486 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -426,55 +426,76 @@ msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "GNU Guix 매뉴얼 <1/>"
 
+#. TRANSLATORS: This is the stable manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
 #: apps/base/templates/components.scm:429
+msgid "manual/en/"
+msgstr "manual/en/"
+
+#: apps/base/templates/components.scm:430
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "GNU Guix 매뉴얼 (최신)"
 
-#: apps/base/templates/components.scm:432
+#. TRANSLATORS: This is the latest manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
+#: apps/base/templates/components.scm:435
+msgid "manual/devel/en/"
+msgstr "manual/devel/en/"
+
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Guix 참조 카드"
 
-#: apps/base/templates/components.scm:435
-#: apps/base/templates/components.scm:464 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:441
+#: apps/base/templates/components.scm:473 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "비디오"
 
-#: apps/base/templates/components.scm:438
+#: apps/base/templates/components.scm:442
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "쿡북"
 
-#: apps/base/templates/components.scm:441
+#. TRANSLATORS: This is the cookbook link in
+#. the header bar.  Please choose the English (en)
+#. cookbook or a more appropriate translation.
+#: apps/base/templates/components.scm:447
+msgid "cookbook/en/"
+msgstr "cookbook/ko/"
+
+#: apps/base/templates/components.scm:450
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "GNU 매뉴얼"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:454
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "위키"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:457
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "IRC 챗"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:460
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "전자우편 목록"
 
-#: apps/base/templates/components.scm:456
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Packages"
 msgstr "꾸러미"
 
-#: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:466 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
 #: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -482,58 +503,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "블로그"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:468
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "미디어"
 
-#: apps/base/templates/components.scm:467
+#: apps/base/templates/components.scm:476
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "스크린샷"
 
-#: apps/base/templates/components.scm:470
+#: apps/base/templates/components.scm:479
 msgctxt "website menu"
 msgid "Publications"
 msgstr "간행물"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:481 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "기부"
 
-#: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:488 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "연락처"
 
-#: apps/base/templates/components.scm:480 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:489 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "기여"
 
-#: apps/base/templates/components.scm:481 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:490 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "보안"
 
-#: apps/base/templates/components.scm:482 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:491 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "그래픽"
 
-#: apps/base/templates/components.scm:505
+#: apps/base/templates/components.scm:514
 msgid "Translate"
 msgstr "번역"
 
-#: apps/base/templates/components.scm:525
+#: apps/base/templates/components.scm:534
 msgid " (Page <1/> of <2/>)"
 msgstr " (<2/>쪽 중 <1/>쪽)"
 
-#: apps/base/templates/components.scm:549
+#: apps/base/templates/components.scm:558
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "<2/>쪽 중 <1/>쪽. 다른 쪽으로 갑니다: "
 

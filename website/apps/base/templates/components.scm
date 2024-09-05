@@ -1,5 +1,5 @@
 ;;; GNU Guix web site
-;;; Copyright © 2019, 2023 Florian Pelz <pelzflorian@pelzflorian.de>
+;;; Copyright © 2019, 2023, 2024 Florian Pelz <pelzflorian@pelzflorian.de>
 ;;; Copyright © 2021 Simon Tournier <zimon.toutoune@gmail.com>
 ;;; Initially written by sirgazil who waives all
 ;;; copyright interest on this file.
@@ -427,11 +427,16 @@ manual.
                                 (string-append "GNU Guix Manual "
                                                (latest-guix-version) ""))
                     #:active-item active-item
-                    #:url (guix-url "manual/" #:append-locale #t))
-         (C_ "website menu"
-             (menu-item #:label "GNU Guix Manual (latest)"
-                        #:active-item active-item
-                        #:url (guix-url "manual/devel/" #:append-locale #t)))
+                    ;; TRANSLATORS: This is the stable manual link in
+                    ;; the header bar.  Please choose the English (en)
+                    ;; manual or a more appropriate translation.
+                    #:url (guix-url (G_ "manual/en/") #:localize #f))
+         (menu-item #:label (C_ "website menu" "GNU Guix Manual (latest)")
+                    #:active-item active-item
+                    ;; TRANSLATORS: This is the latest manual link in
+                    ;; the header bar.  Please choose the English (en)
+                    ;; manual or a more appropriate translation.
+                    #:url (guix-url (G_ "manual/devel/en/") #:localize #f))
          (C_ "website menu"
              (menu-item #:label "Guix Reference Card"
                         #:active-item active-item
@@ -440,10 +445,12 @@ manual.
              (menu-item #:label "Videos"
                         #:active-item active-item
                         #:url (guix-url "videos/")))
-         (C_ "website menu"
-             (menu-item #:label "Cookbook"
-                        #:active-item active-item
-                        #:url (guix-url "cookbook/" #:append-locale #t)))
+         (menu-item #:label (C_ "website menu" "Cookbook")
+                    #:active-item active-item
+                    ;; TRANSLATORS: This is the cookbook link in
+                    ;; the header bar.  Please choose the English (en)
+                    ;; cookbook or a more appropriate translation.
+                    #:url (guix-url (G_ "cookbook/en/") #:localize #f))
          (C_ "website menu"
              (menu-item #:label "GNU Manuals"
                         #:active-item active-item
