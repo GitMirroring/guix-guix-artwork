@@ -123,7 +123,7 @@ Here are some examples:
 	1388527200000` (the build system would consider that its data about
 	currencies is likely outdated after 10 years).
   - Libgit2, a dependency of Guix, had (has?) a [time-dependent
-	tests](https://issues.guix.gnu.org/55326).
+	test](https://issues.guix.gnu.org/55326).
   - MariaDB tests [started failing in
 	2019](https://issues.guix.gnu.org/34351).
 
@@ -161,7 +161,7 @@ is not in the ethos of this project though.
 
 There are really two open questions here:
 
-  1. How can we tell which packages needs to be “fixed”, and how:
+  1. How can we tell which packages need to be “fixed”, and how:
 	 building at a specific date, on a specific CPU?
   2. How can keep those aspects of the build environment (time, CPU
 	 variant) under control?
@@ -383,7 +383,7 @@ scholarship_, to paraphrase Jon Claerbout.
 The astute reader surely noticed that we didn’t answer question #1
 above:
 
-> How can we tell which packages needs to be “fixed”, and how: building
+> How can we tell which packages need to be “fixed”, and how: building
 > at a specific date, on a specific CPU?
 
 It’s a fact that Guix so far lacks information about the date, kernel,
