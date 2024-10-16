@@ -16,13 +16,14 @@
 # Yi Cao <cygauss@outlook.com>, 2023.
 # li han <naza993@outlook.com>, 2024.
 # voyage 200 <hello_cmd@outlook.com>, 2024.
+# Celestial y <clsty@celestialy.top>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-05 21:41+0200\n"
-"PO-Revision-Date: 2024-09-04 11:59+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2024-09-06 03:18Z\n"
+"PO-Revision-Date: 2024-10-09 07:32+0000\n"
+"Last-Translator: Celestial y <clsty@celestialy.top>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_CN/>\n"
 "Language: zh_CN\n"
@@ -30,7 +31,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.7.1\n"
+"X-Generator: Weblate 5.7.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -142,9 +143,8 @@ msgid "<1>en</1>Package-Management.html"
 msgstr "<1>zh-cn</1>Ruan-Jian-Bao-Guan-Li-.html"
 
 #: apps/base/templates/home.scm:122
-#, fuzzy
 msgid "Reproducible Outputs"
-msgstr "可重现的输出"
+msgstr "可复现的输出"
 
 #: apps/base/templates/home.scm:123
 msgid ""
