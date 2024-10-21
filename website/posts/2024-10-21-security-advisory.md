@@ -77,9 +77,9 @@ build output prior to moving it to the store, and also by waiting to move
 successful build outputs to the store until after their permissions had been
 canonicalized. The sanitizing was done in such a way as to preserve as many
 non-security-critical properties of failed build outputs as possible to aid in
-debugging. After applying these two commits, the guix package in guix was
+debugging. After applying these two commits, the `guix` package in Guix was
 [updated](https://git.savannah.gnu.org/cgit/guix.git/commit/?id=5966e0fdc78771c562e0f484a22f381a77908be0)
-so that guix-daemon deployed using it would use the fixed version.
+so that `guix-daemon` deployed using it would use the fixed version.
 
 If you are using `--disable-chroot`, whether with dedicated build users or not,
 make sure that access to your daemon's socket is restricted to trusted
@@ -93,7 +93,7 @@ for Guix System users using the new `socket-directory-{perms,group,user}` fields
 in [this patch](https://issues.guix.gnu.org/73925).
 
 A proof of concept is available at the end of this post. One can run this code
-with 
+with:
 
 ```sh
 guix repl -- setuid-exposure-vuln-check.scm
@@ -108,9 +108,10 @@ vulnerable`, otherwise the last line will contain `YOUR SYSTEM IS VULNERABLE`.
 Due to the severity of this security advisory, we strongly recommend
 all users to upgrade their `guix-daemon` immediately.
 
-For a Guix System the procedure is just reconfiguring the system after
-a `guix pull`, either restarting `guix-daemon` or rebooting. For
-example,
+For Guix System, [the
+procedure](https://guix.gnu.org/manual/devel/en/html_node/Getting-Started-with-the-System.html)
+is to reconfigure the system after a `guix pull`, either restarting
+`guix-daemon` or rebooting.  For example:
 
 ```sh
 guix pull
@@ -124,8 +125,9 @@ configuration file of a user's choice.
 
 For Guix running as a package manager on other distributions, one
 needs to `guix pull` with `sudo`, as the `guix-daemon` runs as root,
-and restart the `guix-daemon` service. For example, on a system using
-systemd to manage services,
+and restart the `guix-daemon` service, [as
+documented](https://guix.gnu.org/manual/devel/en/html_node/Upgrading-Guix.html).
+For example, on a system using systemd to manage services, run:
 
 ```sh
 sudo --login guix pull
