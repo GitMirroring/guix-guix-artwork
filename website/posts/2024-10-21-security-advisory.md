@@ -1,13 +1,16 @@
 title: Build User Takeover Vulnerability
 author: Caleb Ristvedt
 tags: Security Advisory
-date: 2024-10-21 06:00
+date: 2024-10-21 11:00
 ---
 A security issue has been identified in
 [`guix-daemon`](https://guix.gnu.org/en/manual/devel/en/html_node/Invoking-guix_002ddaemon.html)
 which allows for a local user to gain the privileges of any of the build users
-and subsequently use this to manipulate the output of any build. Specifically,
-this exploit requires the ability to start a derivation build and the ability to
+and subsequently use this to manipulate the output of any build.  Your
+are strongly advised to **upgrade your daemon now** (see instructions
+below), especially on multi-user systems.
+
+This exploit requires the ability to start a derivation build and the ability to
 run arbitrary code with access to the store in the root PID namespace on the
 machine the build occurs on. As such, this represents an increased risk
 primarily to multi-user systems and systems using dedicated privilege-separation
@@ -24,7 +27,7 @@ especially in situations where test suites require the package to already be
 installed in order to run, as it allows one to re-run the test suite
 interactively outside of the container when built with `--keep-failed`. This
 transferral of store items from inside the chroot to the real store was
-implemented with a simple `rename()`, and no modification of the store item or
+implemented with a simple `rename`, and no modification of the store item or
 any files it may contain.
 
 If an attacker starts a build of a derivation that creates a binary with the
@@ -32,7 +35,7 @@ setuid and/or setgid bit in an output directory, then, and the build fails, that
 binary will be accessible unaltered for anybody on the system. The attacker or a
 cooperating user can then execute the binary, gain the privileges, and from
 there use a combination of signals and procfs to freeze a builder, open any file
-it has open via /proc/$PID/fd, and overwrite it with whatever it wants. This
+it has open via `/proc/$PID/fd`, and overwrite it with whatever it wants. This
 manipulation of builds can happen regardless of which user started the build, so
 it can work not only for producing compromised outputs for commonly-used
 programs before anybody else uses them, but also for compromising any builds
@@ -60,8 +63,7 @@ gain control over their user while `make check` is running.
 
 # Mitigation
 
-This security issue (tracked [here](https://issues.guix.gnu.org/73919) for GNU
-Guix) has been fixed by
+This [security issue](https://issues.guix.gnu.org/73919) has been fixed by
 [two](https://git.savannah.gnu.org/cgit/guix.git/commit/?id=558224140dab669cabdaebabff18504a066c48d4)
 [commits](https://git.savannah.gnu.org/cgit/guix.git/commit/?id=5ab3c4c1e43ebb637551223791db0ea3519986e1). Users
 should make sure they have updated to the second commit to be protected from
@@ -152,12 +154,12 @@ anyway, and prompted the use of mechanisms for securing access to the guix
 daemon.
 
 I would like to thank Ludovic Courtès for giving feedback on these
-vulnerabilities and their fixes - discussion of which led to discovering the
-vulnerable time window with successful build outputs - and also for helping me
+vulnerabilities and their fixes — discussion of which led to discovering the
+vulnerable time window with successful build outputs — and also for helping me
 to discover that my email server was broken.
 
 ## Proof of Concept
-Below is code to check if a `guix-daemon` is vulnerable to this exploit. Save
+Below is code to check if your `guix-daemon` is vulnerable to this exploit. Save
 this file as `setuid-exposure-vuln-check.scm` and run following the instructions
 above, in "Mitigation."
 
@@ -192,21 +194,3 @@ Run 'guix gc' to remove that file and upgrade.~%"
                            out))))
       (build-things store (list (derivation-file-name drv))))))
 ```
-
-### About GNU Guix
-
-[GNU Guix](https://guix.gnu.org) is a transactional package manager
-and an advanced distribution of the GNU system that [respects user
-freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).
-Guix can be used on top of any system running the Hurd or the Linux
-kernel, or it can be used as a standalone operating system
-distribution for i686, x86_64, ARMv7, AArch64, and POWER9 machines.
-
-In addition to standard package management features, Guix supports
-transactional upgrades and roll-backs, unprivileged package
-management, per-user profiles, and garbage collection. When used as a
-standalone GNU/Linux distribution, Guix offers a declarative,
-stateless approach to operating system configuration management. Guix
-is highly customizable and hackable through
-[Guile](https://www.gnu.org/software/guile) programming interfaces and
-extensions to the [Scheme](http://schemers.org) language.
