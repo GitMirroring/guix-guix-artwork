@@ -215,7 +215,7 @@
                       '("FiraSans-Bold.ttf" "FiraSans-Regular.ttf"))
 
             (for-each (lambda (file)
-                        (install-file (string-append #+font-linuxlibertine
+                        (install-file (string-append #+font-linuxlibertine:ttf
                                                      "/share/fonts/truetype/"
                                                      file)
                                       (string-append #$output
