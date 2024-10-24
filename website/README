@@ -104,7 +104,10 @@ Public domain 2015 Luis Felipe López Acevedo
 
 All the graphics in this directory are dedicated to the public domain, except
 for the Guix System Distribution logo, which can be used under the Creative
-Commons Attribution-ShareAlike 4.0 International License.
+Commons Attribution-ShareAlike 4.0 International License.  Another exception
+is that we do not have most rights on the following files:
+
+- website/static/base/img/visionfive2.webp
 
 You can find information about authors and copyright in the metadata of SVG
 files. If you are using Inkscape, you can access the Document metadata from

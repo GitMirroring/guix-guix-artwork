@@ -105,7 +105,7 @@
         (make-image
          (C_ "download page title" "GNU Guix System on Linux for VisionFive2")
          (G_ "Guix System on Linux barebones bootable raw image for VisionFive2.")
-         (guix-url "static/base/img/GuixSD-package.png")
+         (guix-url "static/base/img/visionfive2.webp")
          "visionfive2-barebones-raw-image"
          images-spec
          (list "raw")
