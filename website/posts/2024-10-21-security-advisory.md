@@ -6,7 +6,7 @@ date: 2024-10-21 11:00
 A security issue has been identified in
 [`guix-daemon`](https://guix.gnu.org/en/manual/devel/en/html_node/Invoking-guix_002ddaemon.html)
 which allows for a local user to gain the privileges of any of the build users
-and subsequently use this to manipulate the output of any build.  Your
+and subsequently use this to manipulate the output of any build.  You
 are strongly advised to **upgrade your daemon now** (see instructions
 below), especially on multi-user systems.
 
