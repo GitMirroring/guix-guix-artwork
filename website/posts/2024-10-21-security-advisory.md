@@ -100,7 +100,7 @@ guix repl -- setuid-exposure-vuln-check.scm
 ```
 
 This will output whether the current `guix-daemon` being used is vulnerable or
-not. If it is vulnerable, the last line will contain `your system is not
+not. If it is *not* vulnerable, the last line will contain `your system is not
 vulnerable`, otherwise the last line will contain `YOUR SYSTEM IS VULNERABLE`.
 
 # Upgrading
