@@ -1,5 +1,5 @@
 title: Guix/Hurd on Thinkpad X60
-date: 2024-10-27 12:00
+date: 2024-11-06 12:00
 author: Janneke Nieuwenhuizen
 slug: hurd-on-thinkpad
 tags: GNU/Hurd
@@ -68,7 +68,7 @@ Childhurd](https://toot.aquilenet.fr/@civodul/110848429561223704).
 
 ![NetDDE and Rumpdisk userland processes in a Childhurd](/static/blog/img/netdde-and-rumpdisk-processes.png)
 
-# Guix/Hurd on real iron
+# Initial Guix/Hurd on the Thinkpad X60
 
 Now that the last(!) core-updates merge has finally happened (thanks
 everyone!), the recipe of installing Guix/Hurd has been much
@@ -79,41 +79,51 @@ simpfilied.  It goes something along these lines.
 0) Reserve a partition and format it for the Hurd:
 
     ```
-    mke2fs -o hurd -b 4096 -L hurd /dev/hdaX
+    mke2fs -o hurd -L hurd /dev/sdaX
     ```
 
 0) In your `config.scm`, add some code to add GRUB menuentries for
 booting the Hurd, and mount the Hurd partition under `/hurd`:
 
     ```scheme
+    (use-modules (srfi srfi-26)
+                 (ice-9 match)
+                 (ice-9 rdelim)
+                 (ice-9 regex)
+                 (gnu build file-systems))
     (define %hurd-menuentry-regex
       "menuentry \"(GNU with the Hurd[^{\"]*)\".*multiboot ([^ \n]*) +([^\n]*)")
-    (define (text->menuentry text)
+    (define (text->hurd-menuentry text)
       (let* ((m (string-match %hurd-menuentry-regex text))
              (label (match:substring m 1))
              (kernel (match:substring m 2))
              (arguments (match:substring m 3))
              (arguments (string-split arguments #\space))
+             (root (find (cute string-prefix? "root=" <>) arguments))
+             (device-spec (match (string-split root #\=)
+                            (("root" device) device)))
+             (device (hurd-device-name->device-name device-spec))
              (modules (list-matches "module ([^\n]*)" text))
              (modules (map (cute match:substring <> 1) modules))
              (modules (map (cute string-split <> #\space) modules)))
         (menu-entry
          (label label)
+         (device device)
          (multiboot-kernel kernel)
          (multiboot-arguments arguments)
          (multiboot-modules modules))))
 
     (define %hurd-menuentries-regex
       "menuentry \"(GNU with the Hurd[^{\"]*)\" \\{([^}]|[^\n]\\})*\n\\}")
-    (define (grub.cfg->menuentries grub.cfg)
+    (define (grub.cfg->hurd-menuentries grub.cfg)
       (let* ((entries (list-matches %hurd-menuentries-regex grub.cfg))
              (entries (map (cute match:substring <> 0) entries)))
-        (map text->menuentry entries)))
+        (map text->hurd-menuentry entries)))
 
     (define (hurd-menuentries)
       (let ((grub.cfg (with-input-from-file "/hurd/boot/grub/grub.cfg"
                         read-string)))
-        (grub.cfg->menuentries grub.cfg)))
+        (grub.cfg->hurd-menuentries grub.cfg)))
 
     ...
     (operating-system
@@ -195,6 +205,31 @@ X60](/static/blog/img/thinkpad-hurd-bootmenu.jpeg)
 ![Guix/Hurd running on Thinkpad
 X60](/static/blog/img/thinkpad-hurd-login.jpeg)
 
+# Guix/Hurd on the real iron
+
+While the initial manual install on the X60 was a nice milestone, we
+can do better.  Just recently, the [installer learnt about the
+Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html).
+On the new `Kernel` page
+
+![Installer Kernel page](/static/blog/img/installer-kernel-page.png)
+
+choose `Hurd`.  Do not choose a desktop environment, that's not
+available yet.  On the `Network management` page
+
+![Installer Network management page](/static/blog/img/installer-network-management-page.png)
+
+choose the new `Static networking service`.  In the final
+`Configuration file` step, don't forget to edit
+
+![Installer Configuration file page](/static/blog/img/installer-configuration-file-page.png)
+
+and fill-in your `IP` and `GATEWAY`
+
+![Installer Edit static networking](/static/blog/img/installer-nano-edit-static-networking.png)
+
+Good luck, and let us know if it works for you, or why it didn't!
+
 # What's next?
 
 In [an earlier
@@ -216,7 +251,7 @@ packages](https://lists.gnu.org/archive/html/bug-hurd/2024-07/msg00058.html).
 It would be nice to have that in Guix.  Other interesting task for
 Guix include:
 
-   * Installer support for the Hurd,
+   * Have `guix system reconfigure` work on the Hurd,
    * Isolated build environment,
    * (using the) Guile guix-daemon on the Hurd?, and
    * Packages, packages, packages!
