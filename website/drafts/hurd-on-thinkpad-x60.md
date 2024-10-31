@@ -1,4 +1,5 @@
-title: Guix/Hurd on Thinkpad X60
+title: Guix/Hurd on a Thinkpad X60
+subtitle: four years of progress
 date: 2024-11-06 12:00
 author: Janneke Nieuwenhuizen
 slug: hurd-on-thinkpad
@@ -7,9 +8,73 @@ tags: GNU/Hurd
 
 A lot has happened since our [Childhurds and GNU/Hurd
 Substitutes](https://guix.gnu.org/en/blog/2020/childhurds-and-substitutes/)
-post, a new GlibC 2.39 (XXX LINK?), lots of locale work and most
-notably driver support that makes running on actual hardware much more
-feasible.
+post.  As long as two years ago some of you [have been
+asking](https://logs.guix.gnu.org/hurd/2022-05-15.log#070056), about
+progress and althoug there [have been
+rumours](https://dezyne.org/janneke/logs/%23guix/2023-05-28.log.html#113945)
+on a new blog post for over a year, [we
+were](https://logs.guix.gnu.org/guix/2023-03-11.log#221532) kind of
+[waiting for](https://logs.guix.gnu.org/guix/2023-05-13.log#165020)
+the [rumoured x86_64
+support](https://logs.guix.gnu.org/guix/2023-09-16.log#163627).
+
+With all the exciting progress on the Hurd coming available after the
+recent (last?) [merger of
+`core-updates`](https://lists.gnu.org/archive/html/guix-devel/2024-08/msg00195.html)
+we thought it better [not to
+wait](https://logs.guix.gnu.org/guix/2023-09-16.log#163627) any
+longer.  So here is a short overview of our Hurd work over the past
+years:
+
+  * A native compilation [fix for
+    gcc-boot0](https://lists.gnu.org/archive/html/bug-guix/2023-05/msg00526.html),
+
+  * An initial [rumpdisk
+   support](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00633.html),
+   more on this below, which [needed to
+   wait](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00427.html)
+   for:
+
+  * A libc [specific to
+  Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00973.html),
+
+  * Some 40 native package [build fixes for the
+  Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00643.html),
+
+  * A hack to use git source in commencement to [update and fix cross
+   build and native build for the
+   Hurd(https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00630.html),
+
+  * Support for buiding guix natively on the Hurd by splitting the
+   [guix build into more steps for 32bit
+   hosts](https://lists.gnu.org/archive/html/bug-guix/2023-08/msg00190.html)
+
+  * Even nicer offloading support for Childhurds by [introducing Smart
+    Hurdloading](https://lists.gnu.org/archive/html/guix-patches/2023-09/msg01505.html),
+
+  * Locale fixes [wrong ‘glibc-utf8-locales’ package used on
+    GNU/Hurd](https://lists.gnu.org/archive/html/bug-guix/2023-10/msg00223.html),
+
+  * More locale fixes [use glibc-utf8-locales/hurd in
+    %standard-patch-inputs](https://lists.gnu.org/archive/html/guix-patches/2023-11/msg01749.html),
+
+  * And even more locale fixes [Using the right locales on
+    GNU/Hurd)[https://lists.gnu.org/archive/html/guix-patches/2023-11/msg01932.html),
+
+  * A [new GlibC
+    2.38](https://lists.gnu.org/archive/html/guix-patches/2023-12/msg00343.html),
+
+  * A constructive meeting with 16 people during the [Guix
+   Days](https://guix.gnu.org/en/blog/2024/guix-days-2024-recap/) at
+   before [FOSDEM '24](https://archive.fosdem.org/2024/) [with
+   notes](https://lists.gnu.org/archive/html/guix-patches/2024-02/msg00035.html),
+
+  * Another [new GlibC
+    2.39](https://lists.gnu.org/archive/html/guix-commits/2024-02/msg00941.html),
+
+  * And another restoring of [i586-gnu (GNU/Hurd)
+    support](https://mail.gnu.org/archive/html/guix-patches/2024-08/msg00627.html).
+
 
 # NetDDE and Rumpdisk support
 
@@ -91,6 +156,7 @@ booting the Hurd, and mount the Hurd partition under `/hurd`:
                  (ice-9 rdelim)
                  (ice-9 regex)
                  (gnu build file-systems))
+
     (define %hurd-menuentry-regex
       "menuentry \"(GNU with the Hurd[^{\"]*)\".*multiboot ([^ \n]*) +([^\n]*)")
     (define (text->hurd-menuentry text)
@@ -209,7 +275,10 @@ X60](/static/blog/img/thinkpad-hurd-login.jpeg)
 
 While the initial manual install on the X60 was a nice milestone, we
 can do better.  Just recently, the [installer learnt about the
-Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html).
+Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html)
+just after some smaller issues were addressed, like booting a Guix
+Hurd more than once.
+
 On the new `Kernel` page
 
 ![Installer Kernel page](/static/blog/img/installer-kernel-page.png)
@@ -239,21 +308,35 @@ obvious question because it is [all too easy to get
 discouraged](https://xkcd.com/1508), to downplay or underestimate the
 potential social impact of GNU and the Hurd.
 
-The most pressing problem is that after a reboot, the Hurd does not
-boot.  There are some preliminary patches on the [hurd-team
-branch](https://git.savannah.gnu.org/cgit/guix.git/log/?h=hurd-team)
-that offer a workaround, if the file system is clean.  Cleaning the
-file-system can be done from Guix/Linux.
+The most pressing problem currently is that the [guix-daemon fails
+when invoking `guix authenticate` on the
+Hurd](https://issues.guix.gnu.org/73181), which means that we cannot
+easily keep our substitutes up to date.  `guix pull` is known to work
+but only by pulling from a local branch doing something like:
 
-Upstream now has reasonable support for 64bit (x86_64) [with more bugs
+```
+mkdir -p ~/src/guix
+cd src/guix
+git clone https://git.savannah.gnu.org/git/guix.git master
+guix pull --branch=~/src/guix/master
+```
+
+kinda like we did it in the old days.
+
+Also, the boot process still fails to handle an unclean root file
+system.  Cleaning it must currently be done manually, e.g. by booting
+from the installer USB flash disc.
+
+Upstream now has decent support for 64bit (x86_64) [with more bugs
 and less
 packages](https://lists.gnu.org/archive/html/bug-hurd/2024-07/msg00058.html).
 It would be nice to have that in Guix.  Other interesting task for
 Guix include:
 
    * Have `guix system reconfigure` work on the Hurd,
-   * Isolated build environment,
-   * (using the) Guile guix-daemon on the Hurd?, and
+   * Isolated build environment (maybe wait for the [Guile
+     guix-daemon](https://guix.gnu.org/en/blog/2023/a-build-daemon-in-guile/),
+   * x86_64 support, and,
    * Packages, packages, packages!
 
 We tried to make Hurd development as easy and as pleasant as we could.
