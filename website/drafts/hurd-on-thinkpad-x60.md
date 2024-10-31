@@ -9,8 +9,8 @@ tags: GNU/Hurd
 A lot has happened since our [Childhurds and GNU/Hurd
 Substitutes](https://guix.gnu.org/en/blog/2020/childhurds-and-substitutes/)
 post.  As long as two years ago some of you [have been
-asking](https://logs.guix.gnu.org/hurd/2022-05-15.log#070056), about
-progress and althoug there [have been
+asking](https://logs.guix.gnu.org/hurd/2022-05-15.log#070056) for a
+progress update and although there [have been
 rumours](https://dezyne.org/janneke/logs/%23guix/2023-05-28.log.html#113945)
 on a new blog post for over a year, [we
 were](https://logs.guix.gnu.org/guix/2023-03-11.log#221532) kind of
@@ -26,10 +26,10 @@ wait](https://logs.guix.gnu.org/guix/2023-09-16.log#163627) any
 longer.  So here is a short overview of our Hurd work over the past
 years:
 
-  * A native compilation [fix for
+  * A [native compilation fix for
     gcc-boot0](https://lists.gnu.org/archive/html/bug-guix/2023-05/msg00526.html),
 
-  * An initial [rumpdisk
+  * Initial [rumpdisk
    support](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00633.html),
    more on this below, which [needed to
    wait](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00427.html)
@@ -38,12 +38,12 @@ years:
   * A libc [specific to
   Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00973.html),
 
-  * Some 40 native package [build fixes for the
+  * Some 40 native [package build fixes for the
   Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00643.html),
 
   * A hack to use git source in commencement to [update and fix cross
    build and native build for the
-   Hurd(https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00630.html),
+   Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00630.html),
 
   * Support for buiding guix natively on the Hurd by splitting the
    [guix build into more steps for 32bit
@@ -52,17 +52,18 @@ years:
   * Even nicer offloading support for Childhurds by [introducing Smart
     Hurdloading](https://lists.gnu.org/archive/html/guix-patches/2023-09/msg01505.html),
 
-  * Locale fixes [wrong ‘glibc-utf8-locales’ package used on
+  * Locale fixes for [wrong ‘glibc-utf8-locales’ package used on
     GNU/Hurd](https://lists.gnu.org/archive/html/bug-guix/2023-10/msg00223.html),
 
-  * More locale fixes [use glibc-utf8-locales/hurd in
+  * More locale fixes to [use glibc-utf8-locales/hurd in
     %standard-patch-inputs](https://lists.gnu.org/archive/html/guix-patches/2023-11/msg01749.html),
 
-  * And even more locale fixes [Using the right locales on
-    GNU/Hurd)[https://lists.gnu.org/archive/html/guix-patches/2023-11/msg01932.html),
+  * And even more locale fixes for [using the right locales on
+    GNU/Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-11/msg01932.html),
 
   * A [new GlibC
-    2.38](https://lists.gnu.org/archive/html/guix-patches/2023-12/msg00343.html),
+    2.38](https://lists.gnu.org/archive/html/guix-patches/2023-12/msg00343.html):
+    Better Hurd support!,
 
   * A constructive meeting with 16 people during the [Guix
    Days](https://guix.gnu.org/en/blog/2024/guix-days-2024-recap/) just
@@ -70,13 +71,14 @@ years:
    notes](https://lists.gnu.org/archive/html/guix-patches/2024-02/msg00035.html),
 
   * Another [new GlibC
-    2.39](https://lists.gnu.org/archive/html/guix-commits/2024-02/msg00941.html),
+    2.39](https://lists.gnu.org/archive/html/guix-commits/2024-02/msg00941.html);
+    even better Hurd support!,
 
-  * Another restoring of [i586-gnu (GNU/Hurd)
+  * Yet another [restoring of i586-gnu (GNU/Hurd)
     support](https://mail.gnu.org/archive/html/guix-patches/2024-08/msg00627.html),
     and,
 
-  * The installer just [learnt about the
+  * And the installer just [learnt about the
   Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html)!
   More on this below.
 
@@ -94,8 +96,9 @@ developers](https://lists.gnu.org/archive/html/bug-hurd/2023-05//msg00455.html)
 we finaly managed to [support NetDDE for the
 Hurd.](https://git.savannah.gnu.org/cgit/guix.git/commit/?id=9c1957921a1f53973c9b4b895f6d6d5fa63fe2dd).
 This allows the usage of the Intel 82573L Gigabit Ethernet Controller
-of the Thinkpad X60.  Instead of using the builtin kernel driver in
-GNU Mach it would be running as a userland driver.
+of the Thinkpad X60 (and many other network cards, possibly even
+WIFI).  Instead of using the builtin kernel driver in GNU Mach it
+would be running as a userland driver.
 
 What sparked this development was upstream's NetBSD rumpdisk support
 that would allow using modern hard disks such as SSDs, again running
@@ -130,8 +133,8 @@ archive.  Upstream created a new archive that instead of 1.8GiB now
 only measures 670MiB.
 
 Anyway, after a lot of building, rebuilding, and debugging and some
-more [kind upstream
-help(https://lists.gnu.org/archive/html/bug-hurd/2023-05//msg00271.html)
+more [kind help from
+upstream](https://lists.gnu.org/archive/html/bug-hurd/2023-05//msg00271.html)
 we finally got Rumpdisk and NetDDE [to run in a
 Childhurd](https://toot.aquilenet.fr/@civodul/110848429561223704).
 
@@ -275,31 +278,46 @@ X60](/static/blog/img/thinkpad-hurd-bootmenu.jpeg)
 ![Guix/Hurd running on Thinkpad
 X60](/static/blog/img/thinkpad-hurd-login.jpeg)
 
-# Guix/Hurd on the real iron
+# Guix/Hurd on Real Iron
 
-While the initial manual install on the X60 was a nice milestone, we
-can do better.  Just recently, the [installer learnt about the
-Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html)
-just after some smaller issues were addressed, like booting a Guix
-Hurd more than once.
+While the initial manual install on the X60 was an inspiring
+milestone, we can do better.  As mentioned above, just recently the
+[installer learnt about the
+Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html),
+right after some smaller problems were addressed, like booting a Guix
+Hurd more than once.  First, build a 32bit installation image and copy
+it to a USB stick:
 
-On the new `Kernel` page
+```
+guix system image --image-type=iso9660 --system=i686-linux gnu/system/install.scm
+dd if=/gnu/store/cabba9e-image.iso of=/dev/sdX status=progress
+sync
+```
+
+then boot it on a not-too-new machine that has wired internet
+(although installation over WIFI is possible, there is currently no
+WIFI support for the installed Hurd to use it).  On the new `Kernel`
+page:
 
 ![Installer Kernel page](/static/blog/img/installer-kernel-page.png)
 
 choose `Hurd`.  Do not choose a desktop environment, that's not
-available yet.  On the `Network management` page
+available yet.  On the `Network management` page:
 
 ![Installer Network management page](/static/blog/img/installer-network-management-page.png)
 
 choose the new `Static networking service`.  In the final
-`Configuration file` step, don't forget to edit
+`Configuration file` step, don't forget to edit:
 
 ![Installer Configuration file page](/static/blog/img/installer-configuration-file-page.png)
 
 and fill-in your `IP` and `GATEWAY`
 
 ![Installer Edit static networking](/static/blog/img/installer-nano-edit-static-networking.png)
+
+You may want to add some additional packages, such as `git-minimal`
+from `(gnu packages version-control)`.  Note that any package you add
+must already have support for cross-building.
 
 Good luck, and let us know if it works for you, or why it didn't!
 
@@ -328,17 +346,17 @@ guix pull --branch=~/src/guix/master
 kinda like we did it in the old days.
 
 Also, the boot process still fails to handle an unclean root file
-system.  Cleaning it must currently be done manually, e.g. by booting
-from the installer USB flash disc.
+system.  Cleaning it must currently be done manually, e.g., by booting
+from the installer USB stick.
 
-Upstream now has decent support for 64bit (x86_64) [with more bugs
-and less
+Upstream now has decent support for 64bit (x86_64) albeit [with more
+bugs and less
 packages](https://lists.gnu.org/archive/html/bug-hurd/2024-07/msg00058.html).
 It would be nice to have that in Guix.  Other interesting task for
 Guix include:
 
    * Have `guix system reconfigure` work on the Hurd,
-   * Figure out WIFI support with NetDDE (add it to installer?),
+   * Figure out WIFI support with NetDDE (and add it to installer!),
    * Isolated build environment (wait for the [Guile
      guix-daemon](https://guix.gnu.org/en/blog/2023/a-build-daemon-in-guile/)?),
    * x86_64 support,
