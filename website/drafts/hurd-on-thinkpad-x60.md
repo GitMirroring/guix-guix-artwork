@@ -65,16 +65,20 @@ years:
     2.38](https://lists.gnu.org/archive/html/guix-patches/2023-12/msg00343.html),
 
   * A constructive meeting with 16 people during the [Guix
-   Days](https://guix.gnu.org/en/blog/2024/guix-days-2024-recap/) at
+   Days](https://guix.gnu.org/en/blog/2024/guix-days-2024-recap/) just
    before [FOSDEM '24](https://archive.fosdem.org/2024/) [with
    notes](https://lists.gnu.org/archive/html/guix-patches/2024-02/msg00035.html),
 
   * Another [new GlibC
     2.39](https://lists.gnu.org/archive/html/guix-commits/2024-02/msg00941.html),
 
-  * And another restoring of [i586-gnu (GNU/Hurd)
-    support](https://mail.gnu.org/archive/html/guix-patches/2024-08/msg00627.html).
+  * Another restoring of [i586-gnu (GNU/Hurd)
+    support](https://mail.gnu.org/archive/html/guix-patches/2024-08/msg00627.html),
+    and,
 
+  * The installer just [learnt about the
+  Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html)!
+  More on this below.
 
 # NetDDE and Rumpdisk support
 
@@ -334,9 +338,11 @@ It would be nice to have that in Guix.  Other interesting task for
 Guix include:
 
    * Have `guix system reconfigure` work on the Hurd,
-   * Isolated build environment (maybe wait for the [Guile
-     guix-daemon](https://guix.gnu.org/en/blog/2023/a-build-daemon-in-guile/),
-   * x86_64 support, and,
+   * Figure out WIFI support with NetDDE (add it to installer?),
+   * Isolated build environment (wait for the [Guile
+     guix-daemon](https://guix.gnu.org/en/blog/2023/a-build-daemon-in-guile/)?),
+   * x86_64 support,
+   * An installer running the Hurd, and,
    * Packages, packages, packages!
 
 We tried to make Hurd development as easy and as pleasant as we could.
@@ -346,9 +352,9 @@ packaging” the amazing work of others.  Some of the real work that
 needs to be done and which is being discussed and is in progress right
 now includes:
 
-   * [audio support](https://nlnet.nl/project/Hurd-Audio/) (this is
+   * [Audio support](https://nlnet.nl/project/Hurd-Audio/) (this is
      sponsored by [NLnet](https://nlnet.nl), thanks!),
-   * [rumpnet](https://lists.gnu.org/archive/html//bug-hurd/2024-05/msg00002.html),
+   * [Rumpnet](https://lists.gnu.org/archive/html//bug-hurd/2024-05/msg00002.html),
    * [SMP](https://lists.gnu.org/archive/html/bug-hurd/2024-09/msg00053.html),
    * [Aarch64](https://lists.gnu.org/archive/html/bug-hurd/2024-03/msg00114.html).
 
