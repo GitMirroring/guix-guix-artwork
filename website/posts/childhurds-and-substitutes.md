@@ -471,7 +471,8 @@ offers.  As for Guix, it will make it easy to test changes to the
 micro-kernel and to the Hurd servers, and that too has the potential to
 speed up development and make it a very nice experience.
 
-Join `#guix` and `#hurd` on irc.freenode.net or the [mailing
+Join `#guix` and `#hurd` on
+[`libera.chat`](https://guix.gnu.org/en/contact/irc/) or the [mailing
 lists](https://guix.gnu.org/en/contact) and get involved!
 
 #### About GNU Guix

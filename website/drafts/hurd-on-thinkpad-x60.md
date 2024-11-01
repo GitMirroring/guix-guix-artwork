@@ -26,6 +26,9 @@ wait](https://logs.guix.gnu.org/guix/2023-09-16.log#163627) any
 longer.  So here is a short overview of our Hurd work over the past
 years:
 
+  * Update [Hurd to 3ff7053, gnumach 1.8+git20220827, and fix build
+    failures](https://lists.gnu.org/archive/html/guix-patches/2023-03/msg02186.html)
+
   * A [native compilation fix for
     gcc-boot0](https://lists.gnu.org/archive/html/bug-guix/2023-05/msg00526.html),
 
@@ -37,9 +40,12 @@ years:
 
   * A libc [specific to
   Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00973.html),
+  updating gnumach to 1.8+git20221224 and hurd to v0.9.git20230216,
 
   * Some 40 native [package build fixes for the
-  Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00643.html),
+  Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00643.html)
+  so that all development dependencies of the guix package are now
+  available,
 
   * A hack to use git source in commencement to [update and fix cross
    build and native build for the
@@ -50,7 +56,9 @@ years:
    hosts](https://lists.gnu.org/archive/html/bug-guix/2023-08/msg00190.html)
 
   * Even nicer offloading support for Childhurds by [introducing Smart
-    Hurdloading](https://lists.gnu.org/archive/html/guix-patches/2023-09/msg01505.html),
+    Hurdloading](https://lists.gnu.org/archive/html/guix-patches/2023-09/msg01505.html)
+    so that now both the Bordeaux and Berlin build farms build
+    packages for i586-gnu,
 
   * Locale fixes for [wrong ‘glibc-utf8-locales’ package used on
     GNU/Hurd](https://lists.gnu.org/archive/html/bug-guix/2023-10/msg00223.html),
@@ -62,23 +70,30 @@ years:
     GNU/Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-11/msg01932.html),
 
   * A [new GlibC
-    2.38](https://lists.gnu.org/archive/html/guix-patches/2023-12/msg00343.html):
-    Better Hurd support!,
+    2.38](https://lists.gnu.org/archive/html/guix-patches/2023-12/msg00343.html)
+    allowing us to do `(define-public glibc/hurd glibc)`, i.e., once again use 
+    the same glibc for linux and hurd alike, and: Better Hurd support!,
 
-  * A constructive meeting with 16 people during the [Guix
+  * Creation of [`hurd-team`
+  branch](https://lists.gnu.org/archive/html/guix-commits/2024-01/msg01382.html)
+  with build fixes, updating gnumach to v1.8+git20230410 and hurd to
+  v0.9.git20231217,
+
+  * A constructive meeting with sixteen people during the [Guix
    Days](https://guix.gnu.org/en/blog/2024/guix-days-2024-recap/) just
    before [FOSDEM '24](https://archive.fosdem.org/2024/) [with
-   notes](https://lists.gnu.org/archive/html/guix-patches/2024-02/msg00035.html),
+   notes](https://lists.gnu.org/archive/html/guix-patches/2024-02/msg00035.html)
+   that contain some nice ideas,
 
   * Another [new GlibC
     2.39](https://lists.gnu.org/archive/html/guix-commits/2024-02/msg00941.html);
-    even better Hurd support!,
+    even better Hurd support, opening the door to `x86_64` support,
 
   * Yet another [restoring of i586-gnu (GNU/Hurd)
     support](https://mail.gnu.org/archive/html/guix-patches/2024-08/msg00627.html),
     and,
 
-  * And the installer just [learnt about the
+  * The installer just [learnt about the
   Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html)!
   More on this below.
 
@@ -133,7 +148,7 @@ archive.  Upstream created a new archive that instead of 1.8GiB now
 only measures 670MiB.
 
 Anyway, after a lot of building, rebuilding, and debugging and some
-more [kind help from
+more with [kind help from
 upstream](https://lists.gnu.org/archive/html/bug-hurd/2023-05//msg00271.html)
 we finally got Rumpdisk and NetDDE [to run in a
 Childhurd](https://toot.aquilenet.fr/@civodul/110848429561223704).
@@ -284,8 +299,13 @@ While the initial manual install on the X60 was an inspiring
 milestone, we can do better.  As mentioned above, just recently the
 [installer learnt about the
 Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html),
-right after some smaller problems were addressed, like booting a Guix
-Hurd more than once.  First, build a 32bit installation image and copy
+right after some smaller problems were addressed, like `guix system
+init` creating essential devices for the Hurd, not attempting to run a
+cross-built `grub-install` to install Grub, soft-coding the hard-coded
+`part:1:device:wd0` root file-system, adding support for booting
+Guix/Hurd more than once.
+
+To install Guix/Hurd, first, build a 32bit installation image and copy
 it to a USB stick:
 
 ```
@@ -311,15 +331,23 @@ choose the new `Static networking service`.  In the final
 
 ![Installer Configuration file page](/static/blog/img/installer-configuration-file-page.png)
 
-and fill-in your `IP` and `GATEWAY`
+and fill-in your `IP` and `GATEWAY`:
 
 ![Installer Edit static networking](/static/blog/img/installer-nano-edit-static-networking.png)
 
-You may want to add some additional packages, such as `git-minimal`
-from `(gnu packages version-control)`.  Note that any package you add
-must already have support for cross-building.
+You may want to add some additional packages such as `git-minimal`
+from `(gnu packages version-control)` and `sqlite` from `(gnu packages
+sqlite)`.
 
-Good luck, and let us know if it works for you, or why it didn't!
+If you also intend to do guix development on the Hurd, e.g., debugging
+and fixing native package builds then you might want to include all
+dependencies to build the guix package, see the
+[`devel-hurd.tmpl`](https://git.savannah.gnu.org/cgit/guix.git/tree/gnu/system/examples/devel-hurd.tmpl?h=hurd-team)
+for inspiration on how to do that.  Note that any package you add must
+already have support for cross-building.
+
+Good luck, and let us know if it works for you and on what kind of
+machine, or why it didn't!
 
 # What's next?
 
@@ -343,11 +371,21 @@ git clone https://git.savannah.gnu.org/git/guix.git master
 guix pull --branch=~/src/guix/master
 ```
 
-kinda like we did it in the old days.
+kinda like we did it in the old days.  Sometimes it seems that guix
+does not grok the sqlite store database.  This is needs to be resolved
+but as `sqlite` does read it this can be easily worked around by doing
+something like:
+
+```
+mv /var/guix/db/db.sqlite /var/guix/db/db.sqlite.orig
+sqlite3 /var/guix/db/db.sqlite.orig .dump > /var/guix/db/db.sqlite.dump
+sqlite3 -init /var/guix/db/db.sqlite.dump /var/guix/db/db.sqlite .quit
+```
 
 Also, the boot process still fails to handle an unclean root file
-system.  Cleaning it must currently be done manually, e.g., by booting
-from the installer USB stick.
+system.  Whenever the Hurd has suffered an unclean shutdown, cleaning
+it must currently be done manually, e.g., by booting from the
+installer USB stick.
 
 Upstream now has decent support for 64bit (x86_64) albeit [with more
 bugs and less
@@ -357,8 +395,10 @@ Guix include:
 
    * Have `guix system reconfigure` work on the Hurd,
    * Figure out WIFI support with NetDDE (and add it to installer!),
-   * Isolated build environment (wait for the [Guile
-     guix-daemon](https://guix.gnu.org/en/blog/2023/a-build-daemon-in-guile/)?),
+   * An [isolated build
+        environment](https://issues.guix.gnu.org/43857) (or better
+        wait for, err, contribute to the [Guile
+        guix-daemon](https://guix.gnu.org/en/blog/2023/a-build-daemon-in-guile/)?),
    * x86_64 support,
    * An installer running the Hurd, and,
    * Packages, packages, packages!
@@ -385,7 +425,8 @@ offers.  As for Guix, it will make it easy to test changes to the
 micro-kernel and to the Hurd servers, and that too has the potential to
 speed up development and make it a very nice experience.
 
-Join `#guix` and `#hurd` on irc.freenode.net or the [mailing
+Join `#guix` and `#hurd` on
+[`libera.chat`](https://guix.gnu.org/en/contact/irc/) or the [mailing
 lists](https://guix.gnu.org/en/contact) and get involved!
 
 #### About GNU Guix
