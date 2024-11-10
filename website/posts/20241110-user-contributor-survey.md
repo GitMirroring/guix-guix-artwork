@@ -7,7 +7,7 @@ tags: Community
 
 To understand the views of the Guix community we're running a survey that we'd
 love **you** to take part in! The
-[Guix User and Contributor Survey](https://guix.limesurvey.net/216541) is live
+[Guix User and Contributor Survey](https://guix.limesurvey.net/) is live
 now, and should take about 10 minutes to fill out. Perfect for doing with a cup
 of tea and a biscuit!
 
@@ -34,6 +34,6 @@ We hope the results of the survey will be used to understand both the Guix
 project's strengths and areas we can improve. Which is why your input is
 so important.  If you can, please take the survey!
 
-[Take the survey now!](https://guix.limesurvey.net/216541)
+[Take the survey now!](https://guix.limesurvey.net/)
 
 
