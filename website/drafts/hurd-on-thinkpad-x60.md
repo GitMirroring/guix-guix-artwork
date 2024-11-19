@@ -1,6 +1,6 @@
 title: Guix/Hurd on a Thinkpad X60
 subtitle: four years of progress
-date: 2024-11-06 12:00
+date: 2024-11-24 12:00
 author: Janneke Nieuwenhuizen
 slug: hurd-on-thinkpad
 tags: GNU/Hurd
@@ -33,27 +33,27 @@ years:
     gcc-boot0](https://lists.gnu.org/archive/html/bug-guix/2023-05/msg00526.html),
 
   * Initial [rumpdisk
-   support](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00633.html),
-   more on this below, which [needed to
-   wait](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00427.html)
-   for:
+    support](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00633.html),
+    more on this below, which [needed to
+    wait](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00427.html)
+    for:
 
   * A libc [specific to
-  Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00973.html),
-  updating gnumach to 1.8+git20221224 and hurd to v0.9.git20230216,
+    Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-05/msg00973.html),
+    updating gnumach to 1.8+git20221224 and hurd to 0.9.git20230216,
 
   * Some 40 native [package build fixes for the
-  Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00643.html)
-  so that all development dependencies of the guix package are now
-  available,
+    Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00643.html)
+    so that all development dependencies of the guix package are now
+    available,
 
   * A hack to use git source in commencement to [update and fix cross
-   build and native build for the
-   Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00630.html),
+    build and native build for the
+    Hurd](https://lists.gnu.org/archive/html/guix-patches/2023-07/msg00630.html),
 
   * Support for buiding guix natively on the Hurd by splitting the
-   [guix build into more steps for 32bit
-   hosts](https://lists.gnu.org/archive/html/bug-guix/2023-08/msg00190.html)
+    [guix build into more steps for 32bit
+    hosts](https://lists.gnu.org/archive/html/bug-guix/2023-08/msg00190.html)
 
   * Even nicer offloading support for Childhurds by [introducing Smart
     Hurdloading](https://lists.gnu.org/archive/html/guix-patches/2023-09/msg01505.html)
@@ -71,19 +71,20 @@ years:
 
   * A [new GlibC
     2.38](https://lists.gnu.org/archive/html/guix-patches/2023-12/msg00343.html)
-    allowing us to do `(define-public glibc/hurd glibc)`, i.e., once again use 
-    the same glibc for linux and hurd alike, and: Better Hurd support!,
+    allowing us to do `(define-public glibc/hurd glibc)`, i.e., once
+    again use the same glibc for linux and hurd alike, and: Better
+    Hurd support!,
 
   * Creation of [`hurd-team`
-  branch](https://lists.gnu.org/archive/html/guix-commits/2024-01/msg01382.html)
-  with build fixes, updating gnumach to v1.8+git20230410 and hurd to
-  v0.9.git20231217,
+    branch](https://lists.gnu.org/archive/html/guix-commits/2024-01/msg01382.html)
+    with build fixes, updating gnumach to 1.8+git20230410 and hurd to
+    0.9.git20231217,
 
   * A constructive meeting with sixteen people during the [Guix
-   Days](https://guix.gnu.org/en/blog/2024/guix-days-2024-recap/) just
-   before [FOSDEM '24](https://archive.fosdem.org/2024/) [with
-   notes](https://lists.gnu.org/archive/html/guix-patches/2024-02/msg00035.html)
-   that contain some nice ideas,
+    Days](https://guix.gnu.org/en/blog/2024/guix-days-2024-recap/)
+    just before [FOSDEM '24](https://archive.fosdem.org/2024/) [with
+    notes](https://lists.gnu.org/archive/html/guix-patches/2024-02/msg00035.html)
+    that contain some nice ideas,
 
   * Another [new GlibC
     2.39](https://lists.gnu.org/archive/html/guix-commits/2024-02/msg00941.html);
@@ -91,11 +92,16 @@ years:
 
   * Yet another [restoring of i586-gnu (GNU/Hurd)
     support](https://mail.gnu.org/archive/html/guix-patches/2024-08/msg00627.html),
-    and,
 
   * The installer just [learnt about the
-  Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html)!
-  More on this below.
+    Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-10/msg01132.html)!
+    More on this below, and finally,
+
+  * Another set of updates: gnumach (1.8+git20240714), mig
+    (1.8+git20231217), hurd (0.9.git20240714), netdde (c0ef248d),
+    rumpkernel (f1ffd640), and [initial support for x86_64-gnu, aka
+    the 64bit
+    Hurd](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg00708.html).
 
 # NetDDE and Rumpdisk support
 
@@ -368,7 +374,7 @@ but only by pulling from a local branch doing something like:
 mkdir -p ~/src/guix
 cd src/guix
 git clone https://git.savannah.gnu.org/git/guix.git master
-guix pull --branch=~/src/guix/master
+guix pull --url=~/src/guix/master
 ```
 
 kinda like we did it in the old days.  Sometimes it seems that guix
@@ -390,8 +396,15 @@ installer USB stick.
 Upstream now has decent support for 64bit (x86_64) albeit [with more
 bugs and less
 packages](https://lists.gnu.org/archive/html/bug-hurd/2024-07/msg00058.html).
-It would be nice to have that in Guix.  Other interesting task for
-Guix include:
+As mentioned in the overview [we are now
+working](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg00708.html)
+[to have
+that](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg00925.html)
+[in
+Guix](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg01326.html)
+and [have made some
+progress](https://todon.nl/@janneke/113457925305954698); more on that
+in another post.  Other interesting task for Guix include:
 
    * Have `guix system reconfigure` work on the Hurd,
    * Figure out WIFI support with NetDDE (and add it to installer!),
@@ -399,7 +412,6 @@ Guix include:
         environment](https://issues.guix.gnu.org/43857) (or better
         wait for, err, contribute to the [Guile
         guix-daemon](https://guix.gnu.org/en/blog/2023/a-build-daemon-in-guile/)?),
-   * x86_64 support,
    * An installer running the Hurd, and,
    * Packages, packages, packages!
 
