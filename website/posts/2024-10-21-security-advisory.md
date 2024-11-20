@@ -1,9 +1,10 @@
-title: Build User Takeover Vulnerability
+title: Build User Takeover Vulnerability (CVE-2024-52867)
 author: Caleb Ristvedt
 tags: Security Advisory
 date: 2024-10-21 11:00
+slug: build-user-takeover-vulnerability
 ---
-A security issue has been identified in
+A security issue, known as [**CVE-2024-52867**](https://nvd.nist.gov/vuln/detail/CVE-2024-52867), has been identified in
 [`guix-daemon`](https://guix.gnu.org/en/manual/devel/en/html_node/Invoking-guix_002ddaemon.html)
 which allows for a local user to gain the privileges of any of the build users
 and subsequently use this to manipulate the output of any build.  You
