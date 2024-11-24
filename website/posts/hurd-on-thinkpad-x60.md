@@ -403,8 +403,9 @@ working](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg00708.html)
 that](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg00925.html)
 [in
 Guix](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg01326.html)
-and [have made some
-progress](https://todon.nl/@janneke/113457925305954698);
+and [have
+made](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg01676.html)
+[some progress](https://todon.nl/@janneke/113457925305954698):
 
 ![Hello Guix 64bit Hurd](/static/blog/img/hello-guix-x86_64-gnu.png)
 
