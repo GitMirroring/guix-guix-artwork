@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-03 03:18Z\n"
-"PO-Revision-Date: 2024-09-04 11:59+0000\n"
+"POT-Creation-Date: 2024-11-02 03:18Z\n"
+"PO-Revision-Date: 2024-11-11 23:14+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Persian <https://translate.fedoraproject.org/projects/guix/"
 "website/fa/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.7.1\n"
+"X-Generator: Weblate 5.8.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -346,8 +346,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "تمامی رسانه‌های تماس"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:474
-#: apps/base/templates/components.scm:477 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:483
+#: apps/base/templates/components.scm:486 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -397,8 +397,8 @@ msgstr "فهرست وبسایت:"
 #: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
-#: apps/download/templates/download-latest.scm:156
-#: apps/download/templates/download-latest.scm:161
+#: apps/download/templates/download-latest.scm:165
+#: apps/download/templates/download-latest.scm:170
 msgctxt "website menu"
 msgid "Download"
 msgstr "بارگیری"
@@ -409,7 +409,7 @@ msgid "Standard"
 msgstr "استاندارد"
 
 #: apps/base/templates/components.scm:413
-#: apps/download/templates/download-latest.scm:162
+#: apps/download/templates/download-latest.scm:171
 msgctxt "website menu"
 msgid "Latest"
 msgstr "جدیدترین"
@@ -430,55 +430,78 @@ msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "دفترچهٔ راهنمای گیکس گنو <1/>"
 
+#. TRANSLATORS: This is the stable manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
 #: apps/base/templates/components.scm:429
+msgid "manual/en/"
+msgstr ""
+
+#: apps/base/templates/components.scm:430
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "دفترچهٔ راهنمای گیکس گنو (جدیدترین)"
 
-#: apps/base/templates/components.scm:432
+#. TRANSLATORS: This is the latest manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
+#: apps/base/templates/components.scm:435
+msgid "manual/devel/en/"
+msgstr ""
+
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "کارت مرجع گیکس"
 
-#: apps/base/templates/components.scm:435
-#: apps/base/templates/components.scm:464 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:441
+#: apps/base/templates/components.scm:473 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "ویدیوها"
 
-#: apps/base/templates/components.scm:438
+#: apps/base/templates/components.scm:442
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "دستور پخت"
 
-#: apps/base/templates/components.scm:441
+#. TRANSLATORS: This is the cookbook link in
+#. the header bar.  Please choose the English (en)
+#. cookbook or a more appropriate translation.
+#: apps/base/templates/components.scm:447
+#, fuzzy
+#| msgid "Cookbook"
+msgid "cookbook/en/"
+msgstr "دستور پخت"
+
+#: apps/base/templates/components.scm:450
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "دفترچه‌های راهنمای گنو"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:454
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "ویکی"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:457
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "گپ IRC"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:460
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "فهرست‌های پستی"
 
-#: apps/base/templates/components.scm:456
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Packages"
 msgstr "بسته‌ها"
 
-#: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:466 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
 #: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -486,58 +509,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "بلاگ"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:468
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "رسانه"
 
-#: apps/base/templates/components.scm:467
+#: apps/base/templates/components.scm:476
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "تصویر ها"
 
-#: apps/base/templates/components.scm:470
+#: apps/base/templates/components.scm:479
 msgctxt "website menu"
 msgid "Publications"
 msgstr "انتشارات"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:481 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "اهدا"
 
-#: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:488 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "تماس"
 
-#: apps/base/templates/components.scm:480 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:489 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "مشارکت"
 
-#: apps/base/templates/components.scm:481 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:490 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "امنیت"
 
-#: apps/base/templates/components.scm:482 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:491 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "گرافیک"
 
-#: apps/base/templates/components.scm:505
+#: apps/base/templates/components.scm:514
 msgid "Translate"
 msgstr "بازگردانی"
 
-#: apps/base/templates/components.scm:525
+#: apps/base/templates/components.scm:534
 msgid " (Page <1/> of <2/>)"
 msgstr " (صفحهٔ <1/> از <2/>)"
 
-#: apps/base/templates/components.scm:549
+#: apps/base/templates/components.scm:558
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "صفحهٔ <1/> از <2/>. رفتن به صفحه‌ای دیگر: "
 
@@ -1911,7 +1934,7 @@ msgid "<1>en</1>Requirements.html"
 msgstr "<1>en</1>Requirements.html"
 
 #: apps/download/templates/components.scm:25
-#: apps/download/templates/download-latest.scm:121
+#: apps/download/templates/download-latest.scm:130
 msgid "Download options:"
 msgstr "گزینه‌های بارگیری:"
 
@@ -1939,7 +1962,7 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/download/templates/download.scm:40
-#: apps/download/templates/download-latest.scm:153
+#: apps/download/templates/download-latest.scm:162
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Installer|Source code|Package manager"
@@ -2004,16 +2027,26 @@ msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
 msgstr ""
 "تصویر خام سامانهٔ گیکس قابل راه‌اندازی روی سخت‌افزار گنو/لینوکسی پاین‌بوک پرو."
 
-#: apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download-latest.scm:106
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for VisionFive2"
+msgstr "سامانهٔ گیکس گنو روی لینوکس برای VisionFive2"
+
+#: apps/download/templates/download-latest.scm:107
+msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
+msgstr ""
+"تصویر خام سامانهٔ گیکس قابل راهاندازی روی سختافزار گنو/لینوکسی VisionFive2."
+
+#: apps/download/templates/download-latest.scm:140
 msgid "Build details: "
 msgstr "جزییات ساخت: "
 
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:156
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr "بارگیری جدیدترین"
 
-#: apps/download/templates/download-latest.scm:149
+#: apps/download/templates/download-latest.scm:158
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
@@ -2021,13 +2054,13 @@ msgstr ""
 "بارگیری آخرین تصویرهای توسعهٔ سامانهٔ گیکس گنو،\n"
 "ساخته‌شده با سامانهٔ یکپارچگی پیوستهٔ کیراس."
 
-#: apps/download/templates/download-latest.scm:167
+#: apps/download/templates/download-latest.scm:176
 msgid "Download latest development images"
 msgstr "بارگیری آخرین تصویرها توسعه"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:170
+#: apps/download/templates/download-latest.scm:179
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "

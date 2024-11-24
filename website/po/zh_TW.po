@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210527\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-05 21:41+0200\n"
-"PO-Revision-Date: 2024-09-04 11:59+0000\n"
+"POT-Creation-Date: 2024-11-02 03:18Z\n"
+"PO-Revision-Date: 2024-11-11 23:14+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate."
 "fedoraproject.org/projects/guix/website/zh_Hant/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.7.1\n"
+"X-Generator: Weblate 5.8.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -386,8 +386,8 @@ msgstr "網站選單："
 #: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
-#: apps/download/templates/download-latest.scm:156
-#: apps/download/templates/download-latest.scm:161
+#: apps/download/templates/download-latest.scm:165
+#: apps/download/templates/download-latest.scm:170
 msgctxt "website menu"
 msgid "Download"
 msgstr "下載"
@@ -398,7 +398,7 @@ msgid "Standard"
 msgstr "標準版"
 
 #: apps/base/templates/components.scm:413
-#: apps/download/templates/download-latest.scm:162
+#: apps/download/templates/download-latest.scm:171
 msgctxt "website menu"
 msgid "Latest"
 msgstr "最新版"
@@ -1976,7 +1976,7 @@ msgid "<1>en</1>Requirements.html"
 msgstr "<1>zh-cn</1>Xu-Qiu-.html"
 
 #: apps/download/templates/components.scm:25
-#: apps/download/templates/download-latest.scm:121
+#: apps/download/templates/download-latest.scm:130
 msgid "Download options:"
 msgstr "下載選項："
 
@@ -2004,7 +2004,7 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/download/templates/download.scm:40
-#: apps/download/templates/download-latest.scm:153
+#: apps/download/templates/download-latest.scm:162
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Installer|Source code|Package manager"
@@ -2075,16 +2075,25 @@ msgstr "適用於 Pinebook Pro 的 Linux 上的 GNU Guix 系統"
 msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
 msgstr "適用於 Pinebook Pro 的 Linux 核心 Guix 系統可引導基礎映像。"
 
-#: apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download-latest.scm:106
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for VisionFive2"
+msgstr "適用於昉·星光 2 的 Linux 上的 GNU Guix 系統"
+
+#: apps/download/templates/download-latest.scm:107
+msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
+msgstr "適用於 VisionFive 2 的 Linux 核心 Guix 系統可引導基礎映像。"
+
+#: apps/download/templates/download-latest.scm:140
 msgid "Build details: "
 msgstr "構建詳情： "
 
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:156
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr "下載最新版"
 
-#: apps/download/templates/download-latest.scm:149
+#: apps/download/templates/download-latest.scm:158
 #, fuzzy
 #| msgid ""
 #| "Download latest GNU Guix System images built by the Cuirass continuous\n"
@@ -2096,7 +2105,7 @@ msgstr ""
 "下載由 Cuirass 持續整合系統構建的\n"
 "最新版 GNU Guix 系統映像。"
 
-#: apps/download/templates/download-latest.scm:167
+#: apps/download/templates/download-latest.scm:176
 #, fuzzy
 #| msgid "Download latest images"
 msgid "Download latest development images"
@@ -2104,7 +2113,7 @@ msgstr "下載最新版映像"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:170
+#: apps/download/templates/download-latest.scm:179
 #, fuzzy
 #| msgid ""
 #| "Download latest GNU Guix System images built by the "

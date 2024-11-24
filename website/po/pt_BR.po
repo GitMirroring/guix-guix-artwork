@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-06 03:18Z\n"
-"PO-Revision-Date: 2024-10-16 15:12+0000\n"
+"POT-Creation-Date: 2024-11-02 03:18Z\n"
+"PO-Revision-Date: 2024-11-14 22:56+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
 "projects/guix/website/pt_BR/>\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.7.2\n"
+"X-Generator: Weblate 5.8.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -106,7 +106,7 @@ msgstr ""
 #: apps/base/templates/home.scm:74
 msgctxt "button"
 msgid "FEATURES"
-msgstr "CARACTERÍSTICAS."
+msgstr "CARACTERÍSTICAS"
 
 #. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
@@ -221,9 +221,9 @@ msgid ""
 "Use Guile Scheme APIs, including high-level embedded domain-specific "
 "languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
-"Use APIs do Guile Scheme, incluindo linguagens específicas de domínio (EDSLs)"
-" incorporadas de alto nível para definir pacotes e configurações de todo o "
-"sistema."
+"Use APIs do Guile Scheme, incluindo linguagens específicas de domínio "
+"(EDSLs) incorporadas de alto nível para definir pacotes e configurações de "
+"todo o sistema."
 
 #: apps/base/templates/home.scm:218
 msgctxt "button"
@@ -389,7 +389,7 @@ msgstr "Início"
 
 #: apps/base/templates/components.scm:157
 msgid "archive"
-msgstr "arquivo"
+msgstr "arquivamento"
 
 #: apps/base/templates/components.scm:392
 msgctxt "website menu"
@@ -403,8 +403,8 @@ msgstr "website menu:"
 #: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
-#: apps/download/templates/download-latest.scm:156
-#: apps/download/templates/download-latest.scm:161
+#: apps/download/templates/download-latest.scm:165
+#: apps/download/templates/download-latest.scm:170
 msgctxt "website menu"
 msgid "Download"
 msgstr "Baixar"
@@ -415,7 +415,7 @@ msgid "Standard"
 msgstr "Padrão"
 
 #: apps/base/templates/components.scm:413
-#: apps/download/templates/download-latest.scm:162
+#: apps/download/templates/download-latest.scm:171
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Mais recente"
@@ -2106,7 +2106,7 @@ msgid "<1>en</1>Requirements.html"
 msgstr "<1>pt-br</1>Requisitos.html"
 
 #: apps/download/templates/components.scm:25
-#: apps/download/templates/download-latest.scm:121
+#: apps/download/templates/download-latest.scm:130
 msgid "Download options:"
 msgstr "Opções de download:"
 
@@ -2134,7 +2134,7 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/download/templates/download.scm:40
-#: apps/download/templates/download-latest.scm:153
+#: apps/download/templates/download-latest.scm:162
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Installer|Source code|Package manager"
@@ -2209,16 +2209,25 @@ msgstr "Sistema GNU Guix no Linux para Pinebook Pro"
 msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
 msgstr "Imagem bruta inicializável do sistema Guix no Linux para Pinebook Pro."
 
-#: apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download-latest.scm:106
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for VisionFive2"
+msgstr "Sistema GNU Guix no Linux para VisionFive2"
+
+#: apps/download/templates/download-latest.scm:107
+msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
+msgstr "Imagem bruta inicializável do sistema Guix no Linux para VisionFive2."
+
+#: apps/download/templates/download-latest.scm:140
 msgid "Build details: "
 msgstr "Detalhes da compilação: "
 
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:156
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr "Baixar versão mais recente"
 
-#: apps/download/templates/download-latest.scm:149
+#: apps/download/templates/download-latest.scm:158
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
@@ -2227,13 +2236,13 @@ msgstr ""
 "construídas\n"
 "pelo sistema de integração contínua Cuirass."
 
-#: apps/download/templates/download-latest.scm:167
+#: apps/download/templates/download-latest.scm:176
 msgid "Download latest development images"
 msgstr "Baixar versão mais recente das imagens de desenvolvimento"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:170
+#: apps/download/templates/download-latest.scm:179
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "

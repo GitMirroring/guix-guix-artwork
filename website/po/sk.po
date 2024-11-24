@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-05 21:41+0200\n"
-"PO-Revision-Date: 2024-09-04 11:59+0000\n"
+"POT-Creation-Date: 2024-11-02 03:18Z\n"
+"PO-Revision-Date: 2024-11-11 23:14+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/guix/"
 "website/sk/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.7.1\n"
+"X-Generator: Weblate 5.8.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -81,19 +81,23 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
+"GNU Guix je <1>správca balíkov<1.1>en</1.1><1.2>Package-Management.html</1."
+"2></1> pre systémy GNU/Linux. <2>Rozširuje možnosti vplyvu</2> používateľov "
+"na ich všeobecne či zvláštne zamerané výpočtové prostredia, a taktiež "
+"zjednodušuje ich <3>opakovateľnosť v čase<3.1>en</3.1><3.2>Invoking-guix-"
+"time_002dmachine.html</3.2></3> a <4>nasadenie<4.1>en</4.1><4.2>Invoking-"
+"guix-deploy.html</4.2></4> na jedno, či viacero zariadení."
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
 msgid "FEATURES"
-msgstr ""
+msgstr "VLASTNOSTI"
 
 #. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
 #: apps/base/templates/home.scm:77
-#, fuzzy
-#| msgid "<1>en</1>Requirements.html"
 msgid "<1>en</1>Features.html"
-msgstr "<1>en</1>Requirements.html"
+msgstr "<1>en</1>Features.html"
 
 #: apps/base/templates/home.scm:81 apps/base/templates/home.scm:305
 #: apps/base/templates/home.scm:335
@@ -108,30 +112,30 @@ msgstr "ZAPOJIŤ SA"
 
 #: apps/base/templates/home.scm:98
 msgid "Give Users Control"
-msgstr ""
+msgstr "Rozšíriť možnosti vplyvu používateľa"
 
 #: apps/base/templates/home.scm:99
 msgid ""
 "Users on the same machine can manage their own packages independently from "
 "each other, without superuser privileges."
 msgstr ""
+"Používatelia rovnakého zariadenia môžu svoje balíky spravovať každý "
+"samostatne, bez správcovských povolení."
 
 #: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
 msgctxt "button"
 msgid "LEARN MORE"
-msgstr ""
+msgstr "DOZVEDIEŤ SA VIAC"
 
 #. TRANSLATORS: Package Management is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:105
-#, fuzzy
-#| msgid "<1>en</1>Requirements.html"
 msgid "<1>en</1>Package-Management.html"
-msgstr "<1>en</1>Requirements.html"
+msgstr "<1>en</1>Package-Management.html"
 
 #: apps/base/templates/home.scm:122
 msgid "Reproducible Outputs"
-msgstr ""
+msgstr "Opakovateľné výsledky"
 
 #: apps/base/templates/home.scm:123
 msgid ""
@@ -142,105 +146,98 @@ msgid ""
 "Reproducible_builds</2> shell environments, containers and systems for "
 "different computing needs."
 msgstr ""
+"Guix poskytuje <1>tisíce balíkov</1> vrátane prostredí pracovnej plochy, "
+"aplikácií, systémových nástrojov, programovacích jazykov a ich údajov, či "
+"iných číslicových diel predstavujúcich kúsky stavebnice pre tvorbu "
+"<2>opakovateľných<2.1/>https://en.wikipedia.org/wiki/Reproducible_builds</2> "
+"prostredí príkazového riadka, kontajnerov a systémov pre rôzne výpočtové "
+"potreby."
 
 #. TRANSLATORS: Defining Packages is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:142
 msgid "Package<1>en</1><2>Defining-Packages.html</2>"
-msgstr ""
+msgstr "Balík<1>en</1><2>Defining-Packages.html</2>"
 
 #. TRANSLATORS: Invoking guix shell is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:152
 msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
-msgstr ""
+msgstr "Prostredie príkazového riadka<1>en</1><2>Invoking-guix-shell.html</2>"
 
 #. TRANSLATORS: Invoking guix container is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:162
 msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
-msgstr ""
+msgstr "Kontajner<1>en</1><2>Invoking-guix-container.html</2>"
 
 #. TRANSLATORS: System Configuration is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:172
-#, fuzzy
-#| msgid "<1>en</1>System-Installation.html"
 msgid "Systems<1>en</1><2>System-Configuration.html</2>"
-msgstr "<1>en</1>System-Installation.html"
+msgstr "Systémy<1>en</1><2>System-Configuration.html</2>"
 
 #: apps/base/templates/home.scm:184
 msgid "Build an environment today"
-msgstr ""
+msgstr "Vytvorte prostredie už dnes"
 
 #. TRANSLATORS: Invoking guix time-machine is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:188
 msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
-msgstr ""
+msgstr "Zopakujte v čase<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
 
 #. TRANSLATORS: The * indicates there's more information in another place.
 #: apps/base/templates/home.scm:192
 msgid "Get the same environment in the future<1>*</1>"
-msgstr ""
+msgstr "Obdržte rovnaké prostredie aj v budúcnosti<1>*</1>"
 
 #: apps/base/templates/home.scm:200
-#, fuzzy
-#| msgctxt "button"
-#| msgid "ALL PACKAGES"
 msgctxt "button"
 msgid "EXPLORE PACKAGES"
-msgstr "VŠETKY BALÍKY"
+msgstr "PREHLIADAŤ BALÍKY"
 
 #: apps/base/templates/home.scm:213
 msgid "One Language for Everything"
-msgstr ""
+msgstr "Jeden jazyk pre všetko"
 
 #: apps/base/templates/home.scm:214
-#, fuzzy
-#| msgid ""
-#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
-#| "level embedded domain-specific languages (EDSLs) to <3>define "
-#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
-#| "html</4.2></4>."
 msgid ""
 "Use Guile Scheme APIs, including high-level embedded domain-specific "
 "languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
-"<1>Prispôsobiteľný.</1> Poskytuje <2>Guile Scheme</2> API, vrátane "
-"vysokoúrovňových vstavaných doménovo-špecifických programovacích jazykov "
-"(EDSL) na <3>vytváranie balíkov<3.1>en</3.1><3.2>Defining-Packages."
-"html</3.2></3> ale aj <4>celých systémov<4.1>en</4.1><4.2>System-"
-"Configuration.html</4.2></4>."
+"Používajte rozhrania zapísané v Guile Scheme, vrátane vysokoúrovňových "
+"vstavaných účelovo vytvorených programovacích jazykov (EDSL) na vytváranie "
+"balíkov a celých systémov."
 
 #: apps/base/templates/home.scm:218
 msgctxt "button"
 msgid "CHECK THE API"
-msgstr ""
+msgstr "PREZRIEŤ SI ROZHRANIE"
 
 #. TRANSLATORS: Programming Interface is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:221
-#, fuzzy
-#| msgid "<1>en</1>Binary-Installation.html"
 msgid "<1>en</1>Programming-Interface.html"
-msgstr "<1>en</1>Binary-Installation.html"
+msgstr "<1>en</1>Programming-Interface.html"
 
 #: apps/base/templates/home.scm:227
 msgctxt "button"
 msgid "WHAT'S GUILE"
-msgstr ""
+msgstr "ČO JE GUILE"
 
 #: apps/base/templates/home.scm:244
 msgid "All of It, Free Software"
-msgstr ""
+msgstr "Všetko je to slobodné programové vybavenie"
 
 #: apps/base/templates/home.scm:245
 msgid ""
 "Guix is a GNU Project—which respects the freedom of computer users. You are "
 "free to use, study, modify, and share Guix and all the packages it provides."
 msgstr ""
+"Guix je GNU projekt s úctou voči slobode používateľov. Guix môžete voľne "
+"používať, učiť sa o ňom, upravovať ho a zdieľať, ako aj všetky balíky, ktoré "
+"poskytuje."
 
 #: apps/base/templates/home.scm:250
 msgid "philosophy/free-sw.en.html"
@@ -276,35 +273,33 @@ msgid "ALL FIELDS..."
 msgstr "VŠETKY OBLASTI..."
 
 #: apps/base/templates/home.scm:300
-#, fuzzy
-#| msgctxt "website menu"
-#| msgid "Guix"
 msgid "Get Guix"
-msgstr "Guix"
+msgstr "Získať Guix"
 
 #: apps/base/templates/home.scm:301
 msgid ""
 "You can use Guix on top of any GNU/Linux distribution of your preference. It "
 "won't clash with your distro's package manager."
 msgstr ""
+"Guix môžete používať na ľubovoľnej distribúcii GNU/Linuxu. Nebude zasahovať "
+"do správcu balíkov vašej distribúcie."
 
 #: apps/base/templates/home.scm:322
-#, fuzzy
-#| msgctxt "download page title"
-#| msgid "GNU Guix System on Linux"
 msgid "Get the Guix System"
-msgstr "Systém GNU Guix na Linuxe"
+msgstr "Získať systém Guix"
 
 #: apps/base/templates/home.scm:323
 msgid ""
 "A complete GNU operating system harnessing all the capabilities of the Guix "
 "software. Spawned by Guix itself."
 msgstr ""
+"Úplný GNU operačný systém so všetkými možnosťami programového vybavenia "
+"Guix. Vytvorený samotným Guixom."
 
 #: apps/base/templates/home.scm:326
 msgctxt "button"
 msgid "OVERVIEW"
-msgstr ""
+msgstr "PREHĽAD"
 
 #. TRANSLATORS: System installation is a section name in the
 #. English (en) manual.
@@ -392,8 +387,8 @@ msgstr "ponuka stránky:"
 #: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
-#: apps/download/templates/download-latest.scm:156
-#: apps/download/templates/download-latest.scm:161
+#: apps/download/templates/download-latest.scm:165
+#: apps/download/templates/download-latest.scm:170
 msgctxt "website menu"
 msgid "Download"
 msgstr "Stiahnuť"
@@ -404,7 +399,7 @@ msgid "Standard"
 msgstr "Stabilné vydanie"
 
 #: apps/base/templates/components.scm:413
-#: apps/download/templates/download-latest.scm:162
+#: apps/download/templates/download-latest.scm:171
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Najnovšie vydanie"
@@ -2079,7 +2074,7 @@ msgid "<1>en</1>Requirements.html"
 msgstr "<1>en</1>Requirements.html"
 
 #: apps/download/templates/components.scm:25
-#: apps/download/templates/download-latest.scm:121
+#: apps/download/templates/download-latest.scm:130
 msgid "Download options:"
 msgstr "Možnosti stiahnutia:"
 
@@ -2108,7 +2103,7 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/download/templates/download.scm:40
-#: apps/download/templates/download-latest.scm:153
+#: apps/download/templates/download-latest.scm:162
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Installer|Source code|Package manager"
@@ -2181,16 +2176,25 @@ msgstr "Systém GNU Guix na Linuxe pre Pinebook Pro"
 msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
 msgstr "Malý spustiteľný obraz systému Guix na Linuxe pre Pinebook Pro."
 
-#: apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download-latest.scm:106
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for VisionFive2"
+msgstr "Systém GNU Guix na Linuxe pre VisionFive2"
+
+#: apps/download/templates/download-latest.scm:107
+msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
+msgstr "Malý spustiteľný obraz systému Guix na Linuxe pre VisionFive2."
+
+#: apps/download/templates/download-latest.scm:140
 msgid "Build details: "
 msgstr "Podrobnosti o zostavení: "
 
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:156
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr "Stiahnuť najnovšie vydanie"
 
-#: apps/download/templates/download-latest.scm:149
+#: apps/download/templates/download-latest.scm:158
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
@@ -2198,13 +2202,13 @@ msgstr ""
 "Stiahnuť najnovšie vývojové obrazy systému GNU Guix zostavené\n"
 "systémom priebežnej integrácie Cuirass."
 
-#: apps/download/templates/download-latest.scm:167
+#: apps/download/templates/download-latest.scm:176
 msgid "Download latest development images"
 msgstr "Stiahnuť najnovšie vývojové obrazy"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:170
+#: apps/download/templates/download-latest.scm:179
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "

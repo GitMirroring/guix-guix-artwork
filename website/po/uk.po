@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220219\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-06 03:18Z\n"
-"PO-Revision-Date: 2024-09-27 23:00+0000\n"
+"POT-Creation-Date: 2024-11-02 03:18Z\n"
+"PO-Revision-Date: 2024-11-11 23:14+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/guix/"
 "website/uk/>\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.7.2\n"
+"X-Generator: Weblate 5.8.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -393,8 +393,8 @@ msgstr "меню вебсайту:"
 #: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
-#: apps/download/templates/download-latest.scm:156
-#: apps/download/templates/download-latest.scm:161
+#: apps/download/templates/download-latest.scm:165
+#: apps/download/templates/download-latest.scm:170
 msgctxt "website menu"
 msgid "Download"
 msgstr "Завантаження"
@@ -405,7 +405,7 @@ msgid "Standard"
 msgstr "Стандартні"
 
 #: apps/base/templates/components.scm:413
-#: apps/download/templates/download-latest.scm:162
+#: apps/download/templates/download-latest.scm:171
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Найновіші"
@@ -2026,7 +2026,7 @@ msgid "<1>en</1>Requirements.html"
 msgstr "<1>en</1>Requirements.html"
 
 #: apps/download/templates/components.scm:25
-#: apps/download/templates/download-latest.scm:121
+#: apps/download/templates/download-latest.scm:130
 msgid "Download options:"
 msgstr "Варіанти завантаження:"
 
@@ -2054,7 +2054,7 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/download/templates/download.scm:40
-#: apps/download/templates/download-latest.scm:153
+#: apps/download/templates/download-latest.scm:162
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Installer|Source code|Package manager"
@@ -2127,16 +2127,25 @@ msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
 msgstr ""
 "Завантажувальний raw-образ Guix System на основі Linux для Pinebook Pro."
 
-#: apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download-latest.scm:106
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for VisionFive2"
+msgstr "GNU Guix System на Linux для VisionFive2"
+
+#: apps/download/templates/download-latest.scm:107
+msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
+msgstr "Завантажувальний raw-образ Guix System на основі Linux для VisionFive2."
+
+#: apps/download/templates/download-latest.scm:140
 msgid "Build details: "
 msgstr "Дані збірки: "
 
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:156
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr "Найновіші завантаження"
 
-#: apps/download/templates/download-latest.scm:149
+#: apps/download/templates/download-latest.scm:158
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
@@ -2144,13 +2153,13 @@ msgstr ""
 "Завантажте найновіші розробницькі образи GNU Guix System, зібрані системою "
 "неперервної інтеграції Cuirass."
 
-#: apps/download/templates/download-latest.scm:167
+#: apps/download/templates/download-latest.scm:176
 msgid "Download latest development images"
 msgstr "Завантажити найновіший розробницький образ"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:170
+#: apps/download/templates/download-latest.scm:179
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "

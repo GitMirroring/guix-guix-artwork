@@ -7,12 +7,14 @@
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
 # solymr f <onurfidangul@gmail.com>, 2023.
+# ferdi sargun <sargunferdi@gmail.com>, 2024.
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210124\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-03 03:18Z\n"
-"PO-Revision-Date: 2024-09-04 11:59+0000\n"
+"POT-Creation-Date: 2024-11-02 03:18Z\n"
+"PO-Revision-Date: 2024-11-11 23:14+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Turkish <https://translate.fedoraproject.org/projects/guix/"
 "website/tr/>\n"
@@ -21,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.7.1\n"
+"X-Generator: Weblate 5.8.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -90,13 +92,11 @@ msgstr ""
 #: apps/base/templates/home.scm:74
 msgctxt "button"
 msgid "FEATURES"
-msgstr ""
+msgstr "ÖZELLİKLER"
 
 #. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
 #: apps/base/templates/home.scm:77
-#, fuzzy
-#| msgid "<1>en</1>Requirements.html"
 msgid "<1>en</1>Features.html"
 msgstr "<1>en</1>Requirements.html"
 
@@ -113,30 +113,30 @@ msgstr "KATIL"
 
 #: apps/base/templates/home.scm:98
 msgid "Give Users Control"
-msgstr ""
+msgstr "Kullanıcılara Kontrol Verin"
 
 #: apps/base/templates/home.scm:99
 msgid ""
 "Users on the same machine can manage their own packages independently from "
 "each other, without superuser privileges."
 msgstr ""
+"Aynı makinedeki kullanıcılar, süper kullanıcı ayrıcalıklarına sahip olmadan, "
+"birbirlerinden bağımsız olarak kendi paketlerini yönetebilirler."
 
 #: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
 msgctxt "button"
 msgid "LEARN MORE"
-msgstr ""
+msgstr "DAHA FAZLA BİLGİ EDİN"
 
 #. TRANSLATORS: Package Management is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:105
-#, fuzzy
-#| msgid "<1>en</1>Requirements.html"
 msgid "<1>en</1>Package-Management.html"
-msgstr "<1>en</1>Requirements.html"
+msgstr "<1>en</1>Package-Management.html"
 
 #: apps/base/templates/home.scm:122
 msgid "Reproducible Outputs"
-msgstr ""
+msgstr "Üretilebilir Çıktılar"
 
 #: apps/base/templates/home.scm:123
 msgid ""
@@ -346,8 +346,8 @@ msgctxt "button"
 msgid "ALL CONTACT MEDIA"
 msgstr "TÜM İLETİŞİM ORTAMI"
 
-#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:474
-#: apps/base/templates/components.scm:477 apps/base/templates/about.scm:27
+#: apps/base/templates/theme.scm:19 apps/base/templates/components.scm:483
+#: apps/base/templates/components.scm:486 apps/base/templates/about.scm:27
 #: apps/base/templates/about.scm:30 apps/base/templates/contact.scm:26
 #: apps/base/templates/contribute.scm:26 apps/base/templates/graphics.scm:24
 #: apps/base/templates/security.scm:31
@@ -398,8 +398,8 @@ msgstr "Web site menüsü:"
 #: apps/base/templates/components.scm:404
 #: apps/download/templates/download.scm:43
 #: apps/download/templates/download.scm:47
-#: apps/download/templates/download-latest.scm:156
-#: apps/download/templates/download-latest.scm:161
+#: apps/download/templates/download-latest.scm:165
+#: apps/download/templates/download-latest.scm:170
 msgctxt "website menu"
 msgid "Download"
 msgstr "İndir"
@@ -410,7 +410,7 @@ msgid "Standard"
 msgstr "Standart"
 
 #: apps/base/templates/components.scm:413
-#: apps/download/templates/download-latest.scm:162
+#: apps/download/templates/download-latest.scm:171
 msgctxt "website menu"
 msgid "Latest"
 msgstr "Güncel"
@@ -431,55 +431,78 @@ msgctxt "website menu"
 msgid "GNU Guix Manual <1/>"
 msgstr "GNU Guix Kılavuzu <1/>"
 
+#. TRANSLATORS: This is the stable manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
 #: apps/base/templates/components.scm:429
+msgid "manual/en/"
+msgstr ""
+
+#: apps/base/templates/components.scm:430
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
 msgstr "GNU Guix Kılavuzu (güncel)"
 
-#: apps/base/templates/components.scm:432
+#. TRANSLATORS: This is the latest manual link in
+#. the header bar.  Please choose the English (en)
+#. manual or a more appropriate translation.
+#: apps/base/templates/components.scm:435
+msgid "manual/devel/en/"
+msgstr ""
+
+#: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Guix Reference Card"
 msgstr "Guix Referans Kataloğu"
 
-#: apps/base/templates/components.scm:435
-#: apps/base/templates/components.scm:464 apps/media/templates/video.scm:46
+#: apps/base/templates/components.scm:441
+#: apps/base/templates/components.scm:473 apps/media/templates/video.scm:46
 #: apps/media/templates/video.scm:50 apps/media/templates/video-list.scm:34
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
 msgstr "Videolar"
 
-#: apps/base/templates/components.scm:438
+#: apps/base/templates/components.scm:442
 msgctxt "website menu"
 msgid "Cookbook"
 msgstr "Tarif kitabı"
 
-#: apps/base/templates/components.scm:441
+#. TRANSLATORS: This is the cookbook link in
+#. the header bar.  Please choose the English (en)
+#. cookbook or a more appropriate translation.
+#: apps/base/templates/components.scm:447
+#, fuzzy
+#| msgid "Cookbook"
+msgid "cookbook/en/"
+msgstr "Tarif kitabı"
+
+#: apps/base/templates/components.scm:450
 msgctxt "website menu"
 msgid "GNU Manuals"
 msgstr "GNU Kılavuzları"
 
-#: apps/base/templates/components.scm:445
+#: apps/base/templates/components.scm:454
 msgctxt "website menu"
 msgid "Wiki"
 msgstr "Viki"
 
-#: apps/base/templates/components.scm:448
+#: apps/base/templates/components.scm:457
 msgctxt "website menu"
 msgid "IRC Chat"
 msgstr "IRC Sohbet"
 
-#: apps/base/templates/components.scm:451
+#: apps/base/templates/components.scm:460
 msgctxt "website menu"
 msgid "Mailing Lists"
 msgstr "Posta Listesi"
 
-#: apps/base/templates/components.scm:456
+#: apps/base/templates/components.scm:465
 msgctxt "website menu"
 msgid "Packages"
 msgstr "Paketler"
 
-#: apps/base/templates/components.scm:457 apps/blog/templates/post-list.scm:34
+#: apps/base/templates/components.scm:466 apps/blog/templates/post-list.scm:34
 #: apps/blog/templates/post-list.scm:40 apps/blog/templates/post.scm:30
 #: apps/blog/templates/post.scm:36 apps/blog/templates/tag.scm:38
 #: apps/blog/templates/tag.scm:44
@@ -487,58 +510,58 @@ msgctxt "website menu"
 msgid "Blog"
 msgstr "Blog"
 
-#: apps/base/templates/components.scm:459
+#: apps/base/templates/components.scm:468
 #: apps/media/templates/screenshot.scm:28
 #: apps/media/templates/screenshots-overview.scm:25
 msgctxt "website menu"
 msgid "Media"
 msgstr "Medya"
 
-#: apps/base/templates/components.scm:467
+#: apps/base/templates/components.scm:476
 msgctxt "website menu"
 msgid "Screenshots"
 msgstr "Ekran görüntüleri"
 
-#: apps/base/templates/components.scm:470
+#: apps/base/templates/components.scm:479
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Yayınlar"
 
-#: apps/base/templates/components.scm:472 apps/base/templates/donate.scm:26
+#: apps/base/templates/components.scm:481 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
 msgctxt "website menu"
 msgid "Donate"
 msgstr "Bağış"
 
-#: apps/base/templates/components.scm:479 apps/base/templates/contact.scm:31
+#: apps/base/templates/components.scm:488 apps/base/templates/contact.scm:31
 msgctxt "website menu"
 msgid "Contact"
 msgstr "İletişim"
 
-#: apps/base/templates/components.scm:480 apps/base/templates/contribute.scm:30
+#: apps/base/templates/components.scm:489 apps/base/templates/contribute.scm:30
 msgctxt "website menu"
 msgid "Contribute"
 msgstr "Katkı"
 
-#: apps/base/templates/components.scm:481 apps/base/templates/security.scm:34
+#: apps/base/templates/components.scm:490 apps/base/templates/security.scm:34
 msgctxt "website menu"
 msgid "Security"
 msgstr "Güvenlik"
 
-#: apps/base/templates/components.scm:482 apps/base/templates/graphics.scm:27
+#: apps/base/templates/components.scm:491 apps/base/templates/graphics.scm:27
 msgctxt "website menu"
 msgid "Graphics"
 msgstr "Görseller"
 
-#: apps/base/templates/components.scm:505
+#: apps/base/templates/components.scm:514
 msgid "Translate"
 msgstr "Çevir"
 
-#: apps/base/templates/components.scm:525
+#: apps/base/templates/components.scm:534
 msgid " (Page <1/> of <2/>)"
 msgstr " (Sayfa <1/> <2/>)"
 
-#: apps/base/templates/components.scm:549
+#: apps/base/templates/components.scm:558
 msgid "Page <1/> of <2/>. Go to another page: "
 msgstr "Sayfa <1/> <2/>. Başka bir sayfaya git: "
 
@@ -2056,7 +2079,7 @@ msgid "<1>en</1>Requirements.html"
 msgstr "<1>en</1>Requirements.html"
 
 #: apps/download/templates/components.scm:25
-#: apps/download/templates/download-latest.scm:121
+#: apps/download/templates/download-latest.scm:130
 msgid "Download options:"
 msgstr "İndirme seçenekleri:"
 
@@ -2084,7 +2107,7 @@ msgstr ""
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/download/templates/download.scm:40
-#: apps/download/templates/download-latest.scm:153
+#: apps/download/templates/download-latest.scm:162
 msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Installer|Source code|Package manager"
@@ -2157,16 +2180,26 @@ msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
 msgstr ""
 "Pinebook pro için önyüklenebilir ham görüntüyü Guix System on Linux sağlar."
 
-#: apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download-latest.scm:106
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for VisionFive2"
+msgstr "VisionFive2 için Linux'ta GNU Guix Sistemi"
+
+#: apps/download/templates/download-latest.scm:107
+msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
+msgstr ""
+"VisionFive2 için önyüklenebilir ham görüntüyü Guix System on Linux sağlar."
+
+#: apps/download/templates/download-latest.scm:140
 msgid "Build details: "
 msgstr "Derleme detayları: "
 
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:156
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr "Günceli indir"
 
-#: apps/download/templates/download-latest.scm:149
+#: apps/download/templates/download-latest.scm:158
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
@@ -2174,13 +2207,13 @@ msgstr ""
 "En son geliştirme sürümü GNU Guix System görüntülerini indirin\n"
 "Cuirass sürekli entegrasyon sistemi tarafından."
 
-#: apps/download/templates/download-latest.scm:167
+#: apps/download/templates/download-latest.scm:176
 msgid "Download latest development images"
 msgstr "geliştirme sürümü imajını indir"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:170
+#: apps/download/templates/download-latest.scm:179
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "
