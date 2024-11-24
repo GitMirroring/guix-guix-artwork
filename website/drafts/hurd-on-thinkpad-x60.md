@@ -404,8 +404,12 @@ that](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg00925.html)
 [in
 Guix](https://lists.gnu.org/archive/html/guix-patches/2024-11/msg01326.html)
 and [have made some
-progress](https://todon.nl/@janneke/113457925305954698); more on that
-in another post.  Other interesting task for Guix include:
+progress](https://todon.nl/@janneke/113457925305954698);
+
+![Hello Guix 64bit Hurd](/static/blog/img/hello-guix-x86_64-gnu.png)
+
+more on that in another post.  Other interesting task for Guix
+include:
 
    * Have `guix system reconfigure` work on the Hurd,
    * Figure out WiFi support with NetDDE (and add it to installer!),
