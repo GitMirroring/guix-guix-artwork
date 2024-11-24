@@ -1,6 +1,6 @@
 title: Guix/Hurd on a Thinkpad X60
 subtitle: four years of progress
-date: 2024-11-24 12:00
+date: 2024-11-24 18:00
 author: Janneke Nieuwenhuizen
 slug: hurd-on-thinkpad
 tags: GNU/Hurd
