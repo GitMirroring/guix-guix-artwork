@@ -446,3 +446,18 @@ speed up development and make it a very nice experience.
 Join `#guix` and `#hurd` on
 [`libera.chat`](https://guix.gnu.org/en/contact/irc/) or the [mailing
 lists](https://guix.gnu.org/en/contact) and get involved!
+
+##### Addendum
+
+It [has been brought to our
+attention](https://lists.gnu.org/archive/html/guix-devel/2024-11/msg00276.html)
+that people haven't heard that [Debian
+GNU/Hurd](https://wiki.debian.org/Debian_GNU/Hurd) has been a reality
+for some years now.  While Guix GNU/Hurd has an exciting future,
+please be aware that it lacks many packages and services, including
+Xorg.  If you would simply like to install the Hurd on bare metal
+running your favorite window manager (eg: i3, icewm, etc.)  or
+lightweight desktop environment (Xfce) right now, then [installing
+Debian
+GNU/Hurd](https://cdimage.debian.org/cdimage/ports/latest/hurd-i386/20220824/)
+is a good choice.  Though we hope to catch up to them soon!
