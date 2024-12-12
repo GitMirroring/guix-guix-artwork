@@ -3,7 +3,7 @@ title: GNU Shepherd user services
 date: 2020-05-17 20:00:00
 author: Efraim Flashner
 slug: gnu-shepherd-user-services
-tags: Scheme API, shepherd
+tags: Scheme API, Shepherd
 ---
 
 One of the things which sets Guix apart from other GNU/Linux

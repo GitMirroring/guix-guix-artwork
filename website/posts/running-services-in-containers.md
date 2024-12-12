@@ -1,7 +1,7 @@
 title: Running system services in containers
 date: 2017-04-14 14:45
 author: Ludovic Courtès
-tags: System services, Containers, Init system, shepherd, Security
+tags: System services, Containers, Init system, Shepherd, Security
 ---
 
 At FOSDEM, in the awesome
