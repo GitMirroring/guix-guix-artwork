@@ -1,5 +1,5 @@
 title: Adding a fully-bootstrapped Mono
-date: 2024-12-28 04:17
+date: 2024-12-29 23:00:00
 author: unmush
 tags: Bootstrapping, Reproducible builds, Security
 ---
