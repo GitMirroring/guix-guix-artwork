@@ -2,7 +2,7 @@ title: Take the Guix User and Contributor Survey
 slug: guix-user-contributor-survey-2024
 date: 2024-11-10 10:01:00
 author: Steve George
-tags: Community
+tags: Community, User Survey
 ---
 
 To understand the views of the Guix community we're running a survey that we'd
