@@ -2,7 +2,7 @@
   (use-modules (apps base templates components) (srfi srfi-19))
   `((title . "Guix User and Contributor Survey 2024: The Results (part 1)")
     (author . "Steve George")
-    (date unquote (make-date 0 0 0 0 15 01 2025 7200))
+    (date unquote (make-date 0 0 00 10 16 01 2025 7200))
     (tags unquote (list "Community"))
     (content
       (p "The results from the Guix User and Contributor Survey (2024) are in! This is the first time the Guix community has run this type of survey, and we're excited to share the results. The goal of the survey was to collect the views of both users and contributors, understanding how people adopt Guix, what they love and they're experiences contributing to the project.")
@@ -481,7 +481,7 @@
             (li "The survey produced great feedback from current and previous users on areas where the project can improve")
             (li "Around 67% of users were satisfied (or very satisfied) with their initial adoption experience")
             (li "Guix is essential or important for over a third of users, part of their environment for the next third, and being explored by the last 27% of users")))
-        (p "The next post will cover more of the survey - which parts of Guix are most used, what sorts of deployments are being used, architectures and drivers details, and how users view contributing to the project financially.")
+        (p "The next post will cover more of the survey — which parts of Guix are most used, what sorts of deployments are being used, architectures and drivers details, and how users view contributing to the project financially.")
 
     ) ;; end of content
     ) ;; end of list
