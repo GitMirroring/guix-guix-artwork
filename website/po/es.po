@@ -8,9 +8,10 @@
 # Alejandro Alcaide <alex@blueselene.com>, 2022.
 # Alvaro Tejero Cantero <alvarot@gmail.com>, 2022.
 # Luis Felipe López Acevedo <luis.felipe.la@protonmail.com>, 2022, 2023.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024, 2025.
 # Julen Sansó <julensanso@gmail.com>, 2023.
 # Jason Blackwell <blackwell@disroot.org>, 2024.
+# not-available not-available <switz@francemel.fr>, 2025.
 #
 # * Se usa blog como término literal cuando no existe otra alternativa.
 # * Feed se traduce como tablón [de anuncios] cuando es posible.
@@ -19,7 +20,7 @@ msgstr ""
 "Project-Id-Version: guix-website 20201117\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2024-11-11 23:14+0000\n"
+"PO-Revision-Date: 2025-01-19 14:43+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Spanish <https://translate.fedoraproject.org/projects/guix/"
 "website/es/>\n"
@@ -28,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.9.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -50,10 +51,10 @@ msgid ""
 "   works, improve it, and share it with the whole world."
 msgstr ""
 "Guix es una distribución del sistema operativo GNU.\n"
-"   Guix es tecnología que respeta la libertad de computación de los "
-"usuarios.\n"
-"   Es libre de ejecutar el sistema con cualquier propósito, estudiar\n"
-"   cómo funciona, mejorarlo y compartirlo con el mundo entero."
+"   Guix es tecnología que respeta la libertad de los usuarios de "
+"computadoras.\n"
+"   Eres libre para ejecutar el sistema con cualquier propósito, estudiar\n"
+"   cómo funciona, mejorarlo y distribuirlo con el mundo entero."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
@@ -70,10 +71,9 @@ msgid ""
 "Guix package manager|GNU Guile|Guile Scheme|Transactional upgrades|"
 "Functional package management|Reproducibility"
 msgstr ""
-"GNU|Linux|Unix|Free software|Software libre|Sistema operativo|GNU Hurd|"
-"Gestor de Paquetes GNU Guix|GNU Guile|Guile Scheme|Actualizaciones "
-"transaccionales|Gestión de paquetes funcional|Gestor de paquetes funcional|"
-"Reproducibilidad"
+"GNU|Linux|Unix|Free software|Software libre|Sistema operativo|GNU "
+"Hurd|GNU|Guix|gestor de paquetes|GNU Guile|Guile Scheme|Actualizaciones "
+"transaccionales|Gestor de paquetes funcional|Reproducibilidad"
 
 #: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
 msgctxt "website menu"
@@ -94,11 +94,18 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
+"GNU Guix es un <1>gestor de paquetes<1.1>es</1.1><1.2>Gestion-de-"
+"paquetes.html</1.2></1> para sistemas GNU con Linux. Está diseñado para "
+"otorgar a los usuarios <2>más control</2> sobre sus computadoras de "
+"propósito general y en ambientes de computación especializada, haciendo más "
+"fácil <3>reproducir en el tiempo<3.1>es</3.1><3.2>Invocacion-de-guix-"
+"time_002dmachine.html</3.2></3> y <4>desplegar<4.1>es</4.1><4.2>Invocacion-"
+"de-guix-deploy.html</4.2></4> a uno o muchos dispositivos."
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
 msgid "FEATURES"
-msgstr ""
+msgstr "CARACTERÍSTICAS"
 
 #. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
@@ -119,18 +126,20 @@ msgstr "CONTRIBUIR"
 
 #: apps/base/templates/home.scm:98
 msgid "Give Users Control"
-msgstr ""
+msgstr "Da el control a los usuarios"
 
 #: apps/base/templates/home.scm:99
 msgid ""
 "Users on the same machine can manage their own packages independently from "
 "each other, without superuser privileges."
 msgstr ""
+"Los usuarios de una misma máquina pueden gestionar sus propios paquetes "
+"independientemente unos de otros, sin privilegios de superusuario."
 
 #: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
 msgctxt "button"
 msgid "LEARN MORE"
-msgstr ""
+msgstr "APRENDE MÁS"
 
 #. TRANSLATORS: Package Management is a section name in the
 #. English (en) manual.
@@ -140,7 +149,7 @@ msgstr "<1>es</1>Gestion-de-paquetes.html"
 
 #: apps/base/templates/home.scm:122
 msgid "Reproducible Outputs"
-msgstr ""
+msgstr "Salidas reproducibles"
 
 #: apps/base/templates/home.scm:123
 msgid ""
@@ -151,24 +160,30 @@ msgid ""
 "Reproducible_builds</2> shell environments, containers and systems for "
 "different computing needs."
 msgstr ""
+"Guix proporciona <1>miles de paquetes</1> que incluyen entornos de "
+"escritorio, aplicaciones, herramientas de sistema, lenguajes de programación "
+"y sus datos y otros artefactos digitales que funcionan como bloques de "
+"construcción para crear entornos de shell, contenedores y sistemas para "
+"diferentes necesidades de computación <2>reproducibles<2.1/>https://"
+"en.wikipedia.org/wiki/Reproducible_builds</2>."
 
 #. TRANSLATORS: Defining Packages is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:142
 msgid "Package<1>en</1><2>Defining-Packages.html</2>"
-msgstr ""
+msgstr "Paquete<1>es</1><2>Definicion-de-paquetes.html</2>"
 
 #. TRANSLATORS: Invoking guix shell is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:152
 msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
-msgstr ""
+msgstr "Entorno Shell<1>es</1><2>Invoking-guix-shell.html</2>"
 
 #. TRANSLATORS: Invoking guix container is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:162
 msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
-msgstr ""
+msgstr "Contenedor<1>es</1><2>Invocacion-de-guix-container.html</2>"
 
 #. TRANSLATORS: System Configuration is a section name in the
 #. English (en) manual.
@@ -178,53 +193,42 @@ msgstr "Sistemas<1>es</1><2>Configuracion-del-sistema.html</2>"
 
 #: apps/base/templates/home.scm:184
 msgid "Build an environment today"
-msgstr ""
+msgstr "Construye un entorno hoy"
 
 #. TRANSLATORS: Invoking guix time-machine is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:188
 msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
 msgstr ""
+"Reproduce en tiempo<1>es</1><2>Invocacion-de-guix-time_002dmachine.html</2>"
 
 #. TRANSLATORS: The * indicates there's more information in another place.
 #: apps/base/templates/home.scm:192
 msgid "Get the same environment in the future<1>*</1>"
-msgstr ""
+msgstr "Obtenga el mismo entorno en el futuro<1>*</1>"
 
 #: apps/base/templates/home.scm:200
-#, fuzzy
-#| msgctxt "button"
-#| msgid "ALL PACKAGES"
 msgctxt "button"
 msgid "EXPLORE PACKAGES"
-msgstr "TODOS LOS PAQUETES"
+msgstr "EXPLORAR PAQUETES"
 
 #: apps/base/templates/home.scm:213
 msgid "One Language for Everything"
-msgstr ""
+msgstr "Un lenguaje para todo"
 
 #: apps/base/templates/home.scm:214
-#, fuzzy
-#| msgid ""
-#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
-#| "level embedded domain-specific languages (EDSLs) to <3>define "
-#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
-#| "html</4.2></4>."
 msgid ""
 "Use Guile Scheme APIs, including high-level embedded domain-specific "
 "languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
-"<1>Modificable.</1> Proporciona interfaces programáticas en <2>Guile "
-"Scheme</2>, incluyendo lenguajes embebidos de alto nivel (EDSL en inglés) "
-"para la <3>definición de paquetes<3.1>es</3.1><3.2>Definicion-de-paquetes."
-"html</3.2></3> y la <4>configuración completa del "
-"sistema<4.1>es</4.1><4.2>Configuracion-del-sistema.html</4.2></4>."
+"Utiliza las API de Guile Scheme, incluidos los lenguajes específicos de "
+"dominio embebido (EDSL) de alto nivel para definir paquetes y "
+"configuraciones de todo el sistema."
 
 #: apps/base/templates/home.scm:218
 msgctxt "button"
 msgid "CHECK THE API"
-msgstr ""
+msgstr "CONSULTA LA API"
 
 #. TRANSLATORS: Programming Interface is a section name in the
 #. English (en) manual.
@@ -235,17 +239,20 @@ msgstr "<1>es</1>Interfaz-programatica.html"
 #: apps/base/templates/home.scm:227
 msgctxt "button"
 msgid "WHAT'S GUILE"
-msgstr ""
+msgstr "QUÉ ES GUILE"
 
 #: apps/base/templates/home.scm:244
 msgid "All of It, Free Software"
-msgstr ""
+msgstr "Todo, software libre"
 
 #: apps/base/templates/home.scm:245
 msgid ""
 "Guix is a GNU Project—which respects the freedom of computer users. You are "
 "free to use, study, modify, and share Guix and all the packages it provides."
 msgstr ""
+"Guix es un proyecto de GNU que respeta la libertad de los usuarios de "
+"computadoras. Eres libre de usar, estudiar, modificar y distribuir Guix y "
+"todos los paquetes que proporciona."
 
 #: apps/base/templates/home.scm:250
 msgid "philosophy/free-sw.en.html"
@@ -281,35 +288,33 @@ msgid "ALL FIELDS..."
 msgstr "TODOS LOS CAMPOS..."
 
 #: apps/base/templates/home.scm:300
-#, fuzzy
-#| msgctxt "website menu"
-#| msgid "Guix"
 msgid "Get Guix"
-msgstr "Guix"
+msgstr "Obtener Guix"
 
 #: apps/base/templates/home.scm:301
 msgid ""
 "You can use Guix on top of any GNU/Linux distribution of your preference. It "
 "won't clash with your distro's package manager."
 msgstr ""
+"Puedes usar Guix sobre cualquier distribución GNU/Linux de tu preferencia. "
+"No interferirá con el gestor de paquetes de tu distribución."
 
 #: apps/base/templates/home.scm:322
-#, fuzzy
-#| msgctxt "download page title"
-#| msgid "GNU Guix System on Linux"
 msgid "Get the Guix System"
-msgstr "Sistema GNU Guix sobre Linux"
+msgstr "Consigue el sistema Guix"
 
 #: apps/base/templates/home.scm:323
 msgid ""
 "A complete GNU operating system harnessing all the capabilities of the Guix "
 "software. Spawned by Guix itself."
 msgstr ""
+"Un completo sistema operativo GNU que aprovecha todas las capacidades del "
+"software Guix. Producido por el propio Guix."
 
 #: apps/base/templates/home.scm:326
 msgctxt "button"
 msgid "OVERVIEW"
-msgstr ""
+msgstr "RESUMEN"
 
 #. TRANSLATORS: System installation is a section name in the
 #. English (en) manual.
@@ -321,7 +326,7 @@ msgstr "<1>es</1>Instalacion-del-sistema.html"
 
 #: apps/base/templates/home.scm:351
 msgid "Instructional Videos"
-msgstr "Material audiovisual instructivo"
+msgstr "Videos instructivos"
 
 #: apps/base/templates/home.scm:364
 msgctxt "button"
@@ -358,12 +363,12 @@ msgstr "Acerca de"
 #: apps/base/templates/theme.scm:81 apps/base/templates/theme.scm:83
 msgctxt "webpage title"
 msgid "GNU Guix"
-msgstr "GNU Guix"
+msgstr "GNU Guix"
 
 #: apps/base/templates/theme.scm:109
 msgctxt "webpage title"
 msgid "GNU Guix — Activity Feed"
-msgstr "GNU Guix — Tablón de actividad"
+msgstr "GNU Guix - Últimas actividades"
 
 #: apps/base/templates/theme.scm:151
 msgid ""
@@ -440,7 +445,7 @@ msgstr "manual/es/"
 #: apps/base/templates/components.scm:430
 msgctxt "website menu"
 msgid "GNU Guix Manual (latest)"
-msgstr "Manual de GNU Guix (el último)"
+msgstr "Manual de GNU Guix (último)"
 
 #. TRANSLATORS: This is the latest manual link in
 #. the header bar.  Please choose the English (en)
@@ -452,7 +457,7 @@ msgstr "manual/devel/es/"
 #: apps/base/templates/components.scm:438
 msgctxt "website menu"
 msgid "Guix Reference Card"
-msgstr "Tarjeta de Referencia de Guix"
+msgstr "Tarjeta de referencia de Guix"
 
 #: apps/base/templates/components.scm:441
 #: apps/base/templates/components.scm:473 apps/media/templates/video.scm:46
@@ -460,7 +465,7 @@ msgstr "Tarjeta de Referencia de Guix"
 #: apps/media/templates/video-list.scm:38
 msgctxt "website menu"
 msgid "Videos"
-msgstr "Material audiovisual"
+msgstr "Vídeos"
 
 #: apps/base/templates/components.scm:442
 msgctxt "website menu"
@@ -574,10 +579,11 @@ msgid ""
 "    You are free to run the system for any purpose, study how it\n"
 "    works, improve it, and share it with the whole world."
 msgstr ""
-"Guix es una distribución del sistema operativo GNU. Guix\n"
-"    es tecnología que respeta la libertad de computación de sus\n"
-"    usuarios. Es libre de ejecutarlo con cualquier propósito, estudiar\n"
-"    cómo funciona, mejorarlo y compartirlo con el mundo entero."
+"Guix es una distribución del sistema operativo GNU.\n"
+"    Guix es una tecnología que respeta la libertad de los usuarios de "
+"computadoras.\n"
+"    Eres libre de ejecutarlo con cualquier propósito, estudiar\n"
+"    cómo funciona, mejorarlo y distribuirlo con el mundo entero."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/about.scm:25
@@ -611,12 +617,11 @@ msgid ""
 "            to respecting and enhancing <4>the freedom of its users</4>.  As "
 "such, it adheres to the <5>GNU Free System Distribution Guidelines</5>."
 msgstr ""
-"El sistma Guix es una distribución del <1>sistema operativo GNU</1>.  Usa el "
-"núcleo <2>Linux-libre</2> y la implementación para <3>el Hurd</3> está en "
-"progreso.  Como distribución de GNU, está comprometida con\n"
-"            el respeto y la mejora de <4>la libertad de las personas que lo "
-"usan</4>.  Como tal se adhiere a las <5>pautas para distribuciones de "
-"sistemas libres de GNU</5>."
+"Guix System es una distribución del sistema operativo <1>GNU</1>.  Utiliza "
+"el kernel <2>Linux-libre</2>, y se está trabajando en el soporte para el "
+"<3>Hurd</3>. Como distribución GNU, se compromete \n"
+"            a respetar <4>la libertad de sus usuarios</4>.  Como tal, se "
+"adhiere a las <5>Directrices de distribución de sistemas libres de GNU</5>."
 
 #. TRANSLATORS: Features and Defining Packages are section names
 #. in the English (en) manual.
@@ -632,15 +637,16 @@ msgid ""
 "<4>Guile</4> modules, using extensions to the <5>Scheme</5> language—which "
 "makes it nicely hackable."
 msgstr ""
-"GNU Guix proporciona <1>características punteras en la gestión de "
-"paquetes<1.1>ee</1.1><1.2>Caracteristicas.html</1.2></1> como "
-"actualizaciones y vuelta a versiones anteriores de manera transaccional,\n"
-"            entornos de construcción reproducibles, gestión de paquetes\n"
-"            sin privilegios y perfiles por cuenta del sistema. Usa "
-"mecanismos de bajo nivel del gestor de paquetes <2>Nix</2>, pero los "
-"paquetes se <3>definen<3.1>es</3.1><3.2>Definición-de-paquetes."
-"html</3.2></3> como módulos nativos de <4>Guile</4>, usando extensiones del "
-"lenguaje <5>Scheme</5>—lo que facilita su modificación y adaptación."
+"GNU Guix proporciona <1>características de última generación para la gestión "
+"de paquetes<1.1>es</1.1><1.2>Caracteristicas.html</1.2></1> tales como "
+"actualizaciones y reversiones transaccionales, entornos de compilación "
+"reproducibles,\n"
+"            gestión de paquetes sin privilegios y\n"
+"            perfiles por usuario.   Utiliza mecanismos de bajo nivel del "
+"gestor de paquetes <2>Nix</2>, pero los paquetes están "
+"<3>definidos<3.1>es</3.1><3.2>Definicion-de-paquetes.html</3.2></3> como "
+"módulos nativos de <4>Guile</4>, utilizando extensiones del lenguaje "
+"<5>Scheme</5>, lo que lo hace muy hackeable."
 
 #. TRANSLATORS: Using the Configuration System, Initial RAM Disk
 #. and Defining Services are section names in the English (en)
@@ -655,14 +661,13 @@ msgid ""
 "<3>initialization system</3>, and to the <4>system "
 "services<4.1>en</4.1><4.2>Defining-Services.html</4.2></4>."
 msgstr ""
-"Guix va un paso más allá implementando <1>configuraciones del sistema "
-"operativo\n"
-"<1.1>es</1.1><1.2>Uso-de-la-configuracion-del-sistema.html</1.2></1> libres "
-"de estado y reproducibles. Esta vez el sistema al completo se puede tratar "
-"en Scheme, desde el <2>disco en RAM inicial<2.1>es</2.1><2.2>Disco-en-RAM-"
-"inicial.html</2.2></2> a la <3>inicialización del sistema</3>, así como los "
-"<4>servicios del sistema<4.1>es</4.1><4.2>Definicion-de-servicios."
-"html</4.2></4>."
+"Guix lleva esto un paso más allá al soportar adicionalmente "
+"<1>configuraciones del sistema operativo<1.1>es</1.1><1.2>Uso-de-la-"
+"configuracion-del-sistema.html</1.2></1> sin estado y reproducibles. Esta "
+"vez todo el sistema es hackeable en Scheme, desde el <2>disco RAM "
+"inicial<2.1>es</2.1><2.2>Disco-en-RAM-inicial.html</2.2></2> al <3>sistema "
+"de inicialización</3>, y a los <4>servicios del sistema<4.1>es</4.1><4.2"
+">Definicion-de-servicios.html</4.2></4>."
 
 #: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
@@ -675,10 +680,10 @@ msgid ""
 "for contact.  For sensitive issues, you can reach them using the <2/> "
 "private alias."
 msgstr ""
-"Las personas que actualmente mantienen Guix son Efraim Flashner, Mathieu "
-"Othacehe, Maxim Cournoyer y Tobias Geerinckx-Rice. Por favor, use las "
-"<1>listas de correo</1> para ponerse en contacto. Para materias sensibles "
-"puede ponerse en contacto usando el alias privado <2/>."
+"El mantenimiento de Guix corre a cargo de Efraim Flashner, Mathieu Othacehe, "
+"Maxim Cournoyer y Tobias Geerinckx-Rice. Utilice las <1>listas de correo</1> "
+"para ponerse en contacto con ellos. Para cuestiones delicadas, puede ponerse "
+"en contacto con ellos utilizando el alias privado <2/>."
 
 # FUZZY
 #: apps/base/templates/about.scm:116
@@ -708,8 +713,8 @@ msgid ""
 "Join the <1/> channel on the Libera Chat IRC network to\n"
 "chat with the community about GNU Guix or to get help in real-time."
 msgstr ""
-"Únase al canal <1/> en la red IRC Libera Chat para\n"
-"hablar con la comunidad sobre GNU Guix u obtener ayuda en tiempo real."
+"Únete al canal <1/> en la red IRC de Libera Chat para \n"
+"charlar con la comunidad sobre GNU Guix o para obtener ayuda en tiempo real."
 
 #: apps/base/data.scm:34
 msgid "Info Mailing List"
@@ -721,9 +726,10 @@ msgid ""
 "list to receive important announcements sent by the project maintainers (in\n"
 "English)."
 msgstr ""
-"Suscríbase a la lista de correo de bajo tráfico\n"
-" <1/> para recibir anuncios\n"
-"importantes enviados por quienes mantienen el proyecto (en inglés)."
+"Suscríbase a la lista de correo <1/>de poco tráfico\n"
+"para recibir anuncios importantes enviados por los responsables del proyecto "
+"(en \n"
+"inglés)."
 
 #: apps/base/data.scm:45
 msgid "Help Mailing List"
@@ -735,13 +741,14 @@ msgid ""
 "from the GNU Guix community via email.  You can post messages in English\n"
 "though we also accept other languages."
 msgstr ""
-"Suscríbase a esta lista de correo para obtener ayuda de la comunidad\n"
-"de GNU Guix a través del correo electrónico. Puede publicar mensajes\n"
-"en español."
+"Suscríbase a la lista de correo de ayuda para recibir soporte\n"
+"de la comunidad GNU Guix por correo electrónico.  Puedes enviar mensajes en "
+"inglés\n"
+"aunque también aceptamos otros idiomas."
 
 #: apps/base/data.scm:56
 msgid "Bug Reporting"
-msgstr "Informar de errores"
+msgstr "Reporte de errores"
 
 #: apps/base/data.scm:58
 msgid ""
@@ -749,21 +756,21 @@ msgid ""
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
 "</2>"
 msgstr ""
-"Si ha encontrado un error en Guix, compruebe si el error ya se encuentra "
-"registrado en la <1>base de datos de errores</1>. Si no se encuentra\n"
-"       allí le rogamos <2>que informe de él.</2>"
+"Si ha encontrado un error en Guix, compruebe si\n"
+"el error ya está en la <1>base de datos de errores</1>. Si no lo está, por "
+"favor <2>informe de ello.</2>"
 
 #: apps/base/data.scm:70
 msgid "Development Mailing List"
-msgstr "Lista de correo para desarrollo"
+msgstr "Lista de correo sobre desarrollo"
 
 #: apps/base/data.scm:72
 msgid ""
 "Discussion about the development of GNU Guix. <1> Until July 2013</1>, the "
 "bug-Guix mailing list filled that role. "
 msgstr ""
-"Discusiones sobre el desarrollo de GNU Guix. <1> Hasta julio de 2013</1> la "
-"lista de correo bug-guix tenía dicho rol. "
+"Discusión sobre el desarrollo de GNU Guix. <1> Hasta julio de 2013</1>, la "
+"lista de correo bug-Guix cumplía esa función. "
 
 #: apps/base/data.scm:82
 msgid "Patches Mailing List"
@@ -1935,8 +1942,8 @@ msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"Los usuarios deberían <1>verificar<1.1>en</1.1><1.2>Instalación-binaria."
-"html</1.2></1> sus descargas antes de su extracción o ejecución."
+"Los usuarios deberían <1>verificar<1.1>es</1.1><1.2>Instalacion-"
+"binaria.html</1.2></1> sus descargas antes de su extracción o ejecución."
 
 #: apps/base/templates/security.scm:85
 msgid "Security updates"
