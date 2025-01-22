@@ -76,6 +76,11 @@ check it out!), as well as a [talk by Andy Wingo on what may become
 Guile’s new garbage
 collector](https://fosdem.org/2025/schedule/event/fosdem-2025-6066-the-whippet-embeddable-garbage-collection-library/).
 
+Also on **Sunday, February 2nd**, jgart (Jorge Gomez) will be
+presenting a survey of Immutable Linux distributions at the [Distributions
+track](https://fosdem.org/2025/schedule/event/fosdem-2025-5027-building-the-future-understanding-and-contributing-to-immutable-linux-distributions/)
+which will include RDE.
+
 Good times ahead!
 
 > Guix Days graphics are copyright © 2024 Luis Felipe López Acevedo,
