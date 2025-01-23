@@ -1,0 +1,498 @@
+(begin
+  (use-modules (apps base templates components) (srfi srfi-19))
+  `((title . "Guix User and Contributor Survey 2024: The Results (part 2)")
+    (author . "Steve George")
+    (date unquote (make-date 0 0 00 10 23 01 2025 7200))
+    (tags unquote (list "Community"))
+    (content
+      (p "The results from the Guix User and Contributor Survey (2024) are in and we're digging into them in a series of posts! Check out the "
+        (a (@ (href "https://guix.gnu.org/en/blog/2025/guix-user-and-contributor-survey-2024-the-results-part-1/")) "first post")
+        " for the details of how users initially adopt Guix, the challenges they find while adopting it and how important it is in their environment. In this part, we're going to cover how use of Guix matures, which parts are the most loved and lots of other details.")
+      (p "As a reminder there were 943 full responses to the survey, of this 53% were from users and 32% were from contributors.")
+
+
+      (h3 "Guix usage")
+        (p "The middle section of the Survey explored how users relationship with Guix matured, which parts they used and where they struggled. Question 11 asked, "
+           (b "Which parts of Guix have you used on top of another Linux distribution?"))
+        (p "As a reminder a third (36%) of participants adopted Guix by using it as a package manager on top of another GNU/Linux distribution. The detailed results were:")
+        (p
+          (table
+            (caption (b "Table 10: Hosted Guix usage by capability"))
+            (tr
+              (th "Capability") (th "Use") (th "Stopped") (th "Never used"))
+            (tr
+              (td "Package manager and packages (guix package)") (td "48%") (td "26%") (td "24%"))
+            (tr
+              (td "Dotfiles and home environment management (guix home)") (td "17%") (td "11%") (td "70%"))
+            (tr
+              (td "Isolated development environments (guix shell)") (td "41%") (td "18%") (td "39%"))
+            (tr
+              (td "Package my own software projects") (td "28%") (td "9%") (td "61%"))
+            (tr
+              (td "Deployment tool (guix deploy, guix pack)") (td "13%") (td "7%") (td "78%"))
+            (tr
+              (td "Guix System (i.e. VM on top of your distro)") (td "15%") (td "15%") (td "68%"))))
+        (p "Note that all the percentages in this table, and throughout the posts are rounded to make them easier to refer to.")
+        (p "The next question (Q12) asked participants, "
+           (b "Which parts of Guix have you used on top of Guix System?"))
+        (p "As a reminder, an earlier question (Q5) determined that 46% initially adopted Guix as a GNU/Linux distro in a graphical desktop configuration, and 5% as a GNU/Linux distro in a server configuration. The results:")
+        (p
+          (table
+            (caption (b "Table 11: Guix System usage by capability"))
+            (tr
+              (th "Capability") (th "Use") (th "Stopped") (th "Never used"))
+            (tr
+              (td "Package manager and packages (guix package)") (td "64%") (td "17%") (td "17%"))
+            (tr
+              (td "Dotfiles and home environment manager (guix home)") (td "48%") (td "9%") (td "41%"))
+            (tr
+              (td "Isolated development environments (guix shell)") (td "36%") (td "10%") (td "21%"))
+            (tr
+              (td "Package my own software projects") (td "40%") (td "9%") (td "49%"))
+            (tr
+              (td "Deployment tool (guix deploy, guix pack)") (td "19%") (td "8%") (td "71%"))))
+        (p "This gives us an interesting picture of how Guix usage develops:")
+        (p
+          (ul
+            (li "From the first table (Table 10) I was very surprised by the way that Guix users manage their packages. It shows that 24% of users that use Guix on top of another Linux distribution don't use `guix package`. Clearly, many of these users have switched to a declarative package management approach using manifests or Guix Home.")
+            (li "Guix Home is popular with users of Guix System. It's a relatively new capability in Guix, and there's lots of opportunity to encourage its use on top of another GNU/Linux distribution. It could be a great on-ramp into using Guix generally.")
+            (li "Guix Shell is very popular both when used in a hosted set-up and on Guix System. There are requests in other parts of the survey for missing features from Nix Shell, so perhaps those are some ways to increase its popularity.")
+            (li "I was really surprised by how many users are packaging their own software projects, about 40% of Guix System users, and almost a third of hosted users.")
+            (li "Guix's suite of deployment tools is the least used part of the capabilities. They may not have been utilised by the majority of users yet, but some people find them very useful. There were comments in the survey that these tools drove usage as both a CI and Docker deployment tool.")))
+
+
+      (h3 "Guix System usage")
+        (p "The survey then asked (Q15), " (b "How have you run Guix System?"))
+        (p "This was a multiple choice question, so in total there were 1508 answers from the 943 participants, consequently we can assume that some users deploy Guix System in multiple configurations:")
+        (p
+          (table
+            (caption (b "Table 12: Guix System deployment types"))
+            (tr
+              (th "Deployment type") (th "Count") (th "Percentage"))
+            (tr
+              (td "Graphical desktop in a VM") (td "275") (td "29%"))
+            (tr
+              (td "Graphical desktop on laptop/workstation hardware") (td "691") (td "73%"))
+            (tr
+              (td "Server on server hardware") (td "223") (td "24%"))
+            (tr
+              (td "Server in a VM (e.g. KVM)") (td "169") (td "18%"))
+            (tr
+              (td "Server in a container (e.g. Docker/Singularity)") (td "53") (td "6%"))
+            (tr
+              (td "Public Cloud (e.g. AWS)") (td "57") (td "6%"))
+            (tr
+              (td "Other") (td "40") (td "4%"))))
+        (p "In the " (em "Other") " category there were mentions of using it on different SOC boards (e.g. RockPro64), on WSL2 and on different hosting providers (e.g. Digital Ocean, Hetzner).")
+        (p (em "Figure 7") " shows the break down as a bar chart:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-q15.png")
+                     (alt "2024 Guix user survey: GNU Guix System usage bar chart")
+                     (style "width:85%;height:85%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 7: Guix System usage")))
+
+        (p "Some thoughts from this question:")
+        (p
+          (ul
+            (li "It's notable that the vast majority of users are using Guix as some form of graphical desktop (whether on their own hardware or in a VM). This could have implications for the priority of both graphical environment packaging and testing.")
+            (li "Roughly, a third of users are deploying Guix as a server (445) out of the total (1508). This is a big increase from the initial adoption phase (Q5) where 5% of users were adopting Guix as a server. It seems that users often adopt Guix as a graphical desktop and then as they become more familiar with it they start to use it as a server as well.")
+            (li "We can't know how many specific deployments there are as the survey didn't ask how many desktops or servers each user actually deployed.  But, the change in the mixture of deployments is interesting. It might be that improving the capabilities, documentation and popularity of the deployment tools (Q15) would also increase the server usage pattern. There are also comments elsewhere in the survey about missing server packages and services.")
+            (li " Only a small number of users are using Guix as a containerization system or in the public cloud. These are significant areas for professional development and deployment, so an area of Guix that further development could focus on.")))
+
+
+      (h3 "Architectures")
+        (p "The survey then asked (Q16), " (b "Which architectures do you use Guix on?"))
+        (p "Again this was multiple choice, there were 1192 answers from 943 completed surveys:")
+        (p
+          (table
+            (caption (b "Table 13: Guix architectures usage"))
+            (tr
+              (th "Category") (th "Count") (th "Percentage"))
+            (tr
+              (td "x86_64 (modern Intel/AMD hardware)") (td "925") (td "98%"))
+            (tr
+              (td "IA-32 (32-bit i586 / i686 for older hardware)") (td "25") (td "3%"))
+            (tr
+              (td "ARM v7 (armhf 32-bit devices, Raspberry Pi 1 - Zero)") (td "36") (td "4%"))
+            (tr
+              (td "AArch64 (ARM64, Raspberry Pi Zero 2, 3 and above)") (td "177") (td "19%"))
+            (tr
+              (td "POWER9 (powerpc64le)") (td "15") (td "2%"))
+            (tr
+              (td "IA-32 with GNU/Hurd (i586-gnu)") (td "14") (td "1%"))))
+        (p "As we might expect x86_64 is the most popular, but there are quite a few AArch64 users as well. There are various comments in the survey about challenges when using different architectures (e.g substitute availability, cross-compiling challenges), see the linked comments throughout these posts for more.")
+
+
+      (h3 "Proprietary drivers")
+        (p "Proprietary drivers is an interesting topic in the Guix community. For Q17 the survey asked, "
+           (b "Do you use proprietary drivers in your Linux deployments?"))
+        (p "The goal was to understand driver usage across all Linux usage, whether when using Guix or another Distribution. As this was a multiple choice question, there were 1275 answers from the 943 participants.")
+        (p
+          (table
+            (caption (b "Table 14: Proprietary driver usage"))
+            (tr
+              (th "Category") (th "Count") (th "Percentage"))
+            (tr
+              (td "No, I don't use proprietary drivers") (td "191") (td "20%"))
+            (tr
+              (td "Yes, I use Nonguix as part of Guix System") (td "622") (td "66%"))
+            (tr
+              (td "Yes, I use proprietary drivers on other GNU/Linux distributions") (td "462") (td "49%"))))
+        (p (em "Figure 8") " shows it as a bar chart:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-q17.png")
+                     (alt "2024 Guix user survey: Guix users proprietary driver usage bar chart")
+                     (style "width:85%;height:85%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 8: Use of proprietary drivers")))
+        (p
+          (ul
+            (li "From this we can conclusively say that the majority of Guix users do use proprietary drivers. Although hardware that respects Freedom is available, hardware requiring proprietary drivers is sadly the norm.")))
+
+
+      (h3 "Other applications")
+        (p "The next question was (Q18), " (b "Do you use other methods and channels to install applications?"))
+        (p "One of the advantages of Guix is that it's a flexible system where users can create their own packages and share them with the community. Additionally, there are other methods for installing and using applications such as Flatpak. However, we already know that during adoption some users struggle to find the applications that they need. This question explores whether that changes as usage matures.")
+        (p "The results were:")
+        (p
+          (table
+            (caption (b "Table 15: Application sources"))
+            (tr
+              (th "Source") (th "Count") (th "Percentage"))
+            (tr
+              (td "I only use applications from Guix") (td "234") (td "25%"))
+            (tr
+              (td "Packages from my host Linux distro") (td "352") (td "37%"))
+            (tr
+              (td "Nix service on Guix System") (td "124") (td "13%"))
+            (tr
+              (td "Nonguix channel (proprietary apps and games)") (td "607") (td "64%"))
+            (tr
+              (td "Guix Science channel") (td "127") (td "14%"))
+            (tr
+              (td "My own Guix channel") (td "442") (td "47%"))
+            (tr
+              (td "Guix channels provided by other people") (td "303") (td "32%"))
+            (tr
+              (td "Flatpak") (td "334") (td "35%"))
+            (tr
+              (td "Other") (td "111") (td "12%"))))
+        (p (em "Figure 9") " shows this visually:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-q18.png")
+                     (alt "2024 Guix user survey: Guix user's application sources")
+                     (style "width:85%;height:85%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 9: Methods and channels used to install applications")))
+
+        (p "Some thoughts:")
+        (p
+          (ul
+            (li "Overall, we can conclude that the vast majority of users are using applications using multiple different methods as there were 2634 answers in total!")
+            (li "607 participants, out of the 943, selected that they use the Nonguix channel, so 64% overall. This is a similar level of usage for applications as drivers. At the other end 234 only use applications from Guix, ~25% of users. This is a great demonstration that Guix attracts a broad range of users — some users who solely use Free Software, as well as those that need or want software that's under a wider set of licenses.")
+            (li "A large number of users package and use their own Guix channel, 442 which is 47% — this seems inline with the earlier questions about how Guix is used.")
+            (li "There were quite a few different options in the " (em "Other") " category including Distrobox, RDE and guixrus, Docker, Conda, Homebrew, AppImage, Pip and Nix.")))
+
+
+      (h3 "Overall satisfaction")
+        (p "The survey asked participants (Q19), "
+           (b "How satisfied are you with Guix as a Guix user?"))
+        (p "This is probably the most important question in the entire survey, since happy users will continue to use and contribute to the project.")
+        (p
+          (table
+            (caption (b "Table 16: Guix user satisfaction"))
+            (tr
+              (th "Category") (th "Count") (th "Percentage"))
+            (tr
+              (td "Very dissatisfied") (td "31") (td "3%"))
+            (tr
+              (td "Dissatisfied") (td "77") (td "8%"))
+            (tr
+              (td "Neutral") (td "180") (td "19%"))
+            (tr
+              (td "Satisfied") (td "463") (td "49%"))
+            (tr
+              (td "Very satisfied") (td "192") (td "20%"))))
+
+        (p "The bar chart is " (em "Figure 10") ":"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-q19.png")
+                     (alt "2024 Guix user survey: Guix user satisfaction score bar chart")
+                     (style "width:85%;height:85%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 10: Guix user satisfaction score")))
+        (p
+          (ul
+            (li "Overall, this is a really good result with 655 of the 943 participants clearly satisfied or very satisfied, ~70%. This is a good number that shows many users have a really great experience with Guix.")
+            (li "It also echos what we saw with the adoption satisfaction question.")
+            (li "The middle portion who are neutral is bigger that I personally would like to see. This is commonly a group that is not really happy with a product, but for various reasons don't want to say so. There's definitely some areas the project can work on to help users to continue enjoying using Guix.")
+            (li "At the other end of the scale the very dissatisfied and Dissatisfied are 108, so 11%. We've seen some of the challenges in earlier questions, and the next question explores these further.")))
+
+
+      (h3 "Limiters of satisfaction")
+        (p "For Q20 the survey asked, " (b "Which areas limit your satisfaction with Guix?"))
+        (p "The detailed results:")
+        (p
+          (table
+            (caption (b "Table 17: Guix user satisfaction limiters"))
+            (tr
+              (th "Category") (th "Count") (th "Percentage"))
+            (tr
+              (td "Difficulties with Guix tools user experience") (td "192") (td "20%"))
+            (tr
+              (td "Difficulties using declarative configuration") (td "157") (td "17%"))
+            (tr
+              (td "Missing or incomplete services (whether Guix Home or Guix System)") (td "374") (td "40%"))
+            (tr
+              (td "Overall Linux complexity (i.e. not specific to Guix)") (td "92") (td "10%"))
+            (tr
+              (td "Hardware drivers not included") (td "312") (td "33%"))
+            (tr
+              (td "Guix runtime performance (e.g. guix pull)") (td "449") (td "48%"))
+            (tr
+              (td "Reference documentation (i.e. the manual)") (td "195") (td "21%"))
+            (tr
+              (td "Shortage of informal guides, examples and videos") (td "369") (td "39%"))
+            (tr
+              (td "Error messages and debugging") (td "372") (td "39%"))
+            (tr
+              (td "Nothing, it's perfect!") (td "40") (td "4%"))
+            (tr
+              (td "Other") (td "213") (td "23%"))))
+        (p "As a visual graph:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-q20.png")
+                     (alt "2024 Guix user survey: Guix user satisfaction challenges bar chart")
+                     (style "width:85%;height:85%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 11: Guix user satisfaction challenges")))
+        (p "The first thing to note is that there were 2765 entries from our 943 survey completions, so users have challenges in multiple categories."
+          (ul
+            (li "About 48% of participants have issues with Guix's runtime performance. It's the biggest issue that users face and shows up in other survey data and comments.")
+            (li "The second biggest challenge is with missing or incomplete services, where 39% of participants struggle with this.")
+            (li "The shortage of informal guides, examples and videos is the next biggest challenge, this also came through in the adoption question (Q7).")
+            (li "Tied with it is the difficulty of understanding error messages and debugging. We didn't ask about this in the adoption question (Q7), but there are comments throughout the survey where users struggle with debugging due to poor error messages.")
+            (li "The fifth biggest problem is that hardware drivers that users need are not included, with 33% of users hitting this problem.")))
+        (p "There were also 213 comments in the " (em "Other") " category, the full list of "
+            (a (@ (href "https://codeberg.org/futurile/guix-survey/src/branch/main/2024-survey/Q20-guix-satisfaction-limits-comments.md"))
+               "comments is available")
+            ". As before I've grouped the comments — at this point we're starting to see consistency in the grouping so to avoid a lot of repetition I've only put in one example from each one:")
+        (p
+          (ul
+            (li (b "Complexity of maintenance") ": where the overall experience of using Guix was too time-consuming and complex.")
+              (ul
+                (li (em "\"Time/complexity of managing declarative configuration, handling problems that occur due to package updates/conflicts, creating custom packages and keeping them updated\"")))
+            (li (b "Learning curve") ": where learning Guix's unique approach was too difficult.")
+              (ul
+                (li (em "\"I really love the idea, but it's extremely difficult to use, especially for beginners\"")))
+            (li (b "Lack of drivers within the distribution") ": issues where users couldn't use their hardware.")
+              (ul
+                (li (em "\"Guix is unusable without nonguix / proprietary drivers\"")))
+            (li (b "Proprietary software") ": missing proprietary software that was required.")
+              (ul
+                (li (em "\"Limitations in FHS emulation for proprietary programs\"")))
+            (li (b "Efficiency and resource usage") ": where overall resource usage made the experience slow or unusable.")
+              (ul
+                (li (em "\"cicd and other infrastructure (global mirrors)\"")))
+            (li (b "Missing packages and services") ": where Guix didn't have a package or service the user needed.")
+              (ul
+                (li (em "\"Some buggy services, which are hard to patch without knowledge and proper documentation\"")))
+            (li (b "Out of date packages") ": issues where Guix's packages were not up-to-date.")
+              (ul
+                (li (em "\"Many packages are severely out of date, some break often during routine upgrades (build failures), many things missing and have sat on the Guix Wishlist for years\"")))
+            (li (b "Quality and reliability") ": general issues of quality and reliability that undermined the users belief that Guix was ready for use.")
+              (ul
+                (li (em "\"master is often broken and patches for these issues get ignored so I have to use a temporary fork of the main guix repo with the patches applied\"")))
+            (li (b "Encrypted boot and disks") ": issues arising from missing encryption capabilities.")
+              (ul
+                (li (em "\"Setting up full disk encryption for multiple disks or unusual arrays of disks and then secure boot issues\"")))
+            (li (b "Practical guides, how-to's and examples") ": issues where there were no direct instructions or examples, as compared to reference documentation.")
+              (ul
+                (li (em "\"examples, a show of how a task is done in Debian or OpenSUSE and contrast it with how the task is done in guix would be helpful\"")))
+            (li (b "Free Software as a constraint") ": limitations and concerns about Free Software and GNU as an organisation constraining practical user freedom.")
+              (ul
+                (li (em "\"The hard stance of the GNU project on non-free software makes it hard to find \"whats out there\"\"")))
+            (li (b "Not enough GNU") ": limitations and concerns that Guix is not sufficiently supportive of GNU and/or Richard Stallman.")
+              (ul
+                (li (em "\"I am disappointed that you veered off the course of freedom and added nonguix. Also that you hate on RMS.\"")))
+            (li (b "Language ecosystem issues") ": problems packaging or using Guix with ecosystems like Docker, Go and Rust.")
+              (ul
+                (li (em "\"Packaging nightmares won't let us have nice things\"")))
+            (li (b "Unavailable on Mac OSX") ": inability to use Guix as it's not available for Mac.")
+              (ul
+                (li (em "\"No macOS official distribution\"")))
+            (li (b "Incompatibility with hosting Linux distro") ": difficulties using Guix on top of another Linux distribution, particularly using graphical programs.")
+              (ul
+                (li (em "\"Some DEs don't integrate as well as they do on other distros.\"")))
+            (li (b "Error messages") ": challenges debugging issues due to difficult to use error messages.")
+              (ul
+                (li (em "\"guix is very-very slow and consumes too much memory and CPU for what it's doing. also error messages are the worst i've seen in my 10 years of programming\"")))
+            (li (b "Poor contributor experience") ": comments caused by contributions not being reviewed or other poor experiences.")
+              (ul
+                (li (em "\"Slow, or sometimes inexistent, feedback for submitted patches and issues\"")))))
+        (p "Not all comments fit into a specific theme, I've pulled out some other interesting ones:"
+          (ol
+            (li (b "Shepherd as a constraint") ": some users love that Guix doesn't use Systemd, but there are some comments worrying about compatibility and migration.")
+             (ul
+               (li (em "\"I'd like to be able to use systemd. I like that Guix is doing the work so that we break the init system monoculture though. But I'd like systemd to be an alternative. The term service is overloaded which is confusing. I also think that some developer (in-repo) documentation is missing. Specifally regarding packages that need a special boostrapping process such as node or bqn\""))
+               (li (em "\"lack of features comparing to systemd\"")))
+            (li (b "Reproducibility challenges") ": reproducing Guix set-ups when using channels or other issues.")
+              (ul
+                (li (em "\"Guix is pretty perfect, but there are breaking changes between channels, would love for the channel to pin to specific guix commit when building it's packages and have a warning if the commit is outdated by x days\""))
+                (li (em "\"not reproducible due to ~/.config/guix and channels not pinned easily\"")))
+            (li (b "Releases and stable channel") ": a few users have concerns about a lack of new releases, or wanting to use a more stable release channel.")
+              (ul
+                (li (em "\"Some kind of LTS release that I can pin my work to would be great. Maintaining my own channels for work/personal use is good but sometimes guix updates cause things to break so I need to pay attention to keep things working. A more stable release with better probability of substitute hits would be nice.\""))
+                (li (em "\"No new release in over 2 years\"")))
+            (li (b "Running compiled binaries") ": situations where the user wants to run a compiled binary that's expecting a 'standard' Linux.")
+              (ul
+                (li (em "\"Running Software not in channel like: Compilers for embedded systems (avr), proprietary software (matlab)\"")))
+            (li (b "Architecture issues") ": there's a few comments about issues using alternative architectures, particularly about substitute availability.")
+              (ul
+                (li (em "\"Aarch64 seems like it gets less love and x86. Takes time for broken packages to get fixed on aarch64\"")))))
+
+      (h3 "What should Guix improve?")
+        (p "The survey then asked, (Q21) " (b "Which areas should Guix's developers improve so you can use Guix more?"))
+        (p "This question was done as a ranking question where participants had to prioritise their top 3. The rationale for asking it in this way was to achieve clarity over prioritisation.")
+        (p "It's useful to look at this in two ways, first the table where participants ranked their highest priority:")
+        (p
+          (table
+            (caption (b "Table 18: Highest priority ranked improvements"))
+            (tr
+              (th "Area — Rank 1") (th "Count") (th "Percentage"))
+            (tr
+              (td "Making the latest versions of packages available (package freshness)") (td "149") (td "16%"))
+            (tr
+              (td "Performance and tuning (faster guix pull)") (td "112") (td "12%"))
+            (tr
+              (td "Make Guix easier to learn (more docs!)") (td "105") (td "11%"))
+            (tr
+              (td "Package reliability (e.g. installs and works)") (td "92") (td "10%"))
+            (tr
+              (td "Hardware support (drivers)") (td "91") (td "10%"))
+            (tr
+              (td "More packages (more is better!)") (td "87") (td "9%"))
+            (tr
+              (td "Software developer tooling (guix shell with editors, debuggers, etc)") (td "58") (td "6%"))
+            (tr
+              (td "Make Guix easier to use") (td "57") (td "6%"))
+            (tr
+              (td "Guix System services") (td "37") (td "4%"))
+            (tr
+              (td "Stable releases (e.g. regular tested releases)") (td "35") (td "4%"))
+            (tr
+              (td "Community and communications") (td "33") (td "4%"))
+            (tr
+              (td "Guix Home services") (td "24") (td "3%"))
+            (tr
+              (td "Focused high-quality packages (fewer is better!)") (td "15") (td "2%"))))
+        (p "This second table shows how each element was ranked across all positions, reordered to show the overall prioritisation:")
+
+        (p
+          (table
+            (caption (b "Table 19: Highest priority ranked improvements"))
+            (tr
+              (th "Area") (th "Rank 1") (th "Rank 2") (th "Rank 3") (th "Overall score"))
+            (tr
+              (td "Performance and tuning (faster guix pull)") (td "2")  (td "1") (td "1") (td "4"))
+            (tr
+              (td "Make Guix easier to learn (more docs!)") (td "3") (td "2") (td "2") (td "7"))
+            (tr
+              (td "Making the latest versions of packages available (package freshness)") (td "1") (td "4") (td "3") (td "8"))
+            (tr
+              (td "More packages (more is better!)") (td "6") (td "3") (td "4") (td "13"))
+            (tr
+              (td "Package reliability (e.g. installs and works)") (td "4") (td "5") (td "6") (td "15"))
+            (tr
+              (td "Hardware support (drivers)") (td "5") (td "6") (td "7") (td "18"))
+            (tr
+              (td "Software developer tooling (guix shell with editors, debuggers, etc)") (td "7") (td "7") (td "5") (td "19"))
+            (tr
+              (td "Guix System services") (td "9") (td "10") (td "8") (td "27"))
+            (tr
+              (td "Make Guix easier to use") (td "8") (td "9") (td "11") (td "28"))
+            (tr
+              (td "Guix Home services") (td "12") (td "8") (td "9") (td "29"))
+            (tr
+              (td "Community and communications") (td "11") (td "12") (td "10") (td "33"))
+            (tr
+              (td "Stable releases (e.g. regular tested releases") (td "10") (td "11") (td "13") (td "34"))
+            (tr
+              (td "Focused high-quality packages (fewer is better!)") (td "13") (td "13") (td "12") (td "38"))))
+        (p "Some thoughts on what this means:"
+          (ul
+            (li "We can see that " (b "Performance and tuning (faster guix pull)") " consistently shows up as an area Guix users would like to see improved.")
+            (li "The second highest priority, " (b "Make Guix easier to learn (more docs!)") " is also consistent, as we've seen from other comments the main desire is for more instructions and examples.")
+            (li "In third place is, " (b "Making the latest versions of packages available (package freshness)") ". It's a little less consistent, notice that it's the highest priority concern for users (Table 18), but drops a little amongst later priorities.")
+            (li "Next is " (b "More packages (more is better!)") ", and we've seen that missing packages is a limit to adopting or using Guix.")
+            (li "The fifth highest priority is " (b "Package reliability (e.g. installs and works)") ", this seems to be more important in lower ranks. We've seen lots of comments about packages that have issues, require further configuration or don't integrate well (particularly in a hosted set-up). This one is intriguing as one possibility would be to focus on a smaller set of packages, yet " (b "Focused high-quality packages (fewer is better!)") " consistently came last.")
+            (li "The sixth is " (b "Hardware support (drivers)") ", again it's less important at later ranks. This one is also interesting as in the adoption questions, and in many of the comments about challenges it's consistently mentioned as a significant challenge. It may be reflecting that users who are using Guix must have solved their driver problems, so it's slightly less important if your machine works!")))
+
+
+      (h3 "Guix sustainability")
+        (p "The next section of the survey was for Contributors, we'll cover that in the third post in the series. After the contribution section Q32 asked all users, "
+           (b "How likely are you to financially support the Guix project?"))
+        (p "As a volunteer project, with no corporate sponsors, the rationale for asking this question is that some aspects of the project (e.g. infrastructure and sponsored work) require finance. The results were:")
+        (p
+          (table
+            (caption (b "Table 20: Donating to Guix"))
+            (tr
+              (th "Category") (th "Count") (th "Percentage"))
+            (tr
+              (td "Unable (e.g. don't have money to do so)") (td "280") (td "30%"))
+            (tr
+              (td "Would not (e.g. have the money to do so, but would not)") (td "40") (td "4%"))
+            (tr
+              (td "Unlikely") (td "145") (td "15%"))
+            (tr
+              (td "Moderately likely") (td "341") (td "36%"))
+            (tr
+              (td "Very likely") (td "133") (td "14%"))
+            (tr
+              (td "No answer") (td "4") (td "0.42%"))))
+        (p "As a graphical bar chart:"
+          (figure
+            (img (@ (src "/static/blog/img/2024-guix-survey-q32.png")
+                    (alt "2024 Guix user survey: GNU Guix donation intention bar chart")
+                    (style "width:85%;height:85%;")))
+            (figcaption (@ (style "font-weight:bold;")) "Figure 12: Financially supporting Guix")))
+        (p "The results tell us that about 50% of users would be willing and able to financially contribute to Guix. There's also a significant set of users who are unable to do so, and one of the clear benefits of Free Software is that we can all use it without charge!")
+
+
+      (h3 " ❤️ Love Guix!")
+        (p "Having asked lots of structured questions and ones about challenges the last question (Q33) was, "
+          (b "What do you love about Guix?"))
+        (p "There were 620 answers, so 65% of the participants wrote something — that's a lot of love for Guix!")
+        (p "There were lots of positive comments about how friendly and helpful the Guix community is; the joys of using Scheme/Lisp and Guile; the importance of user-focused Free Software; and the benefits of the declarative approach.")
+        (p "All the comments are "
+          (a (@ (href "https://codeberg.org/futurile/guix-survey/src/branch/main/2024-survey/Q33-guix-love-comments.md")) "available to read")
+          ", and I encourage you to have a scroll through them as they're very uplifting!")
+        (p "A few I pulled out:")
+        (p
+          (ul
+            (li (em "\"I enjoy the commitment, patience (!), and friendliness of so many in the community!\""))
+            (li (em "\"Scheme! That Guix fits my preference for declarative, functional and minimalist computing! And it’s friendly and helpful community, of course!\""))
+            (li (em "\"Guix provides reproducibility that I think is invaluable for scientific computing. There are many brilliant community members who spend their time improving Guix and helping other users. Diverse opinions are tolerated on the mailing lists. I like how the project's community and leadership have responded to users who express discontent on the mailing lists -- respectfully and openly, but wary of making radical changes that might jeopardise the project.\""))
+            (li (em "\"Community (people) by far, focus on free software, Scheme, reproducibility, flexibility. Guix is one of the hidden gems of the free software world.\""))
+            (li (em "\"Friendly community, GNU project\""))
+            (li (em "\"I really appreciate everything you do, and I really hope the process for contributors can be modernized with Codeberg or similar forges which is second nature to most developers.\""))
+            (li (em "\"Reproducibility and providing a way for people for being technologically independent and free.\""))
+            (li (em "\"There's many things to love, but most important (and perhaps unloved to a certain extent) is the ability to create Guix channels for any and every purpose. As an effort to package the whole free software world, the community also feels quite diverse, with people and teams often working on vastly different things that somehow come together under one big umbrella.\""))
+            (li (em "\"Guix pack is amazing and allowed me to run some exotic guix packages on foreign systems, and guix system is really cool in general, tons of packages, the best gnu certified distro in general.\""))
+            (li (em "\"Having all my system configuration in one place allow me to remember what changes I did to my system at a glance. I can't imagine going back to a distribution where all the changes I make to a system would need to be done again if I swapped machine.\""))
+            (li (em "\"Freedom! The four software freedoms, plus freedom from side-effects.\""))))
+
+
+      (h3 "Key insights")
+        (p "In this post we've looked at the questions the survey asked participants about their use of Guix. And as a reminder, there were over 900 participants who completed the survey.")
+        (p "The main conclusions I draw from this part are:")
+        (p
+          (ul
+            (li "There's a high level of satisfaction amongst Guix users: about 70% were very satisfied or satisfied. This is really positive as happy users are more likely to continue to use Guix, and may become contributors!")
+            (li "When used on top of another GNU/Linux distribution (hosted) Guix's package management and development environments capabilities are the most utilised parts. When used as a GNU/Linux distribution package management and home environment are the most used parts.")
+            (li "The majority of Guix System users are using it in a graphical desktop configuration, as they become familiar with it they start to use it as a server.")
+            (li "There's lots of great feedback on areas where users would like to see improvements. One thing to bear in mind is that as a volunteer project there may not be people with the time or interest to work on these areas — but nonetheless, consistent feedback is useful for Guix's developers.")
+            (li "Many users would be happy to donate to Guix to support its mission.")))
+        (p "If you missed it, the "
+          (a (@ (href "https://guix.gnu.org/en/blog/2025/guix-user-and-contributor-survey-2024-the-results-part-1/")) "first post")
+          " in this series covers how users adopt Guix. And, the next post will cover how Contributors interact with the project.")
+
+    ) ;; end of content
+    ) ;; end of list
+) ;; end of end
