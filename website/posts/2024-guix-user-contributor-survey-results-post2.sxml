@@ -2,8 +2,8 @@
   (use-modules (apps base templates components) (srfi srfi-19))
   `((title . "Guix User and Contributor Survey 2024: The Results (part 2)")
     (author . "Steve George")
-    (date unquote (make-date 0 0 00 10 23 01 2025 7200))
-    (tags unquote (list "Community"))
+    (date unquote (make-date 0 0 00 13 24 01 2025 3600))
+    (tags unquote (list "Community" "User Survey"))
     (content
       (p "The results from the Guix User and Contributor Survey (2024) are in and we're digging into them in a series of posts! Check out the "
         (a (@ (href "https://guix.gnu.org/en/blog/2025/guix-user-and-contributor-survey-2024-the-results-part-1/")) "first post")
