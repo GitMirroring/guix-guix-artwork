@@ -26,6 +26,7 @@ apps/download/templates/download.scm
 apps/download/templates/download-latest.scm
 apps/media/data.scm
 apps/media/templates/components.scm
+apps/media/templates/publication-list.scm
 apps/media/templates/screenshot.scm
 apps/media/templates/screenshots-overview.scm
 apps/media/templates/video.scm
