@@ -10,7 +10,7 @@
 # Camila Flores Granella <cgranell@redhat.com>, 2022.
 # Arthur Soares <sheoltown@gmail.com>, 2022.
 # Julien Lepiller <fedora-account@lepiller.eu>, 2022.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024, 2025.
 # Alexandre de Siqueira <alex.desiqueira@igdore.org>, 2023.
 # Frank McCay <frank.mccay@outlook.com.br>, 2024.
 # Krascovict Petrov <krascovict@yandex.ru>, 2024.
@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2024-11-14 22:56+0000\n"
+"PO-Revision-Date: 2025-01-25 21:22+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
 "projects/guix/website/pt_BR/>\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.9.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -389,7 +389,7 @@ msgstr "Início"
 
 #: apps/base/templates/components.scm:157
 msgid "archive"
-msgstr "arquivamento"
+msgstr "arquivo"
 
 #: apps/base/templates/components.scm:392
 msgctxt "website menu"
@@ -1951,12 +1951,12 @@ msgid ""
 "list</3>; <4/> may also display the advisory."
 msgstr ""
 "Quando vulnerabilidades de segurança forem encontradas no Guix ou nos "
-"pacotes fornecidos pelo Guix, forneceremos <1>atualizações de "
-"segurança<1.1>pt-br</1.1><1.2>Atualizacoes-de-seguranca.html</1.2></1> "
-"rapidamente e com o mínimo perturbação para os usuários. Quando apropriado, "
-"um aviso de segurança é publicado no blog com a etiqueta <2>Security "
-"Advisory</2> e na <3><3.1>info-guix</3.1>lista de discussão</3>; <4/> também "
-"pode exibir o aviso."
+"pacotes fornecidos pelo Guix, forneceremos <1>atualizações de segurança<1.1"
+">pt-br</1.1><1.2>Atualizacoes-de-seguranca.html</1.2></1> rapidamente e com "
+"o mínimo perturbação para os usuários. Quando apropriado, um aviso de "
+"segurança é publicado no blog com a etiqueta <2>Security Advisory</2> e na "
+"<3><3.1>info-guix</3.1> lista de discussão</3>; <4/> também pode exibir o "
+"aviso."
 
 #: apps/base/templates/security.scm:101
 msgid ""

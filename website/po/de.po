@@ -1,14 +1,14 @@
 # German translations for guix-website package.
 # Copyright (C) 2020 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2019, 2020, 2021, 2022, 2023, 2024.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2019, 2020, 2021, 2022, 2023, 2024, 2025.
 # Jonathan Brielmaier <jonathan.brielmaier@web.de>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201005-2\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2024-11-11 23:14+0000\n"
+"PO-Revision-Date: 2025-01-25 16:43+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/guix/"
 "website/de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.9.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -161,13 +161,13 @@ msgstr ""
 #. English (en) manual.
 #: apps/base/templates/home.scm:142
 msgid "Package<1>en</1><2>Defining-Packages.html</2>"
-msgstr "Pakete<1>de</1><2>Pakete-definieren.html</2>"
+msgstr "Paket<1>de</1><2>Pakete-definieren.html</2>"
 
 #. TRANSLATORS: Invoking guix shell is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:152
 msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
-msgstr "Shell-Umgebungen<1>de</1><2>Aufruf-von-guix-shell.html</2>"
+msgstr "Shell-Umgebung<1>de</1><2>Aufruf-von-guix-shell.html</2>"
 
 #. TRANSLATORS: Invoking guix container is a section name in the
 #. English (en) manual.

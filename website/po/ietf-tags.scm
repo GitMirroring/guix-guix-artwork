@@ -13,6 +13,7 @@
  ("es_ES" . "es")
  ("fa_IR" . "fa")
  ("fr_FR" . "fr")
+ ("it_IT" . "it")
  ("ja_JP" . "ja")
  ("ko_KR" . "ko")
  ("lt_LT" . "lt")

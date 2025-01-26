@@ -2,13 +2,13 @@
 # Copyright (C) YEAR the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
 # Rey Lopezch <taodeking@tutanota.com>, 2024.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2024.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2024, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20240316\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2024-11-11 23:14+0000\n"
+"PO-Revision-Date: 2025-01-25 21:22+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/guix/"
 "website/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.9.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -1944,8 +1944,8 @@ msgstr ""
 "<1>säkerhetsuppdateringar<1.1>en</1.1><1.2>Security-Updates.html</1.2></1> "
 "snabbt och med minimal störning för användarna.   När det är lämpligt kommer "
 "en säkerhetsrådgivning att publiceras på bloggen med taggen <2>Security "
-"Advisory</2>  och på sändlistan <3><3.1>info-guix</3.1>  </3>; <4/> kan "
-"också visa rådet."
+"Advisory</2> och på <3>sändlistan <3.1>info-guix</3.1></3>; <4/> kan också "
+"visa rådet."
 
 #: apps/base/templates/security.scm:101
 msgid ""
