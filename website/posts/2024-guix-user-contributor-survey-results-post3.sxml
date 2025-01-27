@@ -1,0 +1,559 @@
+(begin
+  (use-modules (apps base templates components) (srfi srfi-19))
+  `((title . "Guix User and Contributor Survey 2024: The Results (part 3)")
+    (author . "Steve George")
+    (date unquote (make-date 0 0 00 14 28 01 2025 3600))
+    (tags unquote (list "Community" "User Survey"))
+    (content
+      (p "Today we're looking at the results from the Contributor section of the Guix User and Contributor Survey (2024). The goal was to understand how people contribute to Guix and their overall development experience. A great development experience is important because a Free Software project's sustainability depends on happy contributors to continue the work!")
+      (p "See "
+         (a (@ (href "https://guix.gnu.org/en/blog/2025/guix-user-and-contributor-survey-2024-the-results-part-1/")) "Part 1")
+          " for insights about Guix adoption, and "
+         (a (@ (href "https://guix.gnu.org/en/blog/2025/guix-user-and-contributor-survey-2024-the-results-part-2/")) "Part 2")
+          " for users overall experience. With over 900 participants there's lots of interesting insights!")
+
+
+      (h3 "Contributor community")
+        (p "The survey defined someone as a Contributor if they sent patches of any form. That includes changes to code, but also other improvements such as documentation and translations. Some Guix contributors have commit access to the Guix repository, but it's a much more extensive group than those with commit rights.")
+        (p "Of the survey's 943 full responses, 297 participants classified themselves as current contributors and 58 as previous contributors, so 355 participants were shown this section.")
+        (p "The first question was (Q22), "
+           (b "How many patches do you estimate you've contributed to Guix in the last year?"))
+        (p
+          (table
+            (caption (b "Table 21: Guix contributors patch estimates"))
+            (tr
+              (th "Number of patches") (th "Count") (th "Percentage"))
+            (tr
+              (td "1 — 5 patches") (td "190") (td "61%"))
+            (tr
+              (td "6 — 20 patches") (td "60") (td "19%"))
+            (tr
+              (td "21 — 100 patches") (td "36") (td "12%"))
+            (tr
+              (td "100+ patches") (td "27") (td "9%"))
+            (tr
+              (td "None, but I've contributed in the past") (td "42") (td "N/A"))))
+        (p "Note that the percentages in this table, and throughout the posts, are rounded up to make them easier to refer to.")
+        (p "The percentage is the "
+           (b "percentage of contributors that sent patches in the last year")
+           ". That means the 42 participants who were previous contributors have been excluded.")
+        (p (em "Figure 13") " shows this visually:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-q22.png")
+                     (alt "2024 Guix user survey: GNU Guix contributor patch count bar chart")
+                     (style "width:90%;height:90%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 13: Guix contributor estimated patch count")))
+        (p "As we can see many contributors send a few patches (61%), perhaps updating a package that they personally care about. At the other end of the scale, there are a few contributors who send a phenomenal number of patches.")
+
+
+      (h3 "Active contributors")
+        (p "It's interesting to investigate the size of Guix's contributor community. While running the survey I did some separate research to find out the total number of contributors. I defined an "
+           (b "Active contributor")
+           " as someone who had sent a patch in the last two years, which was a total of 454 people. I deduplicated by names, but as this is a count by email address there may be some double counting.")
+        (p "This research also showed the actual number of patches that were sent by contributors:")
+        (p
+          (table
+            (caption (b "Table 22: Active contributors by patch count"))
+            (tr
+              (th "Number of patches") (th "Count") (th "Percentage of Contributors"))
+            (tr
+              (td "1 — 5 patches") (td "187") (td "41%"))
+            (tr
+              (td "6 — 20 patches") (td "102") (td "22%"))
+            (tr
+              (td "21 — 100 patches") (td "91") (td "20%"))
+            (tr
+              (td "100+ patches") (td "74") (td "16%"))))
+        (p (em "Figure 14") " shows this:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-active-contributors.png")
+                     (alt "2024 Guix user survey: GNU Guix active contributor patch count bar chart")
+                     (style "width:90%;height:90%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 14: Active Guix contributors by patch count")))
+        (p "Together this give us an interesting picture of the contributor community:"
+          (ul
+            (li "There's a good community of active contributors to Guix: 300 in the survey data, and 454 from the direct research.")
+            (li "A significant percentage of contributors send one, or a few patches. This reflects that packaging in Guix can be easy to get started with.")
+            (li "The direct research shows an even distribution of contributors across the different levels of contribution. This demonstrates that there are some contributors who have been working on Guix for a long-time, as well as newer people joining the team. That's great news for the sustainability of the project!")
+            (li "There are also some very committed contributors who have created a lot of patches and been contributing to the project for many years. In fact, the top 10 contributors have all contributed over 700 patches each!")))
+
+
+      (h3 "Types of contribution")
+        (p "The survey also asked contributors (Q23), "
+           (b "How do you participate in the development of Guix?"))
+        (p
+          (table
+            (caption (b "Table 23: Types of contribution"))
+            (tr
+              (th "Type of contribution") (th "Count") (th "Percentage"))
+            (tr
+              (td "Develop new code (patches services, modules, etc)") (td "312") (td "59%"))
+            (tr
+              (td "Review patches") (td "65") (td "12%"))
+            (tr
+              (td "Triage, handle and test bugs") (td "65") (td "12%"))
+            (tr
+              (td "Write documentation") (td "38") (td "7%"))
+            (tr
+              (td "Quality Assurance (QA) and testing") (td "23") (td "4%"))
+            (tr
+              (td "Organise the project (e.g. mailing lists, infrastructure etc)") (td "16") (td "3%"))
+            (tr
+              (td "Localise and translate") (td "12") (td "2%"))
+            (tr
+              (td "Graphical design and User Experience (UX)") (td "2") (td "0.4%"))))
+        (p (em "Figure 15") " shows this as a pie chart (upping my game!):"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-contribution-type.png")
+                     (alt "2024 Guix user survey: GNU Guix types of contribution pie chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 15: Guix contribution types")))
+        (p "Of course, the same person can contribute in multiple areas: as there were 531 responses to this question, from 355 participants, we can see that's happening.")
+        (p "Complex projects like Guix need a variety of contributions, not just code. Guix's web site needs visual designers who have great taste, and certainly a better sense of colour than mine! We need documentation writers to provide the variety of articles and how-tos that we've seen users asking for in the comments. The list goes on!")
+        (p "Unsurprisingly, Guix is code heavy with 60% of contributors focusing in this area, but it's great to see that there are people contributing across the project. Perhaps there's a role you can play?  ... yes, you reading this post!")
+
+
+      (h3 "Paid vs unpaid contribution")
+        (p "FOSS projects exist on a continuum of paid and unpaid contribution. Many projects are wholly built by volunteers. Equally, there are many large and complex projects where the reality is that they're built by paid developers — after all, everyone needs to eat!")
+        (p "To explore this area the survey then asked (Q24), "
+           (b "Are you paid to contribute to Guix?"))
+        (p "The results show:")
+        (p
+          (table
+            (caption (b "Table 24: Contributor compensation"))
+            (tr
+              (th "Type of compensation") (th "Count") (th "Percentage"))
+            (tr
+              (td "I'm an unpaid volunteer") (td "328") (td "94%"))
+            (tr
+              (td "I'm partially paid to work on Guix (e.g. part of my employment or a small grant)") (td "19") (td "5%"))
+            (tr
+              (td "I'm full-time paid to work on Guix") (td "1") (td "0.3%"))
+            (tr
+              (td "No answer") (td "7") (td "N/A"))))
+        (p "We can see this as " (em "Figure 16") " :"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-dev-pay.png")
+                     (alt "2024 Guix user survey: GNU Guix developer compensation pie chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 16: Guix developer compensation")))
+        (p "Some thoughts:"
+          (ul
+            (li "Guix is a volunteer driven project.")
+            (li "The best way to work on Guix professionally is to find a way to make it part of your employment.")
+            (li "For everyone involved in the project the fact that the majority of contributors are doing it in their spare time has to be factored into everything we do, and how we treat each other.")))
+
+
+      (h3 "Previous contributors")
+        (p "Ensuring contributors continue to be excited and active in the project is important for it's health. Ultimately, fewer developers means less can be done. In volunteer projects there's always natural churn as contributor's lives change. But, fixing any issues that discourages contributors is important for maintaining a healthy project.")
+        (p "Question 25 was targeted at the 59 participants who identified themselves as "
+           (em "Previous Contributors")
+           ". It asked, "
+           (b "You previously contributed to Guix, but stopped, why did you stop?"))
+        (p "The detailed results are:")
+        (p
+          (table
+            (caption (b "Table 25: Previous contributor analysis"))
+            (tr
+              (th "Category") (th "Count") (th "Percentage of Previous Contributors"))
+            (tr
+              (td "External circumstances (e.g. other priorities, not enough time, etc)") (td "28") (td "35%"))
+            (tr
+              (td "Response to contributions was slow and/or reviews arduous") (td "12") (td "15%"))
+            (tr
+              (td "The contribution process (e.g. email and patch flow)") (td "11") (td "14%"))
+            (tr
+              (td "Developing in Guix/Guile was too difficult (e.g. REPL/developer tooling)") (td "6") (td "8%"))
+            (tr
+              (td "Guix speed and performance") (td "3") (td "4%"))
+            (tr
+              (td "Project co-ordination, decision making and governance") (td "2") (td "3%"))
+            (tr
+              (td "Lack of appreciation, acknowledgement and/or loneliness") (td "2") (td "3%"))
+            (tr
+              (td "Negative interactions with other contributors (i.e. conflict)") (td "2") (td "3%"))
+            (tr
+              (td "Burnt out from contributing to Guix") (td "2") (td "3%"))
+            (tr
+              (td "Learning Guix internals was too complex (e.g. poor documentation)") (td "1") (td "1%"))
+            (tr
+              (td "Social pressure of doing reviews and/or turning down contributions") (td "1") (td "1%"))
+            (tr
+              (td "Other") (td "10") (td "13%"))))
+        (p (em "Figure 17") " shows this graphically:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-previous-contributor-reason.png")
+                     (alt "2024 Guix user survey: GNU Guix previous contributors reasons for stopping pie chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 17: Reasons for ceasing to contribute to Guix")))
+        (p "There were 80 answers from the 59 participants so some participants chose more than one reason.")
+        (p
+          (ul
+            (li "As we can see a change in external circumstances was the biggest reason and to be expected.")
+            (li "The next reason was "
+                (b "Response to contributions was slow and/or reviews arduous")
+                ", as we'll see this repeatedly showed-up as the biggest issue.")
+            (li "Next was "
+                (b "The contribution process (e.g. email and patch flow)")
+                " which also appears in many comments. Judging by the comments the email and patch flow may be a gateway factor that puts-off potential contributors from starting. There's no way for the survey to determine this as it only covers people that started contributing and then stopped, but the comments are interesting.")))
+
+
+      (h3 "Future contributions")
+        (p "Q26 asked contributors to grade their likelihood of contributing further, this is essentially a satisfaction score.")
+        (p "The question was, "
+           (b "If you currently contribute patches to Guix, how likely are you to do so in the future?"))
+        (p
+          (table
+            (caption (b "Table 26: Future contributions scoring"))
+            (tr
+              (th "Category") (th "Count") (th "Percentage"))
+            (tr
+              (td "Definitely not") (td "7") (td "2%"))
+            (tr
+              (td "Probably not") (td "34") (td "10%"))
+            (tr
+              (td "Moderately likely") (td "80") (td "23%"))
+            (tr
+              (td "Likely") (td "111") (td "31%"))
+            (tr
+              (td "Certain") (td "123") (td "35%"))))
+        (p (em "Figure 18") " shows this graphically:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-contributor-satisfaction.png")
+                     (alt "2024 Guix user survey: Contributor satisfaction pie chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 18: Contributor satisfaction")))
+        (p "Out of the audience of current and previous contributors, 355 in total:"
+          (ul
+            (li "The 35% of contributors who are 'Certain' they'll contribute is a great sign.")
+            (li "The 31% that are 'Likely' shows that there's a good pool of people who could be encouraged to continue to contribute.")
+            (li "We had 58 participants who categoried themselves as Previous Contributors and 41 answered this question with definitely or probably not, that's about 12%. That leaves the 80 (23%) who are loosely positive.")))
+
+      (h3 "Improving contribution")
+        (p "The survey then explored areas of friction for contributors. Anything that reduces friction should increase overall satisfaction for existing contributors.")
+        (p "The question (Q27) was, " (b "What would help you contribute more to the project?"))
+        (p
+          (table
+            (caption (b "Table 27: Contribution improvements"))
+            (tr
+              (th "Answer") (th "Count") (th "Percentage"))
+            (tr
+              (td "Timely reviews and actions taken on contributions") (td "203") (td "20%"))
+            (tr
+              (td "Better read-eval-print loop (REPL) and debugging") (td "124") (td "12%"))
+            (tr
+              (td "Better performance and tuning (e.g. faster guix pull)") (td "102") (td "10%"))
+            (tr
+              (td "Better documentation on Guix's internals (e.g. Guix modules)") (td "100") (td "10%"))
+            (tr
+              (td "Guidance and mentoring from more experienced contributors") (td "100") (td "10%"))
+            (tr
+              (td "Addition of a pull request workflow like GitHub/Gitlab") (td "90") (td "9%"))
+            (tr
+              (td "Improved documentation on the contribution process") (td "77") (td "8%"))
+            (tr
+              (td "Nothing, the limitations to contributing are external to the project") (td "65") (td "7%"))
+            (tr
+              (td "More acknowledgement of contributions") (td "40") (td "4%"))
+            (tr
+              (td "More collaborative interactions (e.g. sprints)") (td "41") (td "4%"))
+            (tr
+              (td "Other") (td "56") (td "6%"))))
+        (p (em "Figure 19") " bar chart visualises this:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-contributor-improv.png")
+                     (alt "2024 Guix user survey: Contributor improvements bar chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 19: Improvements for contributors")))
+        (p "The 355 contributors selected 933 options for this question, so many of them selected multiple aspects that would help them to contribute more to the project.")
+        (p "Conclusions we can draw are:"
+          (ul
+            (li "Ensuring there's "
+                (b "Timely reviews and actions taken on contributions") 
+                " is the biggest concern for contributors, and as we saw also causes contributors to become demoralised and cease working on the project.")
+            (li "The concern over both Debugging and error messages has been a consistent concern from contributors.")
+            (li "Interestingly, documentation of Guix's internals is a priority in this list, but in other questions it doesn't appear as a high priority.")))
+
+
+      (h3 "Comments on improving contribution")
+        (p "Jumping ahead, the last question of the contributor section (Q30) was a comment box. It asked, "
+           (b "Is there anything else that you would do to improve contributing to Guix?"))
+        (p "The full list of comments from "
+            (a (@ (href "https://codeberg.org/futurile/guix-survey/src/branch/main/2024-survey/Q27-guix-improve-contribution-comments.md"))
+               "Q27")
+            ", and "
+            (a (@ (href "https://codeberg.org/futurile/guix-survey/src/branch/main/2024-survey/Q30-guix-other-contribution-improvement-comments.md"))
+               "Q30")
+            " are available and worth reading (or at least scanning!).")
+        (p "Looking across all of them I've created some common themes - picking a couple of example comments to avoid repetition:")
+        (p
+          (ul
+            (li (b "Compensation for developers") ": there were comments from developers who want to work on Guix professionally, or people offering to donate.")
+              (ul
+                (li  (em "\"[Part of a long comment] ... For me personally it really boils down to the review process. Some patches just hang there for many months without *any* reaction. That is quite discouraging to be honest. So if there would be fund raising, I think it should (for a large part) go to paying someone (maybe even multiple people?) to do code reviews and merge patches. And in general do the \"gardening job\" on the issue tracker.\""))
+                (li (em "\"I would be happy to contribute to some kind of fund, maybe by a monthly subscription, which would award stipends for experienced guix contributors to work on patch review.\"")))
+            (li (b "Complexity of contribution") ": where the overall set of steps required to contribute were too complex.")
+              (ul
+                (li (em "\"For occasional contributions, the threshold is higher than for most projects, in part due to less common tools used in the project (bugtracker for example)\""))
+                (li (em "\"[long comment where the substance is] I'd rather spend my limited time contributing to a 100% free software project than reading 20 webpages on how to use all the CLI tooling.\"")))
+            (li (b "Issues with email-based contribution") ": concerns about the steps to create a patch, email it and so forth.")
+              (ul
+                (li (em "\"Difficult; I am not used to the email workflow and since I'm not contributing often it is close to rediscovering everything again which is annoying. There isn't a specific thing that could solve that I guess. apologies if this doesn't say much\""))
+                (li (em "\"The GNU development process with mailing lists and email patches is the most difficult aspect.\"")))
+            (li (b "Issues with speed and capacity of patch reviews") ": this is the highest priority amongst contributors, so there were many comments about patches not being reviewed, or reviews taking a long time.")
+              (ul
+                (li (em "\"I really dislike that 70% of my patches don't get reviewed at all, how simple or trivial they may be. I do really test them and dogfood so contributing seems like a waste of time as someone without commit-access.\""))
+                (li (em "\"I already checked \"timely reviews/actions\", but I want to emphasize how demoralizing my contribution experience was. I was excited about how easy it was to make, test, and submit a patch; I would love to help improve the packaging situation for things that I use. But it's been about a year now since I submitted some patches and have received exactly 0 communication regarding what I submitted. No reviews, no comments, no merge, nothing. Really took the wind out of my sails\"")))
+            (li (b "Automate patch testing and acceptance") ": suggestions to speed up the review pipeline by automating.")
+              (ul
+                (li (em "\"A bias for action. If no one shows interest in a patch, and it's constrained, it should just be landed.\""))
+                (li (em "\"Minimizing the required work needed to keep packages up to date. Most of the best developers in Guix are commiters and all the time they have to spend reviewing package update patches etc. is away from improving Guix's core. They should be able to focus on things like shepherd, bootloader configuration, guix-daemon in guile, distributed substitutes or a more modular system configuration (e.g. letting nginx know of certbot certificates without having to manually pass (ssl-certificate \"/etc/...\")).*\"")))
+            (li (b "Adding more committers") ": comments that more contributors would increase project velocity, and general concerns about how difficult it is to become a committer.")
+              (ul
+                (li (em "\"Keep manual up to date, I think we need more committers doing reviews and give more love to darker corners.\""))
+                (li (em "\"All the best. The project might need more hands to review incoming patches.\"")))
+            (li (b "Addition of a pull requests workflow") ": specific comments requesting the addition of a Forge experience.")
+              (ul
+                (li (em "\"I would use Forgejo (either an instance or at codeberg) to simplify contributions and issue handling. In my humble and personal opinion the forge workflow makes it much easier to get an overview of what is going on and to interact with others on issues and PRs\""))
+                (li (em "\"I think opening a pull request approach would really modernize the way of working and help welcome more people. We could still easily support patches too.\"")))
+            (li (b "Automating package builds and tests") ": comments relating to automation of building packages as part of the contribution flow.")
+              (ul
+                (li (em "\"We really need to improve the CICD situation. I see we have so many system tests that could catch issues. Let's make sure each patch has run at least against a couple of those system tests before it is being merged, or even before a reviewer has even looked at. Today a colleague of mine, who is just getting into Guix because I told him had issues with the u-boot-tools package not being built on a substitute server and being broken. Yeah, that can happen, but it happens all the time and it is such a bad experience for new and existing users.\"")))
+            (li (b "Bugtracker improvements") ": comments about improving the bug tracker.")
+              (ul
+                (li (em "\"A formal method to count the number of users affected by an issue so that developers know what to prioritize. For example, ubuntu's launchpad has a \"bug heat\" metric which counts the number of users that report they are affected by the bug.\"")))
+            (li (b "Debugging and error reporting") ": challenges debugging issues due to difficult error messages in Guix, or underlying Guile weaknesses.")
+              (ul
+                (li (em "\"The development workflow with Guile. I've recently switched to arei/ares, but I'm still a total newbie on how to effectively develop and navigate. I've used quite some Common Lisp, and I have my own channel with a handful packages, but it takes a long time to develop without the necessary knowledge of both Guile setup and Guix setup.\""))
+                (li (em "\"I just want to reiterate that the debugging process can be painful sometimes. Sometimes guile gives error messages that can be bewildering. As an example, I spent awhile debugging the error message \"no value specified for service of type 'myservice'\". The problem was that I omitted the default-value field in my service-type, but the error message could have included the default-value field.\"")))
+            (li (b "Runtime performance and resource usage") ": where it makes the experience of building and testing Guix slow or unusable.")
+              (ul
+                (li (em "\"Foremost faster guix evals. I forget what I was doing while it runs.\""))
+                (li (em "\"Building guix takes too long time for packagers. It is not clear why everything needs to be compiled when only contributing a package. Why does the documentation need to be built when adding a package?\"")))
+            (li (b "Practical guides, how-tos and examples") ": requests for direct instructions or examples, as compared to reference documentation.")
+              (ul
+                (li (em "\"Improve the documentation on how to contribute. It is currently very hard to follow, some sections are simply in the wrong order, others presuppose the reader wants to evaluate several different alternatives instead of pointing to one simple way of doing things. And steps that though simple are unusual and will seem complicated to most people don't get explained in sufficient detail and examples.\"")))
+            (li (b "FSF association as a constraint") ": concerns about Free Software and GNU as an organisation constraining practical user freedom.")
+              (ul
+                (li (em "\"*Drop GNU and drop the hardline stance against discussing any proprietary software. It doesn't have to be supported directly, but at least have a link to Nonguix or something. Or have a feature flag like Nixpkgs. Who cares if the distro is certified by an organization that is pretty much irrelevant, actually giving people agency over their tech is what should be the number one goal.\""))
+                (li (em "\"Guix is one of the GNU projects with the most potential and relevance, but unfortunately it seems association with the FSF is a contributing factor to limited adoption.\"")))
+            (li (b "Not enough FSF") ": comments that the Guix project was not sufficiently supportive of FSF and/or Richard Stallman.")
+              (ul
+                (li (em "\"collaborate more with other GNU projects\"")))
+            (li (b "Commit messages") ": concerns that the commit message format is repetitious or unneccessary.")
+              (ul
+                (li (em "\"Encourage or enforce the usage of commit messages that detail why a change is done (and not what is done - which is already visible from the git diff).\"")))
+            (li (b "Importers and language ecosystem") ": comments about possible improvements to deal with dynamic language ecosystems (e.g. Javascript and Rust).")
+              (ul
+                (li (em "\"Improved build systems and importers. Generally improving management of high-noise ecosystems (Maven, Rust, NPM, …)\""))
+                (li (em "\"Packaging Golang or Rust apps can be difficult and time-consuming because Guix requires all (recursive) dependencies to be packaged in Guix. I often gave up and just re-packaged a precompiled binary from upstream or another distro. It would be much easier if Guix relied on existing language-specific dependency management (e.g., use Cargo.lock files to fix all dependencies) - not perfect from Guix pov, but pragmatic and much more usable.\""))
+                (li (em "\"More flexible package definitions but also more strict filtering of available packages. For example, allow some packages to use the internet in the build path (so you may easily install pip packages like TensorFlow, Flax), but by default do not allow installation of NonFree licenses and network enabled packages. We allow package transformations (--with-commit) which need network access anyway and doesn't verify hashes, I think this can be allowed. The end goal of a package should be to be reproducible from source, but the current goal can be usability, widespread adoption, reliability. This way we can start to use Guix in more scientific experiments and super computers, then the new users can help contribute further.\"")))
+            (li (b "Project communications methods") ": requests for communications within the project to use modern methods (e.g. Matrix, Discourse, Github).")
+              (ul
+                (li (em "\"Having a Discourse instance, so that people can ask questions and others and chime in and the best answers get upvotes. IRC and mailing lists are suboptimal. My success rate of getting ANY reply to my question have been consistently less than 50% regardless of the time of the day, because in IRC it scrolls down and questions go out of focus. Also in IRC the threads of discussion is getting mixed. Keep the IRC, but provide a Discourse instance. I personally even pay for paart of the cost.\"")))
+            (li (b "Repo organisation") ": ideas to widen the set of contributors by having a community repo (e.g. Arch Linux like).")
+              (ul
+                (li (em "\"I would like more packages under Guix, but I am not convinced that adding them all to the Guix channel is the way. I believe a large number of Guix packages should be moved to guix-free or similar channel. The packages in Guix itself should be the minimal ones that come installed in Guix system. The guix-free channel should be part of default-channels.\""))
+                (li (em "\"I feel like channels are a cumbersome alternative to community packages. I previously tried to package a lesser known programming language compiler for Guix but never got replies to my patches to contribute the package. Perhaps there could be a core and community channel with stronger/weaker standards.\"")))
+            (li (b "Project culture") ": concerns about the project being inward looking, not inclusive and with too much gatekeeping. Most comments in this area were very passionate, and in some cases a bit angry.")
+              (ul
+                (li (em "\"TODO lists and direction is very helpful. Lists of \"good first task\" or \"very important — need help with\" etc, things to motivate others to contribute in. Also helpful if people ACTUALLY become part of the distro and it's not all gate-kept by idiots with attitude. I don't want to invest 1000 man hours to prove myself worthy of maintanership of a package!\"")))
+          ) ; improv contribution list
+        ) ;para
+
+
+      (h3 "Organisational and social improvements")
+        (p "It's common in FOSS projects to focus on the technical issues, but Free Software is a social endeavour where organisational and social aspects are just as important. Q28 focused on the social and organisational parts of contribution by asking, "
+          (b "What organisational and social areas would you prioritise to improve Guix?"))
+        (p "This was a ranked question where participants had to prioritise their top 3. The rationale for asking it in this way was to achieve prioritisation.")
+        (p "It's useful to look at the results in two ways, first the table where participants set their highest priority (Rank 1):")
+        (p
+          (table
+            (caption (b "Table 28: Rank 1 — Organisational and social improvements"))
+            (tr
+              (th "Category ") (th "Count") (th "Percentage"))
+            (tr
+              (td "Improve the speed and capacity of the contribution process") (td "213") (td "63%"))
+            (tr
+              (td "Project decision making and co-ordination") (td "36") (td "11%"))
+            (tr
+              (td "Fund raising") (td "22") (td "7%"))
+            (tr
+              (td "Request-for-comments (RFC) process for project-wide decision making") (td "17") (td "5%"))
+            (tr
+              (td "Regular releases (i.e. release management)") (td "19") (td "6%"))
+            (tr
+              (td "In-person collaboration and sprints") (td "8") (td "2%"))
+            (tr
+              (td "Promotion and advocacy") (td "23") (td "7%"))))
+        (p "Out of the 355 participants in this section, 338 answered this question and marked their highest priority.")
+        (p (em "Figure 20") " shows it as a pie chart:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-contributor-social-improv.png")
+                     (alt "2024 Guix user survey: Organisational and social improvements (Rank 1) bar chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 20: Organisational and social improvements to GNU Guix (Rank 1)")))
+        (p "This second table shows how each category was prioritied across all positions:")
+        (p
+          (table
+            (caption (b "Table 29: All Ranks - Organisational and social improvements"))
+            (tr
+              (th "Category ") (th "Rank 1") (th "Rank 2") (th "Rank 3") (th "Overall priority"))
+            (tr
+              (td "Project decison making and co-ordination") (td "2") (td "1") (td "3") (td "1"))
+            (tr
+              (td "Promotion and advocacy") (td "3") (td "3") (td "1") (td "2"))
+            (tr
+              (td "Fund raising") (td "4") (td "5") (td "2") (td "3"))
+            (tr
+              (td "Request-for-comments (RFC) process for project-wide decision making") (td "6") (td "2") (td "4") (td "4"))
+            (tr
+              (td "Improve the speed and capacity of the contribution process") (td "1") (td "6") (td "6") (td "5"))
+            (tr
+              (td "Regular releases (i.e. release management)") (td "5") (td "4") (td "5") (td "6"))
+            (tr
+              (td "In-person collaboration and sprints") (td "7") (td "7") (td "7") (td "7"))))
+        (p (em "Figure 21") " shows this as a stacked bar chart. Each of the categories is the position for a rank (priority), so the smallest overall priority is the most important:"
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-contributor-social-improv-all.png")
+                     (alt "2024 Guix user survey: Organisational and social improvements (All ranks) stacked bar chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 21: Organisational and social improvements to GNU Guix (All Ranks)")))
+        (p "Looking at these together:"
+          (ul
+            (li "It's clear that the highest priority (table 28) is to "
+                (b "Improve the speed and capacity of the contribution process")
+                ", as 63% of participants selected it and nothing else was close to it.")
+            (li "I found it quite confusing that it didn't also score highly in the second and third rank questions, which negatively impacts the overall score. This seems to be caused by the question having a significant drop-off in answers: 338 participants set their 'Rank 1', but only 264 set a 'Rank 2' and then 180 set a 'Rank 3'. The conclusion I draw is that for many contributors the sole important organisational improvement is to improve the speed and capacity of the contribution process.")
+            (li "Nonetheless, overall "
+                (b "Project decision making and co-ordination") 
+                " was the most important social improvement across all ranks, and it was the second most important one for 'Rank 1' — so that's pretty consistent. Other than improving the contribution process this was the next most important item on contributors minds.")
+            (li (b "Promotion and advocacy") 
+                " also seems to be important, though there are very few comments about it in the survey overall. The next most important across all ranks was "
+                (b "Fund raising") ", which does get some comments.")))
+
+      (h3 "Technical improvements")
+        (p "The partner question was Q29 which asked, "
+           (b "What technical areas would you prioritise to improve Guix overall?"))
+        (p "This was also a ranked question where participants had to prioritise their top 3.")
+        (p
+          (table
+            (caption (b "Table 30: Rank 1 — Technical improvements"))
+            (tr
+              (th "Category ") (th "Count") (th "Percentage"))
+            (tr
+              (td "Debugging and error reporting") (td "63") (td "18%"))
+            (tr
+              (td "Making the latest version of packages available (package freshness)") (td "50") (td "14%"))
+            (tr
+              (td "Automate patch testing and acceptance") (td "42") (td "12%"))
+            (tr
+              (td "Runtime performance (speed and memory use)") (td "36") (td "10%"))
+            (tr
+              (td "Package reliability (e.g. installs and works)") (td "30") (td "9%"))
+            (tr
+              (td "Contribution workflow (e.g. Pull Requests)") (td "26") (td "8%"))
+            (tr
+              (td "More packages (more is better!)") (td "23") (td "7%"))
+            (tr
+              (td "Improving Guix's modules") (td "20") (td "6%"))
+            (tr
+              (td "Project infrastructure (e.g. continuous integration)") (td "20") (td "6%"))
+            (tr
+              (td "Guix System services") (td "12") (td "3%"))
+            (tr
+              (td "Guix Home services") (td "10") (td "3%"))
+            (tr
+              (td "Stable releases (e.g. regular tested releases)") (td "8") (td "2%"))
+            (tr
+              (td "Focused packages (fewer is better!)") (td "5") (td "1%"))))
+        (p "There were 345 answers for the highest priority, 327 for the second rank and 285 for the third rank — so not as significant a drop-off as for the social question. "
+             (em "Figure 22") " shows this as a bar chart:"
+             (figure
+               (img (@ (src "/static/blog/img/2024-guix-survey-gen-contributor-tech-improv.png")
+                       (alt "2024 Guix user survey: Technical improvements (Rank 1) bar chart")
+                       (style "width:100%;height:100%;")))
+                (figcaption (@ (style "font-weight:bold;")) "Figure 22: Technical improvements to GNU Guix (Rank 1)")))
+        (p "As before I've converted them to priorities in each rank. The smallest overall score is the highest priority:")
+        (p
+          (table
+            (caption (b "Table 29: All Ranks — Organisational and social improvements"))
+            (tr
+              (th "Category ") (th "Rank 1") (th "Rank 2") (th "Rank 3") (th "Overall priority"))
+            (tr
+              (td "Automate patch testing and acceptance") (td "3") (td "2") (td "1") (td "1"))
+            (tr
+              (td "Runtime performance (speed and memory use)") (td "4") (td "1") (td "3") (td "2"))
+            (tr
+              (td "Debugging and error reporting") (td "1") (td "4") (td "7") (td "3"))
+            (tr
+              (td "Project infrastructure (e.g. continuous integration)") (td "9") (td "3") (td "2") (td "4"))
+            (tr
+              (td "Contribution workflow (e.g. Pull Requests)") (td "6") (td "5") (td "5") (td "5"))
+            (tr
+              (td "Making the latest version of packages avalable (package freshness)") (td "2") (td "8") (td "6") (td "6"))
+            (tr
+              (td "Package reliability (e.g. installs and works)") (td "5") (td "7") (td "4") (td "7"))
+            (tr
+              (td "More packages (more is better!)") (td "7") (td "6") (td "10") (td "8"))
+            (tr
+              (td "Guix Home services") (td "11") (td "10") (td "8") (td "9"))
+            (tr
+              (td "Improving Guix's modules") (td "8") (td "12") (td "9") (td "10"))
+            (tr
+              (td "Guix System services") (td "10") (td "9") (td "11") (td "11"))
+            (tr
+              (td "Stable releases (e.g. regular tested releases)") (td "12") (td "11") (td "12") (td "12"))
+            (tr
+              (td "Focused packages (fewer is better!)") (td "13") (td "13") (td "13") (td "13"))))
+        (p (em "Figure 23") " shows this as a stacked bar chart."
+           (figure
+             (img (@ (src "/static/blog/img/2024-guix-survey-gen-contributor-tech-improv-all.png")
+                     (alt "2024 Guix user survey: Technical improvements (All ranks) stacked bar chart")
+                     (style "width:100%;height:100%;")))
+              (figcaption (@ (style "font-weight:bold;")) "Figure 23: Technical improvements to GNU Guix (All Ranks)")))
+        (p "Some things that are interesting from this question:"
+          (ul
+            (li "For the technical improvements there isn't a single over-riding 'Rank 1' priority (table 30). The first choice, "
+                (b "Debugging and error reporting") ", does come up consistently in comments as a problem for packagers, and across all three ranks it's the third priority.")
+            (li "Across all ranks "
+                (b "Debugging and error reporting") " along with "
+                (b "Runtime performance (speed and memory)") 
+                " are high priorities. These are probably quite connected as there's lots of comments in the survey about error reporting and slow evaluations making development time-consuming and difficult.")
+            (li "It's possible to think of the second and third priorities for 'Rank 1' (table 30) as being connected, since the velocity needed for "
+                (b "Making the latest version of packages available") " would be helped by "
+                (b "Automate patch testing and acceptance") 
+                ". We can see from the second table that through all priorities this is the area that contributors care about the most.")
+            (li "We asked the same question of all Users (Q21) earlier in the survey. This time the question was for Contributors only and there were a few specific contribution-focused options. It's interesting to see the contrast between contributors and users priorities:")
+              (ul
+                (li "For both the contributor (P2) and users (P1) improving the runtime performance was a high priority, so it's pretty consistent.")
+                (li "For users making Guix easier to learn was the second highest priority, there wasn't really an equivalent option in the contributor question.")
+                (li "Users identified "
+                    (b "Making the latest versions of packages available (package freshness)")
+                    " as very important and it's also a high priority in the first rank for contributors. However, overall it was middle of the pack for them — with both "
+                    (b "Project infrastructure (e.g. continuous integration)") " and "
+                    (b "Contribution workflow (e.g. Pull Requests)")
+                    " coming higher."))))
+
+
+      (h3 "Key insights recap")
+        (p "That completes our review of the contributor section! Here are the key insights I draw:")
+        (p
+          (ol
+            (li "The size of the active contributor community (~450) is really exciting. Many developers send a few patches (~60%), while at the other end of the scale there are some who have sent hundreds.")
+            (li "Retaining and developing contributors is important for the project's sustainability. About 66% of active developers are likely to contribute again. That's great, how can we encourage that to happen?")
+            (li "The key reasons contributors stopped (aside from life changes) was a slow response to contributions and the contribution process (e.g email and patch flow).")
+            (li "Improving the capacity and speed of reviews was also the over-riding concern for active contributors by a significant margin. High priority suggestions were automating patch testing and acceptance, along with improving the projects infrastructure (e.g. continuous integration).")
+            (li "Technical improvements to the developer experience were improving debugging and error reporting, runtime performance and also providing a more commonly used contribution process (e.g. Pull Requests).")
+            (li "Finally, the project is 95% a volunteer one, so we should bear in mind that everyone's contributing to Guix on their personal time! While it's great to see all this fantastic feedback and it's very useful, Guix is a collective of volunteers with the constraints that brings.")))
+
+
+      (h3 "Getting the Data")
+        (p "We've really squeezed the juice from the lemon over these three posts — but maybe you'd like to dig into the data and do your own analysis? If so head over to the "
+           (a (@ (href "https://codeberg.org/futurile/guix-survey/src/branch/main/2024-survey")) "Guix Survey repository")
+           " where you'll find all the data available to create your own plots!")
+
+
+    ) ;; end of content
+  ) ;; end of list
+) ;; end of end
