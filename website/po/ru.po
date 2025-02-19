@@ -11,12 +11,13 @@
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024, 2025.
 # Aleksei Chepugov <a.chepugov@gmail.com>, 2024.
 # Roland Smith <pstravilka@gmail.com>, 2024.
+# Aleksej Chepugov <a.chepugov@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2025-01-25 21:22+0000\n"
+"PO-Revision-Date: 2025-02-18 23:02+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Russian <https://translate.fedoraproject.org/projects/guix/"
 "website/ru/>\n"
@@ -26,7 +27,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 5.10\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -38,7 +39,7 @@ msgstr "Русский"
 #: apps/base/templates/home.scm:20
 msgctxt "webpage title"
 msgid "GNU Guix transactional package manager and distribution"
-msgstr "Менеджер и дистрибутив транзакционных пакетов GNU Guix"
+msgstr "Транзакционный менеджер пакетов и дистрибутив GNU Guix"
 
 #: apps/base/templates/home.scm:22
 msgid ""
@@ -49,7 +50,7 @@ msgid ""
 msgstr ""
 "Guix - это дистрибутив операционной системы GNU.\n"
 "   Guix - это технология, уважающая свободу пользователей компьютеров.\n"
-"   Вы можете запускать систему для любых целей, изучать, как она\n"
+"   Вы вольны запускать систему для любых целей, изучать, как она\n"
 "   работает, улучшать ее и делиться ею со всем миром."
 
 #. TRANSLATORS: |-separated list of webpage keywords
@@ -90,6 +91,13 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
+"GNU Guix - это <1>менеджер пакетов<1.1>ru</1.1><1.2>Upravlenie-"
+"paketami.html</1.2></1> для систем GNU/Linux. Он разработан, чтобы "
+"предоставить пользователям <2>больше контроля</2> над их вычислительными "
+"средами общего и специализированного назначения и облегчить "
+"<3>воспроизводимость в любое время<3.1>ru</3.1><3.2>Vyzov-guix-"
+"time_002dmachine.html</3.2></3> и <4>развертывание<4.1>ru</4.1><4.2>Zapusk-"
+"guix-deploy.html</4.2></4> на одном или многих устройствах."
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
@@ -166,13 +174,13 @@ msgstr "Паке́т<1>ru</1><2>Opisanie-paketov.html</2>"
 #. English (en) manual.
 #: apps/base/templates/home.scm:152
 msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
-msgstr ""
+msgstr "Среда оболочки<1>ru</1><2>Zapusk-guix-shell.html</2>"
 
 #. TRANSLATORS: Invoking guix container is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:162
 msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
-msgstr ""
+msgstr "Контейнер<1>ru</1><2>Zapusk-guix-container.html</2>"
 
 #. TRANSLATORS: System Configuration is a section name in the
 #. English (en) manual.
@@ -189,6 +197,7 @@ msgstr "Создайте среду сегодня"
 #: apps/base/templates/home.scm:188
 msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
 msgstr ""
+"Воспроизведи в любое время<1>ru</1><2>Vyzov-guix-time_002dmachine.html</2>"
 
 #. TRANSLATORS: The * indicates there's more information in another place.
 #: apps/base/templates/home.scm:192
@@ -205,25 +214,15 @@ msgid "One Language for Everything"
 msgstr "Один язык для всего"
 
 #: apps/base/templates/home.scm:214
-#, fuzzy
-#| msgid ""
-#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
-#| "level embedded domain-specific languages (EDSLs) to <3>define "
-#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
-#| "html</4.2></4>."
 msgid ""
 "Use Guile Scheme APIs, including high-level embedded domain-specific "
 "languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
-"<1>Настраиваемый.</1> Он предоставляет API на <2>Guile Scheme</2>, включая "
-"высокоуровневые встроенные языки, специфичные для домена (EDSL), для "
-"<3>определения пакетов<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> и "
-"<4>конфигурации всей системы<4.1>en</4.1><4.2>System-Configuration."
-"html</4.2></4>."
+"Используйте API-интерфейсы Guile Scheme, включая высокоуровневые встроенные "
+"доменно-специфические языки (EDSL) для определения пакетов и конфигураций "
+"всей системы."
 
 #: apps/base/templates/home.scm:218
-#, fuzzy
 msgctxt "button"
 msgid "CHECK THE API"
 msgstr "ПРОВЕРИТЬ API"
@@ -235,13 +234,11 @@ msgid "<1>en</1>Programming-Interface.html"
 msgstr "<1>ru</1>Programmnyi-interfeis.html"
 
 #: apps/base/templates/home.scm:227
-#, fuzzy
 msgctxt "button"
 msgid "WHAT'S GUILE"
-msgstr "ЧТО ТАКОЕ GUILE?"
+msgstr "ЧТО ТАКОЕ GUILE"
 
 #: apps/base/templates/home.scm:244
-#, fuzzy
 msgid "All of It, Free Software"
 msgstr "Все это, свободное ПО"
 
@@ -288,9 +285,6 @@ msgid "ALL FIELDS..."
 msgstr "ВСЕ СФЕРЫ..."
 
 #: apps/base/templates/home.scm:300
-#, fuzzy
-#| msgctxt "website menu"
-#| msgid "Guix"
 msgid "Get Guix"
 msgstr "Получить Guix"
 
@@ -303,7 +297,6 @@ msgstr ""
 "выбору. Он не будет конфликтовать с менеджером пакетов вашего дистрибутива."
 
 #: apps/base/templates/home.scm:322
-#, fuzzy
 msgid "Get the Guix System"
 msgstr "Получить Guix System"
 
@@ -326,7 +319,7 @@ msgstr "ОБЗОР"
 #. English (en) manual.
 #: apps/base/templates/home.scm:329 apps/download/data.scm:31
 msgid "<1>en</1>System-Installation.html"
-msgstr "<1>ru</1>Установка-системы.html"
+msgstr "<1>ru</1>Ustanovka-sistemy.html"
 
 #: apps/base/templates/home.scm:351
 msgid "Instructional Videos"
@@ -415,13 +408,13 @@ msgstr "Загрузить"
 #: apps/base/templates/components.scm:410
 msgctxt "website menu"
 msgid "Standard"
-msgstr "Стандартная"
+msgstr "Стандартные"
 
 #: apps/base/templates/components.scm:413
 #: apps/download/templates/download-latest.scm:171
 msgctxt "website menu"
 msgid "Latest"
-msgstr "Последняя"
+msgstr "Последние"
 
 #: apps/base/templates/components.scm:416 apps/base/templates/help.scm:28
 #: apps/base/templates/help.scm:32
@@ -474,7 +467,7 @@ msgstr "Видео"
 #: apps/base/templates/components.scm:442
 msgctxt "website menu"
 msgid "Cookbook"
-msgstr "Справочник"
+msgstr "Книга рецептов"
 
 #. TRANSLATORS: This is the cookbook link in
 #. the header bar.  Please choose the English (en)
@@ -847,7 +840,7 @@ msgstr ""
 
 #: apps/base/data.scm:163
 msgid "GNU System Discuss Mailing List"
-msgstr "Список рассылки для обсуждения системы GNU"
+msgstr "Список рассылки обсуждений системы GNU"
 
 #: apps/base/data.scm:165
 msgid "Discussion about the development of the broader GNU system."
@@ -855,7 +848,7 @@ msgstr "Обсуждения о разработке более широкой �
 
 #: apps/base/data.scm:170
 msgid "GNU/Linux-libre Mailing List"
-msgstr "Список рассылки для GNU/Linux-libre"
+msgstr "Список рассылки GNU/Linux-libre"
 
 #: apps/base/data.scm:172
 msgid "Workgroup for fully free GNU/Linux distributions."
@@ -863,7 +856,7 @@ msgstr "Рабочая группа для полностью свободных
 
 #: apps/base/data.scm:177
 msgid "GNU Info Mailing List"
-msgstr "Список рассылки для информации о GNU"
+msgstr "Информационный список рассылки GNU"
 
 #: apps/base/data.scm:179
 msgid "GNU software announcements."
@@ -929,10 +922,9 @@ msgid ""
 "            include the latest changes from Guix's source files. It is\n"
 "            more up-to-date than the manual for the release of Guix."
 msgstr ""
-"Эта версия руководства часто обновляется, чтобы\n"
-"            включить последние изменения из исходных файлов Guix. Она\n"
-"            более актуальная, чем руководство по релизной версии\n"
-"            Guix."
+"Эта версия руководства часто обновляется, чтобы содержать последние "
+"изменения из исходных файлов Guix. Она более актуальная, чем руководство для "
+"релизной версии Guix."
 
 #: apps/base/templates/help.scm:83
 msgid "Read latest manual"
@@ -950,7 +942,7 @@ msgid ""
 "            well as other topics that present advanced features of the\n"
 "            system."
 msgstr ""
-"В сборник видеороликов включены обучающие материалы,\n"
+"Сборник видеороликов включает обучающие материалы,\n"
 "            помогающие начать повседневное использование GNU Guix,\n"
 "            а также другие темы, в которых представлены расширенные "
 "возможности\n"
@@ -1384,10 +1376,10 @@ msgid ""
 "have a look at the styleguides and the work of other translators"
 msgstr ""
 "Вы можете помочь перевести <1>программное обеспечение</1>, <2>описания "
-"пакетов</2>, <3>руководство</3>, <4>справочник примеров</4> и этот <5>веб-"
-"сайт</5> на ваш язык.  Обратитесь к команде вашего языка в <6>Translation "
-"Project</6>, чтобы ознакомиться с руководствами по стилю и работой других "
-"переводчиков"
+"пакетов</2>, <3>руководство</3>, <4>справочник примеров</4> и этот "
+"<5>веб-сайт</5> на ваш язык. Обратитесь к команде вашего языка в "
+"<6>Translation Project</6>, чтобы ознакомиться с руководствами по стилю и "
+"работой других переводчиков"
 
 #: apps/base/templates/contribute.scm:291
 msgid ""
@@ -1747,9 +1739,9 @@ msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Donations|Branding|Logo"
 msgstr ""
-"GNU|Linux|Unix|Бесплатное программное обеспечение|Программное обеспечение "
-"Libre|Операционная система|GNU Hurd|Менеджер пакетов GNU Guix|Пожертвования|"
-"Брендинг|Логотип"
+"GNU|Linux|Unix|Бесплатное программное обеспечение|Свободное программное "
+"обеспечение|Операционная система|GNU Hurd|Менеджер пакетов GNU "
+"Guix|Пожертвования|Брендинг|Логотип"
 
 #: apps/base/templates/graphics.scm:32
 msgid "Graphics"
@@ -1813,7 +1805,7 @@ msgstr "IRC"
 
 #: apps/base/templates/irc.scm:20
 msgid "Internet relay chat."
-msgstr "Internet relay chat."
+msgstr "Интернет-чат."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #: apps/base/templates/irc.scm:23
@@ -1990,10 +1982,9 @@ msgid "Get blog updates"
 msgstr "Получить обновления блога"
 
 #: apps/blog/templates/components.scm:69
-#, fuzzy
 msgctxt "button"
 msgid "Atom feed"
-msgstr "Atom лента"
+msgstr "Новостная лента Atom"
 
 #: apps/blog/templates/components.scm:71
 msgid "Posts by topic"
@@ -2017,7 +2008,7 @@ msgstr "Блог"
 
 #: apps/blog/templates/post-list.scm:26 apps/blog/templates/post.scm:28
 msgid "Blog posts about GNU Guix."
-msgstr "Блог о GNU Guix"
+msgstr "Сообщения блога о GNU Guix."
 
 #: apps/blog/templates/post.scm:54
 msgid "Related topics:"
@@ -2031,18 +2022,15 @@ msgid ""
 "License</2> (version 1.3 or later, with no Invariant Sections, no\n"
 "Front-Cover Texts, and no Back-Cover Texts)."
 msgstr ""
-"Если не указано иное, записи в блоге на этом сайте\n"
-" защищены авторским правом их соответствующих авторов и опубликованы в "
-"соответствии с условиями лицензии\n"
-" <1>CC-BY-SA 4.0</1> и <2>GNU Free Documentation License</2> (версия 1.3 или "
-"более поздняя, без неизменяемых разделов, без текста на лицевой обложке и "
-"без текста на задней обложке)."
+"Если не указано иное, сообщения в блоге этого сайта защищены авторскими "
+"правами соответствующих авторов и опубликованы на условиях лицензии <1>CC-BY-"
+"SA 4.0</1> и <2>свободной лицензией документации GNU</2> (версия 1.3 или "
+"более поздняя, без инвариантных разделов, без текстов на передней обложке и "
+"текстов на задней обложке)."
 
 #: apps/blog/templates/tag.scm:28
-#, fuzzy
-#| msgid "Videos about GNU Guix."
 msgid "Blog posts about <1/> on GNU Guix."
-msgstr "Видео о GNU Guix."
+msgstr "Сообщения блога о <1/> GNU Guix."
 
 #: apps/blog/templates/tag.scm:55
 msgid "Blog — "
@@ -2075,7 +2063,7 @@ msgstr "<1>ru</1>Zapusk-Guix-na-virtualxnoi-mashine.html"
 #: apps/download/data.scm:49
 msgctxt "download page title"
 msgid "GNU Guix <1/> Binary"
-msgstr "GNU Guix <1/> Бинарный образ"
+msgstr "GNU Guix <1/> Исполняемый образ"
 
 #: apps/download/data.scm:51 apps/download/templates/download-latest.scm:88
 msgid ""
@@ -2104,7 +2092,7 @@ msgstr "Распространение исходного кода."
 #. manual.
 #: apps/download/data.scm:77
 msgid "<1>en</1>Requirements.html"
-msgstr ""
+msgstr "<1>ru</1>Trebovaniya.html"
 
 #: apps/download/templates/components.scm:25
 #: apps/download/templates/download-latest.scm:130
@@ -2129,6 +2117,8 @@ msgid ""
 "Installers and source files for GNU Guix.  GNU Guix can be\n"
 "   installed on different GNU/Linux distributions."
 msgstr ""
+"Установщики и исходные файлы GNU Guix. GNU Guix может быть установлен в "
+"разных дистрибутивах GNU/Linux."
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
@@ -2157,6 +2147,13 @@ msgid ""
 "          can be installed as an additional package manager on top of an\n"
 "          installed Linux-based system."
 msgstr ""
+"Начиная с версии <1/>, автономная Guix система <2> может быть "
+"установлена<2.1>ru</2.1><2.2>Ustanovka-sistemy.html</2.2></2> на машину с "
+"архитектурой i686, x86_64, ARMv7 или AArch64.  Она использует ядро <3>Linux-"
+"Libre</3> и систему инициализации <4>GNU Shepherd</4>. В качестве "
+"альтернативы GNU Guix\n"
+"          может быть установлен как дополнительный менеджер пакетов поверх\n"
+"          установленной системы на базе Linux."
 
 #: apps/download/templates/download.scm:74
 msgid ""
@@ -2164,66 +2161,71 @@ msgid ""
 "          image as well as GNU Guix can be found on the GNU servers at <1/"
 ">.  Older releases can still be found on <2/>."
 msgstr ""
+"Исходный код и двоичные файлы ISO-образа дистрибутива Guix System\n"
+"          а также GNU Guix можно найти на серверах GNU по адресу <1/>.  "
+"Более старые версии также еще можно найти <2/>."
 
 #: apps/download/templates/download-latest.scm:69
 msgctxt "download page title"
 msgid "GNU Guix System on Linux"
-msgstr ""
+msgstr "GNU Guix System на Linux"
 
 #: apps/download/templates/download-latest.scm:70
 msgid "USB/DVD ISO installer of the standalone Guix System on Linux."
-msgstr ""
+msgstr "USB/DVD ISO-установщик автономной системы Guix System на Linux."
 
 #: apps/download/templates/download-latest.scm:78
 msgctxt "download page title"
 msgid "GNU Guix System on GNU Hurd"
-msgstr ""
+msgstr "GNU Guix System на GNU Hurd"
 
 #: apps/download/templates/download-latest.scm:79
 msgid "Virtual machine image of the standalone Guix System on GNU Hurd."
-msgstr ""
+msgstr "Образ виртуальной машины автономной системы Guix на GNU Hurd."
 
 #: apps/download/templates/download-latest.scm:87
 msgctxt "download page title"
 msgid "GNU Guix binary"
-msgstr ""
+msgstr "GNU Guix бинарный образ"
 
 #: apps/download/templates/download-latest.scm:97
 msgctxt "download page title"
 msgid "GNU Guix System on Linux for Pinebook Pro"
-msgstr ""
+msgstr "GNU Guix System на Linux для Pinebook Pro"
 
 #: apps/download/templates/download-latest.scm:98
 msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
-msgstr ""
+msgstr "Голый загрузочный образ Guix System на Linux для Pinebook Pro."
 
 #: apps/download/templates/download-latest.scm:106
 msgctxt "download page title"
 msgid "GNU Guix System on Linux for VisionFive2"
-msgstr ""
+msgstr "GNU Guix System на Linux для VisionFive2"
 
 #: apps/download/templates/download-latest.scm:107
 msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
-msgstr ""
+msgstr "Голый загрузочный образ Guix System на Linux для VisionFive2."
 
 #: apps/download/templates/download-latest.scm:140
 msgid "Build details: "
-msgstr ""
+msgstr "Подробности сборки: "
 
 #: apps/download/templates/download-latest.scm:156
 msgctxt "webpage title"
 msgid "Download latest"
-msgstr ""
+msgstr "Скачать последнюю версию"
 
 #: apps/download/templates/download-latest.scm:158
 msgid ""
 "Download latest development GNU Guix System images built\n"
 "by the Cuirass continuous integration system."
 msgstr ""
+"Загрузите последние образы системы GNU Guix, созданные\n"
+"системой непрерывной интеграции Cuirass."
 
 #: apps/download/templates/download-latest.scm:176
 msgid "Download latest development images"
-msgstr ""
+msgstr "Загрузите последние образы для разработки"
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
@@ -2235,6 +2237,11 @@ msgid ""
 "you might prefer to use well-tested released images\n"
 "that can be found <4>here.</4>"
 msgstr ""
+"Загрузите последние образы GNU Guix System, созданные системой непрерывной "
+"интеграции <1>Cuirass<1.1>ru</1.1><1.2>Dlitelxnaya-integraciya.html</1.2></"
+"1> по адресу <2/>. Эти образы являются <3>снимками разработки</3>, вы можете "
+"предпочесть использовать хорошо протестированные выпущенные образы\n"
+"которые можно найти <4>здесь.</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
 #: apps/media/data.scm:113
@@ -2244,7 +2251,7 @@ msgstr "Доклад конференции"
 
 #: apps/media/data.scm:31
 msgid "Ludovic Courtès, Ricardo Wurmus"
-msgstr "Ludovic Courtès, Ricardo Wurmus"
+msgstr "Людовик Куртес, Рикардо Вурмус"
 
 #: apps/media/data.scm:45 apps/media/data.scm:58
 msgctxt "publication type"
@@ -2255,21 +2262,21 @@ msgstr "Статья"
 #: apps/media/data.scm:92 apps/media/data.scm:99 apps/media/data.scm:106
 msgctxt "publication type"
 msgid "Journal article"
-msgstr ""
+msgstr "Журнальная статья"
 
 #: apps/media/data.scm:67 apps/media/data.scm:85
 msgctxt "publication type"
 msgid "Book chapter"
-msgstr ""
+msgstr "Глава из книги"
 
 #: apps/media/data.scm:120
 msgctxt "screenshot title"
 msgid "Graphical log-in"
-msgstr ""
+msgstr "Графический вход в систему"
 
 #: apps/media/data.scm:124
 msgid "Graphical log-in screen"
-msgstr ""
+msgstr "Графический экран входа в систему"
 
 #: apps/media/data.scm:127
 msgctxt "screenshot title"
@@ -2283,13 +2290,11 @@ msgstr "Графическая среда GNOME"
 #: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Plasma"
-msgstr ""
+msgstr "Plasma"
 
 #: apps/media/data.scm:138
-#, fuzzy
-#| msgid "Xfce desktop environment"
 msgid "Plasma desktop environment"
-msgstr "Среда рабочего стола Xfce"
+msgstr "Среда рабочего стола Plasma"
 
 #: apps/media/data.scm:141
 msgctxt "screenshot title"
@@ -2307,7 +2312,7 @@ msgstr "Виртуальные машины"
 
 #: apps/media/data.scm:152
 msgid "Virtual machine started with 'guix system vm'"
-msgstr ""
+msgstr "Виртуальная машина запущенная с помощью 'guix system vm'"
 
 #: apps/media/data.scm:155
 msgctxt "screenshot title"
@@ -2316,7 +2321,7 @@ msgstr "Sway"
 
 #: apps/media/data.scm:159
 msgid "Sway window manager running wayland"
-msgstr ""
+msgstr "Оконный менеджер Sway под управлением wayland"
 
 #: apps/media/data.scm:162
 msgctxt "screenshot title"
@@ -2325,36 +2330,34 @@ msgstr "Enlightenment"
 
 #: apps/media/data.scm:166
 msgid "Enlightenment, Inkscape, and Cyrillic text"
-msgstr ""
+msgstr "Enlightenment, Inkscape и кириллический текст"
 
 #: apps/media/data.scm:172
 msgctxt "video title"
 msgid "SeaGL: Everyday use of Guix"
-msgstr ""
+msgstr "SeaGL: ежедневное использование Guix"
 
 #: apps/media/data.scm:180
 msgctxt "video title"
 msgid "Bitcoin Build System Security"
-msgstr ""
+msgstr "Безопасность системы сборки Bitcoin"
 
 #: apps/media/data.scm:187
-#, fuzzy
-#| msgid "System Administration"
 msgctxt "video title"
 msgid "Reproducible System Administration with GNU Guix"
-msgstr "Администрирование системы"
+msgstr "Воспроизводимое системное администрирование с GNU Guix"
 
 #: apps/media/data.scm:194
 msgctxt "video title"
 msgid "Beyond containers: Reproducible software environments with GNU Guix"
-msgstr ""
+msgstr "За пределами контейнеров: Воспроизводимые программные среды с GNU Guix"
 
 #: apps/media/templates/components.scm:37
 #: apps/media/templates/components.scm:85
 #: apps/media/templates/components.scm:158 apps/media/templates/video.scm:32
 msgctxt "SRFI-19 date->string format"
 msgid "~b ~d, ~Y"
-msgstr ""
+msgstr "~e ~B ~Y года"
 
 #: apps/media/templates/components.scm:65
 msgid "Playlist: "
@@ -2368,42 +2371,38 @@ msgstr "Плейлист"
 #. TRANSLATORS: <1/> is a date, <2/> is a list of authors.
 #: apps/media/templates/components.scm:73
 #: apps/media/templates/components.scm:203
-#, fuzzy
-#| msgid " (Page <1/> of <2/>)"
 msgid "Published <1/> by <2/>"
-msgstr " (Страница <1/> из <2/>)"
+msgstr "Опубликовано в <1/> благодаря <2/>"
 
 #. TRANSLATORS: This is a tag that indicates a
 #. publication is scientific.
 #: apps/media/templates/components.scm:100
 msgid "[Scientific]"
-msgstr ""
+msgstr "[Научная публикация]"
 
 #. TRANSLATORS: This is a help text indicating a
 #. publication is scientific.
 #: apps/media/templates/components.scm:103
 msgid "Scientific"
-msgstr ""
+msgstr "Научная публикация"
 
 #. TRANSLATORS: <1/> is a publication type, <2/> is a date, and
 #. <3/> is a list of authors.
 #: apps/media/templates/components.scm:112
-#, fuzzy
-#| msgid " (Page <1/> of <2/>)"
 msgid "<1/>. Published <2/> by <3/>. "
-msgstr " (Страница <1/> из <2/>)"
+msgstr "<1/>. Опубликовано в <2/> благодаря <3/>. "
 
 #. TRANSLATORS: Alternative text indicating that
 #. a video is playing.
 #: apps/media/templates/components.scm:190
 msgid "Playing: "
-msgstr ""
+msgstr "Воспроизводится: "
 
 #. TRANSLATORS: Tool tip indicating that a video
 #. is playing.
 #: apps/media/templates/components.scm:194
 msgid "Playing"
-msgstr ""
+msgstr "Воспроизводится"
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17
@@ -2422,23 +2421,21 @@ msgid ""
 "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU "
 "Guix package manager|Help resources|Videos"
 msgstr ""
+"GNU|Linux|Unix|Бесплатное ПО|Свободное ПО|Операционная система|GNU Hurd|"
+"Пакетный менеджер GNU Guix|Справочные ресурсы|Видео"
 
 #: apps/media/templates/video.scm:74
 msgid "It seems your browser can't read this video."
 msgstr "Похоже, ваш браузер не может воспроизвести это видео."
 
 #: apps/media/templates/video.scm:76
-#, fuzzy
-#| msgid "Download"
 msgid "Download video"
-msgstr "Загрузить"
+msgstr "Скачать видео"
 
 #. TRANSLATORS: <1/> is a date, <2/> is a list of authors.
 #: apps/media/templates/video.scm:87
-#, fuzzy
-#| msgid " (Page <1/> of <2/>)"
 msgid "Published <1/> by <2/>. "
-msgstr " (Страница <1/> из <2/>)"
+msgstr "Опубликовано в <1/> благодаря <2/>. "
 
 #: apps/media/templates/video-list.scm:27
 msgctxt "webpage title"
@@ -2456,6 +2453,11 @@ msgid ""
 "from different sources; some come from the project itself, some from the "
 "community of users, and some from independent reviewers and organizations."
 msgstr ""
+"Ниже приведен список видеороликов, знакомящих с GNU Guix и его "
+"многочисленными возможностями, а также показывающих, как он используется в "
+"различных областях. Эти видео взяты из разных источников: некоторые - из "
+"самого проекта, некоторые - из сообщества пользователей, а некоторые - от "
+"независимых рецензентов и организаций."
 
 #~ msgid ""
 #~ "<1>Liberating.</1> Guix is a distribution of the <2>GNU operating "
