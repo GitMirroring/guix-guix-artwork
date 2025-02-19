@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: guix-website 20240905\n"
+"Project-Id-Version: guix-website 20250219\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-09-05 21:41+0200\n"
+"POT-Creation-Date: 2025-02-19 11:36+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -369,7 +369,7 @@ msgstr ""
 msgid "website menu:"
 msgstr ""
 
-#: apps/base/templates/components.scm:404 apps/download/templates/download.scm:43 apps/download/templates/download.scm:47 apps/download/templates/download-latest.scm:156 apps/download/templates/download-latest.scm:161
+#: apps/base/templates/components.scm:404 apps/download/templates/download.scm:43 apps/download/templates/download.scm:47 apps/download/templates/download-latest.scm:165 apps/download/templates/download-latest.scm:170
 #, xml-text
 msgctxt "website menu"
 msgid "Download"
@@ -381,7 +381,7 @@ msgctxt "website menu"
 msgid "Standard"
 msgstr ""
 
-#: apps/base/templates/components.scm:413 apps/download/templates/download-latest.scm:162
+#: apps/base/templates/components.scm:413 apps/download/templates/download-latest.scm:171
 #, xml-text
 msgctxt "website menu"
 msgid "Latest"
@@ -501,7 +501,7 @@ msgctxt "website menu"
 msgid "Screenshots"
 msgstr ""
 
-#: apps/base/templates/components.scm:479
+#: apps/base/templates/components.scm:479 apps/media/templates/publication-list.scm:28 apps/media/templates/publication-list.scm:32
 #, xml-text
 msgctxt "website menu"
 msgid "Publications"
@@ -1662,7 +1662,7 @@ msgstr ""
 msgid "<1>en</1>Requirements.html"
 msgstr ""
 
-#: apps/download/templates/components.scm:25 apps/download/templates/download-latest.scm:121
+#: apps/download/templates/components.scm:25 apps/download/templates/download-latest.scm:130
 #, xml-text
 msgid "Download options:"
 msgstr ""
@@ -1690,7 +1690,7 @@ msgstr ""
 
 #. TRANSLATORS: |-separated list of webpage keywords
 #. TRANSLATORS: |-separated list of webpage keywords
-#: apps/download/templates/download.scm:40 apps/download/templates/download-latest.scm:153
+#: apps/download/templates/download.scm:40 apps/download/templates/download-latest.scm:162
 #, xml-text
 msgid "GNU|Linux|Unix|Free software|Libre software|Operating system|GNU Hurd|GNU Guix package manager|Installer|Source code|Package manager"
 msgstr ""
@@ -1751,30 +1751,41 @@ msgstr ""
 msgid "Guix System on Linux barebones bootable raw image for Pinebook Pro."
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:131
+#: apps/download/templates/download-latest.scm:106
+#, xml-text
+msgctxt "download page title"
+msgid "GNU Guix System on Linux for VisionFive2"
+msgstr ""
+
+#: apps/download/templates/download-latest.scm:107
+#, xml-text
+msgid "Guix System on Linux barebones bootable raw image for VisionFive2."
+msgstr ""
+
+#: apps/download/templates/download-latest.scm:140
 #, xml-text
 msgid "Build details: "
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:147
+#: apps/download/templates/download-latest.scm:156
 #, xml-text
 msgctxt "webpage title"
 msgid "Download latest"
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:149
+#: apps/download/templates/download-latest.scm:158
 #, xml-text
 msgid "Download latest development GNU Guix System images built\nby the Cuirass continuous integration system."
 msgstr ""
 
-#: apps/download/templates/download-latest.scm:167
+#: apps/download/templates/download-latest.scm:176
 #, xml-text
 msgid "Download latest development images"
 msgstr ""
 
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
-#: apps/download/templates/download-latest.scm:170
+#: apps/download/templates/download-latest.scm:179
 #, xml-text
 msgid "Download latest GNU Guix System images built by the <1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous integration system at <2/>. These images are <3>development snapshots</3>, you might prefer to use well-tested released images\nthat can be found <4>here.</4>"
 msgstr ""
@@ -1965,6 +1976,33 @@ msgstr ""
 #: apps/media/templates/components.scm:194
 #, xml-text
 msgid "Playing"
+msgstr ""
+
+#: apps/media/templates/publication-list.scm:22
+#, xml-text
+msgctxt "webpage title"
+msgid "Publications"
+msgstr ""
+
+#: apps/media/templates/publication-list.scm:24
+#, xml-text
+msgid "A list of written publications about GNU Guix."
+msgstr ""
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+#, xml-text
+msgid "Publications|Papers"
+msgstr ""
+
+#: apps/media/templates/publication-list.scm:37
+#, xml-text
+msgid "Publications"
+msgstr ""
+
+#: apps/media/templates/publication-list.scm:39
+#, xml-text
+msgid "The following is a list of written materials that talk about GNU Guix. It is a diverse collection of writings, from blog posts to grey literature to academic and research papers."
 msgstr ""
 
 #: apps/media/templates/screenshot.scm:20 apps/media/templates/screenshots-overview.scm:17

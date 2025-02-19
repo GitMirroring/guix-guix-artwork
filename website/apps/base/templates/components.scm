@@ -562,8 +562,8 @@ manual.
      The number of the page that should be displayed as active.
 
    BASE-URL (string)
-     Absolute URL path to prepend to page numbers. For example:
-     '/en/blog'. This would result in URLs like: '/en/blog/page/N',
+     URL path segment to prepend to page numbers. For example:
+     'blog'. This would result in URLs like: '/en/blog/page/N/',
      where N is the number of the page."
   `(nav
     (@ (class "page-selector"))
@@ -577,8 +577,8 @@ manual.
 	    (list
 	     (button-little
 	      #:label page-number
-	      #:url (url-path-join base-url "page"
-				   (number->string page-number) "")
+              #:url (guix-url (url-path-join base-url "page"
+                                             (number->string page-number) ""))
 	      #:active (= page-number active-page))
 	     " ")) ; NOTE: Force space for readability in non-CSS browsers.
 	  (iota pages 1))

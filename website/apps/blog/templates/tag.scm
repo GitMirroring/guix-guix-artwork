@@ -42,7 +42,7 @@ management|Reproducibility") #\|)
            (theme-url "css/sidebar.css"))
      #:crumbs
      (list (crumb (C_ "website menu" "Blog") (guix-url "blog/"))
-	   (crumb tag (guix-url (tag-url-path tag)))
+           (crumb tag (guix-url (url-path-join (tag-url-path tag) "")))
            (crumb (G_ (string-append "Page " page-number ""))
 		  (guix-url (url-path-join (tag-url-path tag)
 					   "page"
@@ -61,6 +61,6 @@ management|Reproducibility") #\|)
 	 ,@(map blog:post-preview (context-datum context "items"))
 	 ,(page-selector (string->number total-pages)
 			 (string->number page-number)
-			 (guix-url "blog")))
+                         (tag-url-path tag)))
 
 	,(blog:sidebar (context-datum context "tags") tag))))))

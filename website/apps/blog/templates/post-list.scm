@@ -56,6 +56,6 @@ management|Reproducibility") #\|)
 	 ,@(map blog:post-preview (context-datum context "items"))
 	 ,(page-selector (string->number total-pages)
 			 (string->number page-number)
-			 (guix-url "blog")))
+                         "blog"))
 
 	,(blog:sidebar (context-datum context "tags")))))))

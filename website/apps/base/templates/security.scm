@@ -92,10 +92,10 @@ system|GNU Hurd|GNU Guix package manager|Security updates") #\|)
                             (G_ "Security-Updates.html")))
           " quickly and with minimal disruption for users.  When appropriate, "
           "a security advisory is published on the blog with the "
-          ,(G_ `(a (@ (href ,(guix-url "blog/tags/security-advisory")))
+          ,(G_ `(a (@ (href ,(guix-url "blog/tags/security-advisory/")))
                    "Security Advisory tag"))
           " and on the "
-          ,(G_ `(a (@ (href ,(guix-url "contact")))
+          ,(G_ `(a (@ (href ,(guix-url "contact/")))
                    ,(G_ `(code "info-guix")) " mailing list"))
           "; " (code "guix pull --news") " may also display the advisory."))
       ,(G_

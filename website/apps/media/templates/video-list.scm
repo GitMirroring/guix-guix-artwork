@@ -64,4 +64,4 @@ system|GNU Hurd|GNU Guix package manager|Help resources|Videos") #\|)
 
          ,(page-selector (string->number total-pages)
 			 (string->number page-number)
-			 (guix-url "videos"))))))))
+                         "videos")))))))

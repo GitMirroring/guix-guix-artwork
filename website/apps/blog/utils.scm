@@ -93,13 +93,13 @@
 
 
 (define (tag-url-path tag)
-  "Return a URL path for the TAG in the form blog/tags/TAG-SLUG.
+  "Return URL path segments for the TAG in the form blog/tags/TAG-SLUG.
+   You will want to end the path with a slash so 'localized-root-path'
+   down the road prepends the language tag.
 
    TAG (string)
      A tag as used by Haunt posts. For example: 'Scheme API'."
-  ;; Note: End the path with a slash so 'localized-root-path' down the road
-  ;; prepends the language tag.
-  (url-path-join "blog" "tags" (slugify tag) ""))
+  (url-path-join "blog" "tags" (slugify tag)))
 
 
 
