@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201005-2\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2025-01-25 16:43+0000\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-02-22 13:43+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/guix/"
 "website/de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 5.10\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -518,6 +518,8 @@ msgid "Screenshots"
 msgstr "Bildschirmfotos"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Publikationen"
@@ -838,7 +840,7 @@ msgid ""
 "Private alias to reach the <1>maintainer collective</1>.  This should "
 "generally not be used to discuss technical issues."
 msgstr ""
-"Private Alias-Adresse, um das <1>Kollektiv aus allen Betreuern bzw.@: "
+"Private Alias-Adresse, um das <1>Kollektiv aus allen Betreuern bzw. "
 "Maintainern</1> zu erreichen. Darüber sollten im Allgemeinen keine "
 "technischen Probleme diskuttiert werden."
 
@@ -2397,6 +2399,40 @@ msgstr "Wird abgespielt: "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "Wird abgespielt"
+
+#: apps/media/templates/publication-list.scm:22
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "Publikationen"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr ""
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgid "Publications|Papers"
+msgstr "Publikationen"
+
+#: apps/media/templates/publication-list.scm:37
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgid "Publications"
+msgstr "Publikationen"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17

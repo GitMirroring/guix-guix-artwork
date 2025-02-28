@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201117\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2025-01-25 21:22+0000\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-02-27 12:49+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Spanish <https://translate.fedoraproject.org/projects/guix/"
 "website/es/>\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 5.10\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -71,8 +71,8 @@ msgid ""
 "Guix package manager|GNU Guile|Guile Scheme|Transactional upgrades|"
 "Functional package management|Reproducibility"
 msgstr ""
-"GNU|Linux|Unix|Free software|Software libre|Sistema operativo|GNU "
-"Hurd|GNU|Guix|gestor de paquetes|GNU Guile|Guile Scheme|Actualizaciones "
+"GNU|Linux|Unix|Free software|Software libre|Sistema operativo|GNU Hurd|GNU|"
+"Guix|gestor de paquetes|GNU Guile|Guile Scheme|Actualizaciones "
 "transaccionales|Gestor de paquetes funcional|Reproducibilidad"
 
 #: apps/base/templates/home.scm:32 apps/base/templates/components.scm:402
@@ -94,13 +94,13 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
-"GNU Guix es un <1>gestor de paquetes<1.1>es</1.1><1.2>Gestion-de-"
-"paquetes.html</1.2></1> para sistemas GNU con Linux. Está diseñado para "
-"otorgar a los usuarios <2>más control</2> sobre sus computadoras de "
-"propósito general y en ambientes de computación especializada, haciendo más "
-"fácil <3>reproducir en el tiempo<3.1>es</3.1><3.2>Invocacion-de-guix-"
-"time_002dmachine.html</3.2></3> y <4>desplegar<4.1>es</4.1><4.2>Invocacion-"
-"de-guix-deploy.html</4.2></4> a uno o muchos dispositivos."
+"GNU Guix es un <1>gestor de paquetes<1.1>es</1.1><1.2>Gestion-de-paquetes."
+"html</1.2></1> para sistemas GNU con Linux. Está diseñado para otorgar a los "
+"usuarios <2>más control</2> sobre sus computadoras de propósito general y en "
+"ambientes de computación especializada, haciendo más fácil <3>reproducir en "
+"el tiempo<3.1>es</3.1><3.2>Invocacion-de-guix-time_002dmachine."
+"html</3.2></3> y <4>desplegar<4.1>es</4.1><4.2>Invocacion-de-guix-deploy."
+"html</4.2></4> a uno o muchos dispositivos."
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
@@ -164,8 +164,8 @@ msgstr ""
 "escritorio, aplicaciones, herramientas de sistema, lenguajes de programación "
 "y sus datos y otros artefactos digitales que funcionan como bloques de "
 "construcción para crear entornos de shell, contenedores y sistemas para "
-"diferentes necesidades de computación <2>reproducibles<2.1/>https://"
-"en.wikipedia.org/wiki/Reproducible_builds</2>."
+"diferentes necesidades de computación <2>reproducibles<2.1/>https://en."
+"wikipedia.org/wiki/Reproducible_builds</2>."
 
 #. TRANSLATORS: Defining Packages is a section name in the
 #. English (en) manual.
@@ -525,6 +525,8 @@ msgid "Screenshots"
 msgstr "Capturas de pantalla"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Publicaciones"
@@ -666,8 +668,8 @@ msgstr ""
 "configuracion-del-sistema.html</1.2></1> sin estado y reproducibles. Esta "
 "vez todo el sistema es hackeable en Scheme, desde el <2>disco RAM "
 "inicial<2.1>es</2.1><2.2>Disco-en-RAM-inicial.html</2.2></2> al <3>sistema "
-"de inicialización</3>, y a los <4>servicios del sistema<4.1>es</4.1><4.2"
-">Definicion-de-servicios.html</4.2></4>."
+"de inicialización</3>, y a los <4>servicios del "
+"sistema<4.1>es</4.1><4.2>Definicion-de-servicios.html</4.2></4>."
 
 #: apps/base/templates/about.scm:106 apps/base/data.scm:149
 msgid "Maintainers"
@@ -1942,8 +1944,8 @@ msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"Los usuarios deberían <1>verificar<1.1>es</1.1><1.2>Instalacion-"
-"binaria.html</1.2></1> sus descargas antes de su extracción o ejecución."
+"Los usuarios deberían <1>verificar<1.1>es</1.1><1.2>Instalacion-binaria."
+"html</1.2></1> sus descargas antes de su extracción o ejecución."
 
 #: apps/base/templates/security.scm:85
 msgid "Security updates"
@@ -2436,6 +2438,34 @@ msgstr "Reproduciendo: "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "Reproduciendo"
+
+#: apps/media/templates/publication-list.scm:22
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "Publicaciones"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr "Una lista de publicaciones escritas sobre GNU Guix."
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+msgid "Publications|Papers"
+msgstr "Publicaciones|Documentos"
+
+#: apps/media/templates/publication-list.scm:37
+msgid "Publications"
+msgstr "Publicaciones"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
+"La siguiente es una lista de materiales escritos que hablan sobre GNU Guix. "
+"Se trata de una colección diversa de escritos, desde entradas de blog hasta "
+"literatura gris, pasando por documentos académicos y de investigación."
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17

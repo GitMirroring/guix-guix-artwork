@@ -16,8 +16,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2025-02-18 23:02+0000\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-02-27 18:04+0000\n"
 "Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Russian <https://translate.fedoraproject.org/projects/guix/"
 "website/ru/>\n"
@@ -91,13 +91,13 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
-"GNU Guix - это <1>менеджер пакетов<1.1>ru</1.1><1.2>Upravlenie-"
-"paketami.html</1.2></1> для систем GNU/Linux. Он разработан, чтобы "
-"предоставить пользователям <2>больше контроля</2> над их вычислительными "
-"средами общего и специализированного назначения и облегчить "
-"<3>воспроизводимость в любое время<3.1>ru</3.1><3.2>Vyzov-guix-"
-"time_002dmachine.html</3.2></3> и <4>развертывание<4.1>ru</4.1><4.2>Zapusk-"
-"guix-deploy.html</4.2></4> на одном или многих устройствах."
+"GNU Guix - это <1>менеджер пакетов<1.1>ru</1.1><1.2>Upravlenie-paketami."
+"html</1.2></1> для систем GNU/Linux. Он разработан, чтобы предоставить "
+"пользователям <2>больше контроля</2> над их вычислительными средами общего и "
+"специализированного назначения и облегчить <3>воспроизводимость в любое "
+"время<3.1>ru</3.1><3.2>Vyzov-guix-time_002dmachine.html</3.2></3> и "
+"<4>развертывание<4.1>ru</4.1><4.2>Zapusk-guix-deploy.html</4.2></4> на одном "
+"или многих устройствах."
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
@@ -474,7 +474,7 @@ msgstr "Книга рецептов"
 #. cookbook or a more appropriate translation.
 #: apps/base/templates/components.scm:447
 msgid "cookbook/en/"
-msgstr "cookbook/en/"
+msgstr "cookbook/ru/"
 
 #: apps/base/templates/components.scm:450
 msgctxt "website menu"
@@ -522,6 +522,8 @@ msgid "Screenshots"
 msgstr "Скриншоты"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Публикации"
@@ -1376,10 +1378,10 @@ msgid ""
 "have a look at the styleguides and the work of other translators"
 msgstr ""
 "Вы можете помочь перевести <1>программное обеспечение</1>, <2>описания "
-"пакетов</2>, <3>руководство</3>, <4>справочник примеров</4> и этот "
-"<5>веб-сайт</5> на ваш язык. Обратитесь к команде вашего языка в "
-"<6>Translation Project</6>, чтобы ознакомиться с руководствами по стилю и "
-"работой других переводчиков"
+"пакетов</2>, <3>руководство</3>, <4>справочник примеров</4> и этот <5>веб-"
+"сайт</5> на ваш язык. Обратитесь к команде вашего языка в <6>Translation "
+"Project</6>, чтобы ознакомиться с руководствами по стилю и работой других "
+"переводчиков"
 
 #: apps/base/templates/contribute.scm:291
 msgid ""
@@ -1740,8 +1742,8 @@ msgid ""
 "Guix package manager|Donations|Branding|Logo"
 msgstr ""
 "GNU|Linux|Unix|Бесплатное программное обеспечение|Свободное программное "
-"обеспечение|Операционная система|GNU Hurd|Менеджер пакетов GNU "
-"Guix|Пожертвования|Брендинг|Логотип"
+"обеспечение|Операционная система|GNU Hurd|Менеджер пакетов GNU Guix|"
+"Пожертвования|Брендинг|Логотип"
 
 #: apps/base/templates/graphics.scm:32
 msgid "Graphics"
@@ -1946,8 +1948,8 @@ msgstr ""
 "Guix, мы предоставляем <1>обновления безопасности<1.1>ru</1.1><1.2>Security-"
 "Updates.html</1.2></1> быстро и с минимальными неудобствами для "
 "пользователей. При необходимости рекомендации по безопасности публикуются в "
-"блоге с тегом <2>Рекомендации по безопасности</2> и в <3>списке рассылки <3.1"
-">info-guix</3.1></3>; <4/> также могут быть показаны рекомендации."
+"блоге с тегом <2>Рекомендации по безопасности</2> и в <3>списке рассылки "
+"<3.1>info-guix</3.1></3>; <4/> также могут быть показаны рекомендации."
 
 #: apps/base/templates/security.scm:101
 msgid ""
@@ -2238,9 +2240,10 @@ msgid ""
 "that can be found <4>here.</4>"
 msgstr ""
 "Загрузите последние образы GNU Guix System, созданные системой непрерывной "
-"интеграции <1>Cuirass<1.1>ru</1.1><1.2>Dlitelxnaya-integraciya.html</1.2></"
-"1> по адресу <2/>. Эти образы являются <3>снимками разработки</3>, вы можете "
-"предпочесть использовать хорошо протестированные выпущенные образы\n"
+"интеграции <1>Cuirass<1.1>ru</1.1><1.2>Dlitelxnaya-integraciya."
+"html</1.2></1> по адресу <2/>. Эти образы являются <3>снимками "
+"разработки</3>, вы можете предпочесть использовать хорошо протестированные "
+"выпущенные образы\n"
 "которые можно найти <4>здесь.</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
@@ -2403,6 +2406,40 @@ msgstr "Воспроизводится: "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "Воспроизводится"
+
+#: apps/media/templates/publication-list.scm:22
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "Публикации"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr ""
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgid "Publications|Papers"
+msgstr "Публикации"
+
+#: apps/media/templates/publication-list.scm:37
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgid "Publications"
+msgstr "Публикации"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17
