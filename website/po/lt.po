@@ -3,13 +3,15 @@
 # This file is distributed under the same license as the guix-website package.
 # Tautvydas Žukauskas <tautzuk@tutanota.com>, 2022, 2023.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
+# Baltazaras Zukauskas <baltazaras.zukauskas@gmail.com>, 2025.
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220914\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2024-11-11 23:14+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-03-03 23:56+0000\n"
+"Last-Translator: Baltazaras Zukauskas <baltazaras.zukauskas@gmail.com>\n"
 "Language-Team: Lithuanian <https://translate.fedoraproject.org/projects/guix/"
 "website/lt/>\n"
 "Language: lt\n"
@@ -19,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > "
 "19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? "
 "1 : 2);\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.10.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -83,19 +85,24 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
+"„GNU Guix“ yra „GNU/Linux“ sistemų <1>paketų tvarkyklė<1.1>en</1.1><1.2"
+">Package-Management.html</1.2></1>. Ji sukurtas taip, kad naudotojai galėtų "
+"<2>geriau valdyti</2> savo bendrosios paskirties ir specializuotas "
+"skaičiavimo aplinkas, o laikui bėgant jas būtų <3>lengviau "
+"atkurti<3.1>en</3.1><3.2>Invoking-guix-time_002dmachine.html</3.2></3> ir "
+"<4>įdiegti<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> viename ar "
+"keliuose įrenginiuose."
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
 msgid "FEATURES"
-msgstr ""
+msgstr "SAVYBĖS"
 
 #. TRANSLATORS: Features is a section name in the English (en)
 #. manual.
 #: apps/base/templates/home.scm:77
-#, fuzzy
-#| msgid "<1>en</1>Requirements.html"
 msgid "<1>en</1>Features.html"
-msgstr "<1>en</1>Requirements.html"
+msgstr "<1>en</1>Features.html"
 
 #: apps/base/templates/home.scm:81 apps/base/templates/home.scm:305
 #: apps/base/templates/home.scm:335
@@ -110,30 +117,30 @@ msgstr "PRISIDĖTI"
 
 #: apps/base/templates/home.scm:98
 msgid "Give Users Control"
-msgstr ""
+msgstr "Suteikite vartotojams kontrolę"
 
 #: apps/base/templates/home.scm:99
 msgid ""
 "Users on the same machine can manage their own packages independently from "
 "each other, without superuser privileges."
 msgstr ""
+"To paties įrenginio vartotojai gali valdyti savo paketus nepriklausomai "
+"vienas nuo kito, be supervartotojo privilegijų."
 
 #: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
 msgctxt "button"
 msgid "LEARN MORE"
-msgstr ""
+msgstr "SUŽINOKITE DAUGIAU"
 
 #. TRANSLATORS: Package Management is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:105
-#, fuzzy
-#| msgid "<1>en</1>Requirements.html"
 msgid "<1>en</1>Package-Management.html"
-msgstr "<1>en</1>Requirements.html"
+msgstr "<1>en</1>Package-Management.html"
 
 #: apps/base/templates/home.scm:122
 msgid "Reproducible Outputs"
-msgstr ""
+msgstr "Atgaminamos išeitys"
 
 #: apps/base/templates/home.scm:123
 msgid ""
@@ -144,105 +151,96 @@ msgid ""
 "Reproducible_builds</2> shell environments, containers and systems for "
 "different computing needs."
 msgstr ""
+"„Guix“ teikia <1>tūkstančius paketų</1>, apimančius darbalaukio aplinkas, "
+"programas, sistemos įrankius, programavimo kalbas ir jų duomenis bei kitus "
+"skaitmeninius artefaktus, kurie veikia kaip <2>atkuriamos<2.1/>https://"
+"en.wikipedia.org/wiki/Reproducible_builds</2>, apvalkalo aplinkos, "
+"konteinerių ir sistemų kūrimo blokai įvairiems skaičiavimo poreikiams."
 
 #. TRANSLATORS: Defining Packages is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:142
 msgid "Package<1>en</1><2>Defining-Packages.html</2>"
-msgstr ""
+msgstr "Paketas<1>en</1><2>Defining-Packages.html</2>"
 
 #. TRANSLATORS: Invoking guix shell is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:152
 msgid "Shell Environment<1>en</1><2>Invoking-guix-shell.html</2>"
-msgstr ""
+msgstr "Shell aplinka<1>en</1><2>Invoking-guix-shell.html</2>"
 
 #. TRANSLATORS: Invoking guix container is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:162
 msgid "Container<1>en</1><2>Invoking-guix-container.html</2>"
-msgstr ""
+msgstr "Konteineris<1>en</1><2>Invoking-guix-container.html</2>"
 
 #. TRANSLATORS: System Configuration is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:172
-#, fuzzy
-#| msgid "<1>en</1>System-Installation.html"
 msgid "Systems<1>en</1><2>System-Configuration.html</2>"
-msgstr "<1>en</1>System-Installation.html"
+msgstr "Sistemos<1>en</1><2>System-Configuration.html</2>"
 
 #: apps/base/templates/home.scm:184
 msgid "Build an environment today"
-msgstr ""
+msgstr "Sukurkite aplinką šiandien"
 
 #. TRANSLATORS: Invoking guix time-machine is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:188
 msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
-msgstr ""
+msgstr "Atgaminti laiku<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
 
 #. TRANSLATORS: The * indicates there's more information in another place.
 #: apps/base/templates/home.scm:192
 msgid "Get the same environment in the future<1>*</1>"
-msgstr ""
+msgstr "Ateityje gaukite tą pačią aplinką<1>*</1>"
 
 #: apps/base/templates/home.scm:200
-#, fuzzy
-#| msgctxt "button"
-#| msgid "ALL PACKAGES"
 msgctxt "button"
 msgid "EXPLORE PACKAGES"
-msgstr "VISI PAKETAI"
+msgstr "IŠTIRKITE PAKETUS"
 
 #: apps/base/templates/home.scm:213
 msgid "One Language for Everything"
-msgstr ""
+msgstr "Viena kalba viskam"
 
 #: apps/base/templates/home.scm:214
-#, fuzzy
-#| msgid ""
-#| "<1>Hackable.</1> It provides <2>Guile Scheme</2> APIs, including high-"
-#| "level embedded domain-specific languages (EDSLs) to <3>define "
-#| "packages<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> and <4>whole-"
-#| "system configurations<4.1>en</4.1><4.2>System-Configuration."
-#| "html</4.2></4>."
 msgid ""
 "Use Guile Scheme APIs, including high-level embedded domain-specific "
 "languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
-"<1>Konfigūruojama.</1> Ji suteikia <2>Guile Scheme</2> API, įskaitant aukšto "
-"lygio įterptosios srities kalbas (EDSLs) <3>paketų "
-"apibrėžimui<3.1>en</3.1><3.2>Defining-Packages.html</3.2></3> ir <4>visos "
-"sistemos konfigūracijoms<4.1>en</4.1><4.2>System-Configuration."
-"html</4.2></4>."
+"Norėdami apibrėžti paketus ir visos sistemos konfigūracijas, naudokite Guile "
+"Scheme API, įskaitant aukšto lygio įterptas domeno specifines kalbas (EDSL)."
 
 #: apps/base/templates/home.scm:218
 msgctxt "button"
 msgid "CHECK THE API"
-msgstr ""
+msgstr "PATIKRINKITE API"
 
 #. TRANSLATORS: Programming Interface is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:221
-#, fuzzy
-#| msgid "<1>en</1>Binary-Installation.html"
 msgid "<1>en</1>Programming-Interface.html"
-msgstr "<1>en</1>Binary-Installation.html"
+msgstr "<1>en</1>Programming-Interface.html"
 
 #: apps/base/templates/home.scm:227
 msgctxt "button"
 msgid "WHAT'S GUILE"
-msgstr ""
+msgstr "KAS YRA GUILE"
 
 #: apps/base/templates/home.scm:244
 msgid "All of It, Free Software"
-msgstr ""
+msgstr "Viskas, nemokama programinė įranga"
 
 #: apps/base/templates/home.scm:245
 msgid ""
 "Guix is a GNU Project—which respects the freedom of computer users. You are "
 "free to use, study, modify, and share Guix and all the packages it provides."
 msgstr ""
+"„Guix“ yra „GNU“ projektas, kuris gerbia kompiuterių vartotojų laisvę. "
+"Galite laisvai naudoti, studijuoti, keisti ir bendrinti „Guix“ ir visus jo "
+"teikiamus paketus."
 
 #: apps/base/templates/home.scm:250
 msgid "philosophy/free-sw.en.html"
@@ -278,35 +276,33 @@ msgid "ALL FIELDS..."
 msgstr "VISOS SRITYS..."
 
 #: apps/base/templates/home.scm:300
-#, fuzzy
-#| msgctxt "website menu"
-#| msgid "Guix"
 msgid "Get Guix"
-msgstr "Guix"
+msgstr "Gaukite „Guix“"
 
 #: apps/base/templates/home.scm:301
 msgid ""
 "You can use Guix on top of any GNU/Linux distribution of your preference. It "
 "won't clash with your distro's package manager."
 msgstr ""
+"Galite naudoti „Guix“ bet kurioje jūsų pasirinktoje „GNU/Linux“ "
+"distribucijoje. Tai nesutrikdys jūsų distribucijos paketų tvarkyklės veikimo."
 
 #: apps/base/templates/home.scm:322
-#, fuzzy
-#| msgctxt "download page title"
-#| msgid "GNU Guix System on Linux"
 msgid "Get the Guix System"
-msgstr "GNU Guix sistema Linux"
+msgstr "Gaukite „Guix“ sistemą"
 
 #: apps/base/templates/home.scm:323
 msgid ""
 "A complete GNU operating system harnessing all the capabilities of the Guix "
 "software. Spawned by Guix itself."
 msgstr ""
+"Pilna „GNU“ operacinė sistema, išnaudojanti visas „Guix“ programinės įrangos "
+"galimybes. Sukurta pačios „Guix“."
 
 #: apps/base/templates/home.scm:326
 msgctxt "button"
 msgid "OVERVIEW"
-msgstr ""
+msgstr "APŽVALGA"
 
 #. TRANSLATORS: System installation is a section name in the
 #. English (en) manual.
@@ -432,7 +428,7 @@ msgstr "GNU Guix Vadovas <1/>"
 #. manual or a more appropriate translation.
 #: apps/base/templates/components.scm:429
 msgid "manual/en/"
-msgstr ""
+msgstr "manual/en/"
 
 #: apps/base/templates/components.scm:430
 msgctxt "website menu"
@@ -444,7 +440,7 @@ msgstr "GNU Guix Vadovas (naujausias)"
 #. manual or a more appropriate translation.
 #: apps/base/templates/components.scm:435
 msgid "manual/devel/en/"
-msgstr ""
+msgstr "manual/devel/en/"
 
 #: apps/base/templates/components.scm:438
 msgctxt "website menu"
@@ -468,10 +464,8 @@ msgstr "Receptų knyga"
 #. the header bar.  Please choose the English (en)
 #. cookbook or a more appropriate translation.
 #: apps/base/templates/components.scm:447
-#, fuzzy
-#| msgid "Cookbook"
 msgid "cookbook/en/"
-msgstr "Receptų knyga"
+msgstr "cookbook/en/"
 
 #: apps/base/templates/components.scm:450
 msgctxt "website menu"
@@ -519,9 +513,11 @@ msgid "Screenshots"
 msgstr "Ekrano nuotraukos"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
-msgstr "Publikacijos"
+msgstr "Leidiniai"
 
 #: apps/base/templates/components.scm:481 apps/base/templates/donate.scm:26
 #: apps/base/templates/donate.scm:29
@@ -2285,13 +2281,11 @@ msgstr "GNOME darbalaukio aplinka"
 #: apps/media/data.scm:134
 msgctxt "screenshot title"
 msgid "Plasma"
-msgstr ""
+msgstr "„Plasma“"
 
 #: apps/media/data.scm:138
-#, fuzzy
-#| msgid "Xfce desktop environment"
 msgid "Plasma desktop environment"
-msgstr "Xfce darbalaukio aplinka"
+msgstr "„Plasma“ darbalaukio aplinka"
 
 #: apps/media/data.scm:141
 msgctxt "screenshot title"
@@ -2400,6 +2394,34 @@ msgstr "Leidžiama: "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "Leidžiama"
+
+#: apps/media/templates/publication-list.scm:22
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "Leidiniai"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr "Rašytų publikacijų apie „GNU Guix“ sąrašas."
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+msgid "Publications|Papers"
+msgstr "Leidiniai | Straipsniai"
+
+#: apps/media/templates/publication-list.scm:37
+msgid "Publications"
+msgstr "Leidiniai"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
+"Toliau pateikiamas rašytinės medžiagos, kurioje kalbama apie „GNU Guix“, "
+"sąrašas. Tai įvairi raštų kolekcija – nuo tinklaraščio įrašų iki pilkosios "
+"literatūros iki akademinių ir mokslinių darbų."
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17

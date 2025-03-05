@@ -9,9 +9,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20220914\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2025-02-19 11:24+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-03-04 17:42+0000\n"
+"Last-Translator: Salvatore Cocuzza <info@salvatorecocuzza.it>\n"
 "Language-Team: Italian <https://translate.fedoraproject.org/projects/guix/"
 "website/it/>\n"
 "Language: it\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10\n"
+"X-Generator: Weblate 5.10.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -84,10 +84,10 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
-"GNU Guix è un <1>gestore di pacchetti<1.1>en</1.1><1.2>Package-"
-"Management.html</1.2></1> per sistemi GNU/Linux. È progettato per offrire "
-"agli utenti <2>maggiore controllo</2> sui loro ambienti informatici generici "
-"e specializzati e renderli più facili da <3>riprodurre nel "
+"GNU Guix è un <1>gestore di pacchetti<1.1>en</1.1><1.2>Package-Management."
+"html</1.2></1> per sistemi GNU/Linux. È progettato per offrire agli utenti "
+"<2>maggiore controllo</2> sui loro ambienti informatici generici e "
+"specializzati e renderli più facili da <3>riprodurre nel "
 "tempo<3.1>en</3.1><3.2>Invoking-guix -time_002dmachine.html</3.2></3> e "
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> su uno o più "
 "dispositivi."
@@ -210,8 +210,9 @@ msgid ""
 "Use Guile Scheme APIs, including high-level embedded domain-specific "
 "languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
-"Usa le API di Guile Scheme, inclusi linguaggi domain-specific embedded (EDSL)"
-" di alto livello, per definire pacchetti e intere configurazioni di sistema."
+"Usa le API di Guile Scheme, inclusi linguaggi domain-specific embedded "
+"(EDSL) di alto livello, per definire pacchetti e intere configurazioni di "
+"sistema."
 
 #: apps/base/templates/home.scm:218
 msgctxt "button"
@@ -513,6 +514,8 @@ msgid "Screenshots"
 msgstr "Screenshot"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Pubblicazioni"
@@ -1379,11 +1382,11 @@ msgid ""
 "language.  See your language's team at the <6>Translation Project</6> to "
 "have a look at the styleguides and the work of other translators"
 msgstr ""
-"Puoi aiutare a tradurre il <1>software</1>, le <2>descrizioni dei pacchetti</"
-"2>, il <3>manuale</3>, il <4>libro di ricette</4> e questo <5>sito web</5> "
-"nella tua lingua.  Rivolgiti al team della tua lingua al <6>Progetto "
-"Traduzione</6> per dare un'occhiata alle guide di stile e al lavoro di altri "
-"traduttori"
+"Puoi aiutare a tradurre il <1>software</1>, le <2>descrizioni dei "
+"pacchetti</2>, il <3>manuale</3>, il <4>libro di ricette</4> e questo "
+"<5>sito web</5> nella tua lingua.  Rivolgiti al team della tua lingua al "
+"<6>Progetto Traduzione</6> per dare un'occhiata alle guide di stile e al "
+"lavoro di altri traduttori"
 
 #: apps/base/templates/contribute.scm:291
 msgid ""
@@ -1666,8 +1669,8 @@ msgid ""
 "<1>fosshost1.guix.gnu.org, fosshost2.guix.gnu.org</1><2>x86_64-linux, i686-"
 "linux</2><3>Fosshost</3>"
 msgstr ""
-"<1>fosshost1.guix.gnu.org, fosshost2.guix.gnu.org</1><2>x86_64-linux, "
-"i686-linux</2><3>Fosshost</3>"
+"<1>fosshost1.guix.gnu.org, fosshost2.guix.gnu.org</1><2>x86_64-linux, i686-"
+"linux</2><3>Fosshost</3>"
 
 #: apps/base/templates/donate.scm:164
 msgid ""
@@ -1682,16 +1685,16 @@ msgid ""
 "<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang "
 "(hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
 msgstr ""
-"<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang (hardware)</"
-"3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
+"<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang "
+"(hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
 
 #: apps/base/templates/donate.scm:184
 msgid ""
 "<1>hydra-slave2</1><2>armhf-linux</2><3><3.1><3.1.1>Harmon "
 "Instruments</3.1.1> (hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
 msgstr ""
-"<1>hydra-slave2</1><2>armhf-linux</2><3><3.1><3.1.1>Harmon Instruments</"
-"3.1.1> (hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
+"<1>hydra-slave2</1><2>armhf-linux</2><3><3.1><3.1.1>Harmon "
+"Instruments</3.1.1> (hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
 
 #: apps/base/templates/donate.scm:197
 msgid ""
@@ -1925,8 +1928,8 @@ msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"Gli utenti devono <1>verificare<1.1>en</1.1><1.2>Binary-"
-"Installation.html</1.2></1> i propri download prima di estrarli o eseguirli."
+"Gli utenti devono <1>verificare<1.1>en</1.1><1.2>Binary-Installation."
+"html</1.2></1> i propri download prima di estrarli o eseguirli."
 
 #: apps/base/templates/security.scm:85
 msgid "Security updates"
@@ -1942,11 +1945,12 @@ msgid ""
 "list</3>; <4/> may also display the advisory."
 msgstr ""
 "Quando vengono rilevate vulnerabilità di sicurezza in Guix o nei pacchetti "
-"forniti da Guix, forniremo <1>aggiornamenti di sicurezza<1.1>en</1.1><1.2"
-">Security-Updates.html</1.2></1> rapidamente e con il minimo disagi per gli "
-"utenti.  Quando opportuno, un avviso di sicurezza viene pubblicato sul blog "
-"con il tag <2>Security Advisory</2> e sulla <3>mailing list <3.1>info-"
-"guix</3.1></3>; <4/> può anche visualizzare l'avviso."
+"forniti da Guix, forniremo <1>aggiornamenti di "
+"sicurezza<1.1>en</1.1><1.2>Security-Updates.html</1.2></1> rapidamente e con "
+"il minimo disagi per gli utenti.  Quando opportuno, un avviso di sicurezza "
+"viene pubblicato sul blog con il tag <2>Security Advisory</2> e sulla "
+"<3>mailing list <3.1>info-guix</3.1></3>; <4/> può anche visualizzare "
+"l'avviso."
 
 #: apps/base/templates/security.scm:101
 msgid ""
@@ -2183,7 +2187,8 @@ msgstr "Sistema GNU Guix su GNU Hurd"
 
 #: apps/download/templates/download-latest.scm:79
 msgid "Virtual machine image of the standalone Guix System on GNU Hurd."
-msgstr "Immagine della macchina virtuale del sistema Guix autonomo su GNU Hurd."
+msgstr ""
+"Immagine della macchina virtuale del sistema Guix autonomo su GNU Hurd."
 
 #: apps/download/templates/download-latest.scm:87
 msgctxt "download page title"
@@ -2240,9 +2245,9 @@ msgid ""
 "that can be found <4>here.</4>"
 msgstr ""
 "Scarica le ultime immagini del sistema GNU Guix create dal sistema di "
-"integrazione continua <1>Cuirass<1.1>en</1.1><1.2>Continuous-"
-"Integration.html</1.2></1> su <2/>. Queste immagini sono <3>istantanee di "
-"sviluppo</3>, potresti preferire utilizzare immagini rilasciate ben testate\n"
+"integrazione continua <1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration."
+"html</1.2></1> su <2/>. Queste immagini sono <3>istantanee di sviluppo</3>, "
+"potresti preferire utilizzare immagini rilasciate ben testate\n"
 "che può essere trovato <4>qui.</4>"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
@@ -2405,6 +2410,34 @@ msgstr "In riproduzione: "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "In riproduzione"
+
+#: apps/media/templates/publication-list.scm:22
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "Pubblicazioni"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr "Un elenco di pubblicazioni scritte su GNU Guix."
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+msgid "Publications|Papers"
+msgstr "Pubblicazioni|Articoli"
+
+#: apps/media/templates/publication-list.scm:37
+msgid "Publications"
+msgstr "Pubblicazioni"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
+"Quello che segue è un elenco di materiali scritti che parlano di GNU Guix. "
+"Si tratta di una raccolta diversificata di scritti, dai post di blog alla "
+"letteratura grigia fino agli articoli accademici e di ricerca."
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17

@@ -7,7 +7,7 @@
 # Jorge Javier Araya Navarro <jorge@esavara.cr>, 2021.
 # Alejandro Alcaide <alex@blueselene.com>, 2022.
 # Alvaro Tejero Cantero <alvarot@gmail.com>, 2022.
-# Luis Felipe López Acevedo <luis.felipe.la@protonmail.com>, 2022, 2023.
+# Luis Felipe López Acevedo <luis.felipe.la@protonmail.com>, 2022, 2023, 2025.
 # Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024, 2025.
 # Julen Sansó <julensanso@gmail.com>, 2023.
 # Jason Blackwell <blackwell@disroot.org>, 2024.
@@ -20,8 +20,8 @@ msgstr ""
 "Project-Id-Version: guix-website 20201117\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2025-02-20 03:18Z\n"
-"PO-Revision-Date: 2025-02-27 12:49+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"PO-Revision-Date: 2025-03-03 20:34+0000\n"
+"Last-Translator: Luis Felipe López Acevedo <luis.felipe.la@protonmail.com>\n"
 "Language-Team: Spanish <https://translate.fedoraproject.org/projects/guix/"
 "website/es/>\n"
 "Language: es\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10\n"
+"X-Generator: Weblate 5.10.2\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -94,13 +94,13 @@ msgid ""
 "<4>deploy<4.1>en</4.1><4.2>Invoking-guix-deploy.html</4.2></4> to one or "
 "many devices."
 msgstr ""
-"GNU Guix es un <1>gestor de paquetes<1.1>es</1.1><1.2>Gestion-de-paquetes."
-"html</1.2></1> para sistemas GNU con Linux. Está diseñado para otorgar a los "
-"usuarios <2>más control</2> sobre sus computadoras de propósito general y en "
-"ambientes de computación especializada, haciendo más fácil <3>reproducir en "
-"el tiempo<3.1>es</3.1><3.2>Invocacion-de-guix-time_002dmachine."
-"html</3.2></3> y <4>desplegar<4.1>es</4.1><4.2>Invocacion-de-guix-deploy."
-"html</4.2></4> a uno o muchos dispositivos."
+"GNU Guix es un <1>gestor de paquetes<1.1>es</1.1><1.2>Gestion-de-"
+"paquetes.html</1.2></1> para sistemas GNU/Linux. Está diseñado para "
+"ofrecerle <2>más control</2> sobre sus entornos de computación de propósito "
+"general o especializados, además de hacer que estos sean más fáciles de "
+"<3>reproducir con el tiempo<3.1>es</3.1><3.2>Invocacion-de-guix-"
+"time_002dmachine.html</3.2></3> e <4>implantar<4.1>es</4.1><4.2>Invocacion-"
+"de-guix-deploy.html</4.2></4> en cualquier cantidad de dispositivos."
 
 #: apps/base/templates/home.scm:74
 msgctxt "button"
@@ -126,7 +126,7 @@ msgstr "CONTRIBUIR"
 
 #: apps/base/templates/home.scm:98
 msgid "Give Users Control"
-msgstr "Da el control a los usuarios"
+msgstr "Dele control a los usuarios"
 
 #: apps/base/templates/home.scm:99
 msgid ""
@@ -139,7 +139,7 @@ msgstr ""
 #: apps/base/templates/home.scm:102 apps/base/templates/home.scm:249
 msgctxt "button"
 msgid "LEARN MORE"
-msgstr "APRENDE MÁS"
+msgstr "APRENDA MÁS"
 
 #. TRANSLATORS: Package Management is a section name in the
 #. English (en) manual.
@@ -149,7 +149,7 @@ msgstr "<1>es</1>Gestion-de-paquetes.html"
 
 #: apps/base/templates/home.scm:122
 msgid "Reproducible Outputs"
-msgstr "Salidas reproducibles"
+msgstr "Resultados reproducibles"
 
 #: apps/base/templates/home.scm:123
 msgid ""
@@ -163,9 +163,9 @@ msgstr ""
 "Guix proporciona <1>miles de paquetes</1> que incluyen entornos de "
 "escritorio, aplicaciones, herramientas de sistema, lenguajes de programación "
 "y sus datos y otros artefactos digitales que funcionan como bloques de "
-"construcción para crear entornos de shell, contenedores y sistemas para "
-"diferentes necesidades de computación <2>reproducibles<2.1/>https://en."
-"wikipedia.org/wiki/Reproducible_builds</2>."
+"construcción para crear entornos <2>reproducibles<2.1/>https://"
+"en.wikipedia.org/wiki/Reproducible_builds</2> de shell, contenedores y "
+"sistemas para diferentes necesidades computacionales."
 
 #. TRANSLATORS: Defining Packages is a section name in the
 #. English (en) manual.
@@ -193,14 +193,15 @@ msgstr "Sistemas<1>es</1><2>Configuracion-del-sistema.html</2>"
 
 #: apps/base/templates/home.scm:184
 msgid "Build an environment today"
-msgstr "Construye un entorno hoy"
+msgstr "Construya un entorno hoy"
 
 #. TRANSLATORS: Invoking guix time-machine is a section name in the
 #. English (en) manual.
 #: apps/base/templates/home.scm:188
 msgid "Reproduce in time<1>en</1><2>Invoking-guix-time_002dmachine.html</2>"
 msgstr ""
-"Reproduce en tiempo<1>es</1><2>Invocacion-de-guix-time_002dmachine.html</2>"
+"Reprodúzcalo con el tiempo<1>es</1><2>Invocacion-de-guix-"
+"time_002dmachine.html</2>"
 
 #. TRANSLATORS: The * indicates there's more information in another place.
 #: apps/base/templates/home.scm:192
@@ -221,14 +222,14 @@ msgid ""
 "Use Guile Scheme APIs, including high-level embedded domain-specific "
 "languages (EDSLs) to define packages and whole-system configurations."
 msgstr ""
-"Utiliza las API de Guile Scheme, incluidos los lenguajes específicos de "
-"dominio embebido (EDSL) de alto nivel para definir paquetes y "
-"configuraciones de todo el sistema."
+"Utilice las API de Guile Scheme, que incluyen lenguajes embebidos de dominio "
+"específico (EDSL) de alto nivel para definir paquetes y configuraciones de "
+"sistemas completos."
 
 #: apps/base/templates/home.scm:218
 msgctxt "button"
 msgid "CHECK THE API"
-msgstr "CONSULTA LA API"
+msgstr "CONSULTE LA API"
 
 #. TRANSLATORS: Programming Interface is a section name in the
 #. English (en) manual.
@@ -250,8 +251,8 @@ msgid ""
 "Guix is a GNU Project—which respects the freedom of computer users. You are "
 "free to use, study, modify, and share Guix and all the packages it provides."
 msgstr ""
-"Guix es un proyecto de GNU que respeta la libertad de los usuarios de "
-"computadoras. Eres libre de usar, estudiar, modificar y distribuir Guix y "
+"Guix es un proyecto de GNU, que respeta la libertad de quienes usan "
+"computadoras. Puede usar, estudiar, modificar y distribuir libremente Guix y "
 "todos los paquetes que proporciona."
 
 #: apps/base/templates/home.scm:250
@@ -296,12 +297,12 @@ msgid ""
 "You can use Guix on top of any GNU/Linux distribution of your preference. It "
 "won't clash with your distro's package manager."
 msgstr ""
-"Puedes usar Guix sobre cualquier distribución GNU/Linux de tu preferencia. "
-"No interferirá con el gestor de paquetes de tu distribución."
+"Puede usar Guix sobre cualquier distribución de GNU/Linux de su preferencia. "
+"No interferirá con el gestor de paquetes de su distribución."
 
 #: apps/base/templates/home.scm:322
 msgid "Get the Guix System"
-msgstr "Consigue el sistema Guix"
+msgstr "Obtenga el Sistema Guix"
 
 #: apps/base/templates/home.scm:323
 msgid ""
@@ -715,7 +716,7 @@ msgid ""
 "Join the <1/> channel on the Libera Chat IRC network to\n"
 "chat with the community about GNU Guix or to get help in real-time."
 msgstr ""
-"Únete al canal <1/> en la red IRC de Libera Chat para \n"
+"Únase al canal <1/> en la red IRC de Libera Chat para \n"
 "charlar con la comunidad sobre GNU Guix o para obtener ayuda en tiempo real."
 
 #: apps/base/data.scm:34
@@ -1108,11 +1109,11 @@ msgid ""
 "full pledge in the <2>CODE-OF-CONDUCT</2> file."
 msgstr ""
 "Queremos proporcionar un entorno cálido, amistoso y libre de acoso,\n"
-"           para que cualquiera pueda contribuir al máximo de sus "
-"capacidades.\n"
-"           Para este fin nuestro proyecto usa un ``Acuerdo de "
-"Contribución'', que fue adaptado de <1>https://www.contributor-covenant.org/"
-"translations</1>.\n"
+"           para que cualquiera pueda contribuir al máximo de sus capacidades."
+"\n"
+"           Para este fin nuestro proyecto usa un «Acuerdo de Contribución», "
+"que fue adaptado de <1>https://www.contributor-covenant.org/translations</1>."
+"\n"
 "           Puede encontrar el texto completo en el archivo <2>CODE-OF-"
 "CONDUCT</2>."
 
@@ -1145,8 +1146,9 @@ msgid ""
 "Guix package manager|Volunteer|Development|Translation|I18N|L10N|Artwork"
 msgstr ""
 "GNU|Linux|Unix|Free software|Software libre|Sistema operativo|GNU Hurd|"
-"Gestor de paquetes GNU Guix|Voluntaria|Voluntario|Voluntariado|Desarrollo|"
-"Traducción|I18N|L10N|Obras de arte|internacionalización|localización"
+"Gestor de paquetes GNU "
+"Guix|Voluntaria|Voluntario|Voluntariado|Desarrollo|Traducción|I18N|L10N|"
+"Material gráfico|internacionalización|localización"
 
 #: apps/base/templates/contribute.scm:35 apps/base/templates/contribute.scm:110
 #: apps/base/templates/contribute.scm:229
@@ -1162,11 +1164,11 @@ msgid ""
 "like to help,\n"
 "           and we will do our best to guide you. "
 msgstr ""
-"GNU Guix es un gran proyecto desarrollado principalmente por personas\n"
+"GNU Guix es un proyecto desarrollado principalmente por personas\n"
 "           que contribuyen voluntariamente a lo largo y ancho del\n"
-"           mundo. Tiene nuestra bienvenida para unirse a nosotras a través "
-"de <1>la lista de correo de desarrollo</1> o en el <2>canal #guix</2> en el "
-"IRC de Libera Chat. Cuéntenos cómo le\n"
+"           mundo. Le invitamos a unírsenos a través de <1>la lista de correo "
+"de desarrollo</1> o en el <2>canal #guix</2> en el IRC de Libera Chat. "
+"Cuéntenos cómo le\n"
 "           gustaría ayudar y haremos todo lo que esté en nuestra mano para "
 "guiarle. "
 
@@ -1189,9 +1191,9 @@ msgid ""
 "            including software, web site, documentation, and artwork, are\n"
 "            available in <1>Git repositories</1> at Savannah. "
 msgstr ""
-"Los archivos de fuentes para todos los componentes del proyecto,\n"
-"            incluyendo el software, la página web, documentación y obras\n"
-"            de arte se encuentran disponibles en los <1>repositorios Git</1> "
+"Los archivos fuente de todos los componentes del proyecto,\n"
+"            incluyendo el software, el sitio web, documentación y material\n"
+"            gráfico se encuentran disponibles en los <1>repositorios Git</1> "
 "en Savannah. "
 
 #: apps/base/templates/contribute.scm:89
@@ -1218,8 +1220,8 @@ msgid ""
 "The artwork used in the different components of the project\n"
 "            is available in the <1>guix-artwork</1> repository. "
 msgstr ""
-"Las obras de arte usadas en los diferentes componentes del proyecto\n"
-"            están disponibles en el repositorio <1>guix-artwork</1>. "
+"El material gráfico usado en los diferentes componentes del proyecto\n"
+"            está disponible en el repositorio <1>guix-artwork</1>. "
 
 #: apps/base/templates/contribute.scm:116 apps/base/templates/cuirass.scm:57
 msgid "Documentation"
@@ -1397,10 +1399,10 @@ msgid ""
 "have a look at the styleguides and the work of other translators"
 msgstr ""
 "Puede ayudar a traducir el <1>software</1>, las <2>descripciones de "
-"paquetes</2>, el <3>manual</3>, el <4>libro de recetas</4>, y esta <5>página "
+"paquetes</2>, el <3>manual</3>, el <4>libro de recetas</4> y este <5>sitio "
 "web</5> a su idioma.  Consulte al equipo de traducción de su idioma en el "
-"<6>Translation Project</6> para conocer las hojas de estilo y el trabajo de "
-"otros traductores"
+"<6>Translation Project</6> para conocer las guías de estilo y el trabajo de "
+"otros traductores."
 
 #: apps/base/templates/contribute.scm:291
 msgid ""
@@ -1786,7 +1788,7 @@ msgid ""
 "          Distribution” or GuixSD, had its own logo, which is now\n"
 "          deprecated."
 msgstr ""
-"El sistema Guix independiente, anteriormente como «Distribución\n"
+"El sistema Guix independiente, anteriormente conocido como «Distribución\n"
 "          del sistema Guix» o GuixSD; tuvo su propio logo el cual\n"
 "          se considera obsoleto."
 
@@ -1811,11 +1813,11 @@ msgid ""
 "          by Nikita Karetnikov in 2013 and <2>superseded</2> by the golden "
 "GNU in 2016."
 msgstr ""
-"Los archivos de fuentes (SVG) para estos logotipos, sus variantes y otras\n"
-"          obras de arte usadas en los diferentes componentes del proyecto\n"
+"Los archivos fuente (SVG) para estos logotipos, sus variantes y otro\n"
+"          material gráfico usado en los diferentes componentes del proyecto\n"
 "          GNU Guix están disponibles en el repositorio <1>guix-artwork</1>,\n"
 "          incluyendo el diseño previo del logotipo de GNU Guix creado por "
-"Nikita Karetnikov en 2013 and <2>reemplazado</2> por el GNU dorado en 2016."
+"Nikita Karetnikov en 2013 y <2>reemplazado</2> por el GNU dorado en 2016."
 
 #: apps/base/templates/irc.scm:17 apps/base/templates/irc.scm:28
 msgctxt "webpage title"
