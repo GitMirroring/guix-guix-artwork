@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2021 the authors of the Guix Website (msgid) and the following authors (msgstr)
 # This file is distributed under the same license as the guix-website package.
-# Julien Lepiller <fedora-account@lepiller.eu>, 2021, 2022, 2023, 2024.
+# Julien Lepiller <fedora-account@lepiller.eu>, 2021, 2022, 2023, 2024, 2025.
 # Julien Lepiller <julien@lepiller.eu>, 2021.
 # Aurelien Coussat <acoussat@mail.fr>, 2022.
 # Rostislav Svoboda <Rostislav.Svoboda@gmail.com>, 2023.
@@ -14,9 +14,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2024-11-08 17:38+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-03-23 22:03+0000\n"
+"Last-Translator: Julien Lepiller <fedora-account@lepiller.eu>\n"
 "Language-Team: French <https://translate.fedoraproject.org/projects/guix/"
 "website/fr/>\n"
 "Language: fr\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.10.4\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -522,6 +522,8 @@ msgid "Screenshots"
 msgstr "Captures d'écran"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Publications"
@@ -2420,6 +2422,34 @@ msgstr "Lecture : "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "Lecture"
+
+#: apps/media/templates/publication-list.scm:22
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "Publications"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr "Une liste de publications qui parlent de GNU Guix."
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+msgid "Publications|Papers"
+msgstr "Publications|Papiers"
+
+#: apps/media/templates/publication-list.scm:37
+msgid "Publications"
+msgstr "Publications"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
+"Voici une liste d'écrits qui parlent de GNU Guix. Il s'agit d'une liste "
+"diversifiée, qui va des billets de blog aux papiers scientifiques en passant "
+"par la littérature grise."
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17
