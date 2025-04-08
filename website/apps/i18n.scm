@@ -93,7 +93,8 @@
 'builder->localized-builder' would use for the URL when called with
 LINGUA."
   (if (or (string-suffix? ".html" url)
-          (string-suffix? "/" url))
+          (string-suffix? "/" url)
+          (string=? "" url))
       (string-append lingua "/")
       ""))
 
