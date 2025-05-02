@@ -13,6 +13,7 @@
 # Jason Blackwell <blackwell@disroot.org>, 2024.
 # not-available not-available <switz@francemel.fr>, 2025.
 # Jordán <switz@francemel.fr>, 2025.
+# "Fco. Javier F. Serrador" <fserrador@gmail.com>, 2025.
 #
 # * Se usa blog como término literal cuando no existe otra alternativa.
 # * Feed se traduce como tablón [de anuncios] cuando es posible.
@@ -21,8 +22,8 @@ msgstr ""
 "Project-Id-Version: guix-website 20201117\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2025-02-20 03:18Z\n"
-"PO-Revision-Date: 2025-03-11 20:54+0000\n"
-"Last-Translator: Luis Felipe López Acevedo <luis.felipe.la@protonmail.com>\n"
+"PO-Revision-Date: 2025-04-30 23:36+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Spanish <https://translate.fedoraproject.org/projects/guix/"
 "website/es/>\n"
 "Language: es\n"
@@ -30,7 +31,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.2\n"
+"X-Generator: Weblate 5.11.1\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -83,7 +84,7 @@ msgstr "Vistazo"
 
 #: apps/base/templates/home.scm:42
 msgid "Summary"
-msgstr "Resumen"
+msgstr "Sumario"
 
 #: apps/base/templates/home.scm:49
 msgid ""
@@ -479,7 +480,7 @@ msgstr "Libro de recetas"
 #. cookbook or a more appropriate translation.
 #: apps/base/templates/components.scm:447
 msgid "cookbook/en/"
-msgstr "cookbook/en/"
+msgstr "cookbook/es/"
 
 #: apps/base/templates/components.scm:450
 msgctxt "website menu"

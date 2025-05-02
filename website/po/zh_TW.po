@@ -3,15 +3,15 @@
 # This file is distributed under the same license as the guix-website package.
 # Whired Planck <fungdaat31@outlook.com>, 2021.
 # Ray Sun <raysun96.ray@gmail.com>, 2022, 2023.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024, 2025.
 # hsu zangmen <chzang55@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210527\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
 "POT-Creation-Date: 2025-02-20 03:18Z\n"
-"PO-Revision-Date: 2025-04-02 03:35+0000\n"
-"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
+"PO-Revision-Date: 2025-04-11 10:06+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.fedoraproject.org/projects/guix/website/zh_Hant/>\n"
 "Language: zh_Hant\n"
@@ -724,8 +724,9 @@ msgid ""
 "       already in the <1>bug database</1>. If it is not, please <2>report it."
 "</2>"
 msgstr ""
-"如果您在 Guix 裡發現了 Bug，請先檢查\n"
-" 這個 Bug 是否已經在 <1>Bug 資料庫</1>裡了。如果不在，請<2>報修</2>。"
+"如果您在 Guix 裡發現了 Bug，請先檢查 \n"
+"       這個 Bug 是否已經在 <1>Bug 資料庫</1>裡了。如果未有這個 "
+"Bug，請進行<2>報修</2>。"
 
 #: apps/base/data.scm:70
 msgid "Development Mailing List"
@@ -1503,16 +1504,17 @@ msgid ""
 "x86_64 machines, with on the order of 1 TiB of storage\n"
 "               and 4 GiB of RAM;"
 msgstr ""
-"x86_64 機器，有約 1 TiB 儲存空間和\n"
-" 4 GiB 記憶體；"
+"x86_64 機器，約 1 TiB 的儲存空間\n"
+"\n"
+"               和4 GiB 的暫存記憶體；"
 
 #: apps/base/templates/donate.scm:81
 msgid ""
 "armv7 machines (such as the Novena) to more quickly test\n"
 "               and provide binaries for the armhf-linux port;"
 msgstr ""
-"armv7 機器（例如 Novena），為 armhf-linux\n"
-" 平臺提供更快的測試和二進制檔案建置服務；"
+"armv7 機器（例如 Novena），為 armhf-linux平臺提供更快的測試\n"
+"               和二進制檔案建置服務；"
 
 #: apps/base/templates/donate.scm:84
 msgid ""
@@ -1520,7 +1522,8 @@ msgid ""
 "              for the aarch64-linux port;"
 msgstr ""
 "armv8 機器，為 aarch64-linux 平臺提供更快的\n"
-" 測試和二進位制構建服務；"
+"\n"
+"               測試和二進位制構建服務；"
 
 #: apps/base/templates/donate.scm:87
 msgid "mips64el machines to strengthen this port."
@@ -2116,13 +2119,6 @@ msgstr "下載最新版映像"
 #. TRANSLATORS: Continuous Integration is a section name
 #. in the English (en) manual.
 #: apps/download/templates/download-latest.scm:179
-#, fuzzy
-#| msgid ""
-#| "Download latest GNU Guix System images built by the "
-#| "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> "
-#| "continuous integration system at <2/>. These images are <3>development "
-#| "snapshots</3>, you might prefer to use stable images that can be found "
-#| "<4>here.</4>"
 msgid ""
 "Download latest GNU Guix System images built by the "
 "<1>Cuirass<1.1>en</1.1><1.2>Continuous-Integration.html</1.2></1> continuous "
@@ -2130,9 +2126,10 @@ msgid ""
 "you might prefer to use well-tested released images\n"
 "that can be found <4>here.</4>"
 msgstr ""
-"下載 <2/> 上的 <1>Cuirass<1.1>zh-cn</1.1><1.2>Chi-Xu-Ji-Cheng-."
-"html</1.2></1> 持續整合系統構建的最新版 GNU Guix 系統映像。這些映像是<3>開發"
-"快照</3>，您可能希望使用<4>這裡的</4>穩定版映象。"
+"在 <2/> 下載由 <1>Cuirass<1.1>zh-cn</1.1><1.2>Chi-Xu-Ji-Cheng-.html</1.2></"
+"1> 持續整合系統建立的最新 GNU Guix 系統映像檔。\n"
+" 這些映像檔是 <3>開發中的快照</3>，您可能會偏好使用經過良好測試的釋出映像檔，"
+"您可以在 <4>這裡</4>找到。"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
 #: apps/media/data.scm:113

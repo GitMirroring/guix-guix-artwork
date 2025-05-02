@@ -12,7 +12,7 @@
 # yangyangdaji <1504305527@qq.com>, 2022.
 # Wen Wu Song <iyzsong@envs.net>, 2023.
 # 宋文武 <iyzsong@envs.net>, 2023.
-# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024.
+# Florian Pelz <pelzflorian@pelzflorian.de>, 2023, 2024, 2025.
 # Yi Cao <cygauss@outlook.com>, 2023.
 # li han <naza993@outlook.com>, 2024.
 # voyage 200 <hello_cmd@outlook.com>, 2024.
@@ -21,9 +21,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20201121\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2024-11-18 09:57+0000\n"
-"Last-Translator: voyage 200 <hello_cmd@outlook.com>\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-04-11 10:06+0000\n"
+"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/guix/website/zh_CN/>\n"
 "Language: zh_CN\n"
@@ -31,7 +31,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.10.4\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -513,6 +513,8 @@ msgid "Screenshots"
 msgstr "截图"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
 msgstr "著作"
@@ -1778,8 +1780,8 @@ msgid ""
 "Users should <1>verify<1.1>en</1.1><1.2>Binary-Installation.html</1.2></1> "
 "their downloads before extracting or running them."
 msgstr ""
-"用户应该在解压和运行之前<1>验证<1.1>zh-cn</1.1><1.2>Er-Jin-Zhi-Wen-Jian-An-"
-"Zhuang.html</1.2></1>下载文件的签名。"
+"用户应该在解压和运行之前<1>验证<1.1>zh-cn</1.1><1.2>Er-Jin-Zhi-WenJian-An-"
+"Zhuang-.html</1.2></1>下载文件的签名。"
 
 #: apps/base/templates/security.scm:85
 msgid "Security updates"
@@ -2076,9 +2078,10 @@ msgid ""
 "you might prefer to use well-tested released images\n"
 "that can be found <4>here.</4>"
 msgstr ""
-"在 <2/> 上下载由 <1>Cuirass<1.1>zh-cn</1.1><1.2>Chi-Xu-Ji-Cheng."
-"html</1.2></1> 持续集成系统构建的最新版 GNU Guix 系统镜像。这些镜像是<3>开发"
-"快照</3>，您可能更想使用经过充分测试的稳定版镜像，可在<4>这里</4>找到。"
+"在 <2/> 上下载由 <1>Cuirass<1.1>zh-cn</1.1><1.2>Chi-Xu-Ji-Cheng-.html</1.2></"
+"1> 持续集成系统构建的最新版 GNU Guix "
+"系统镜像。这些镜像是<3>开发快照</3>，您可能更想使用经过充分测试的稳定版镜像，"
+"可在<4>这里</4>找到。"
 
 #: apps/media/data.scm:27 apps/media/data.scm:33 apps/media/data.scm:39
 #: apps/media/data.scm:113
@@ -2240,6 +2243,40 @@ msgstr "正在播放： "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "正在播放"
+
+#: apps/media/templates/publication-list.scm:22
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "著作"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr ""
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgid "Publications|Papers"
+msgstr "著作"
+
+#: apps/media/templates/publication-list.scm:37
+#, fuzzy
+#| msgctxt "website menu"
+#| msgid "Publications"
+msgid "Publications"
+msgstr "著作"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17

@@ -15,13 +15,14 @@
 # Frank McCay <frank.mccay@outlook.com.br>, 2024.
 # Krascovict Petrov <krascovict@yandex.ru>, 2024.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2024.
+# Arthur Rodrigues <arthurhdrodrigues@proton.me>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: guix-website 20210222\n"
 "Report-Msgid-Bugs-To: bug-guix@gnu.org\n"
-"POT-Creation-Date: 2024-11-02 03:18Z\n"
-"PO-Revision-Date: 2025-02-19 08:20+0000\n"
-"Last-Translator: Florian Pelz <pelzflorian@pelzflorian.de>\n"
+"POT-Creation-Date: 2025-02-20 03:18Z\n"
+"PO-Revision-Date: 2025-04-27 14:29+0000\n"
+"Last-Translator: Arthur Rodrigues <arthurhdrodrigues@proton.me>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.fedoraproject.org/"
 "projects/guix/website/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -29,7 +30,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.10\n"
+"X-Generator: Weblate 5.11\n"
 
 #. TRANSLATORS: The locale’s display name; please include a country
 #. code like in English (US) *only* if there are multiple
@@ -526,6 +527,8 @@ msgid "Screenshots"
 msgstr "Capturas de tela"
 
 #: apps/base/templates/components.scm:479
+#: apps/media/templates/publication-list.scm:28
+#: apps/media/templates/publication-list.scm:32
 msgctxt "website menu"
 msgid "Publications"
 msgstr "Publicações"
@@ -1329,7 +1332,7 @@ msgstr "Enviar uma correção (patch)"
 
 #: apps/base/templates/contribute.scm:211
 msgid "System Administration"
-msgstr "Administração de Sistema"
+msgstr "Administração do Sistema"
 
 #: apps/base/templates/contribute.scm:212
 msgid ""
@@ -1691,8 +1694,8 @@ msgid ""
 "<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang "
 "(hardware)</3.1><3.2>Mark H Weaver (hosting)</3.2></3>"
 msgstr ""
-"<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang (hardware)</"
-"3.1><3.2>Mark H Weaver (hospedagem)</3.2></3>"
+"<1>hydra-slave1</1><2>armhf-linux</2><3><3.1>Steve Sprang "
+"(hardware)</3.1><3.2>Mark H Weaver (hospedagem)</3.2></3>"
 
 #: apps/base/templates/donate.scm:184
 msgid ""
@@ -1951,12 +1954,12 @@ msgid ""
 "list</3>; <4/> may also display the advisory."
 msgstr ""
 "Quando vulnerabilidades de segurança forem encontradas no Guix ou nos "
-"pacotes fornecidos pelo Guix, forneceremos <1>atualizações de segurança<1.1"
-">pt-br</1.1><1.2>Atualizacoes-de-seguranca.html</1.2></1> rapidamente e com "
-"o mínimo perturbação para os usuários. Quando apropriado, um aviso de "
-"segurança é publicado no blog com a etiqueta <2>Security Advisory</2> e na "
-"<3><3.1>info-guix</3.1> lista de discussão</3>; <4/> também pode exibir o "
-"aviso."
+"pacotes fornecidos pelo Guix, forneceremos <1>atualizações de "
+"segurança<1.1>pt-br</1.1><1.2>Atualizacoes-de-seguranca.html</1.2></1> "
+"rapidamente e com o mínimo perturbação para os usuários. Quando apropriado, "
+"um aviso de segurança é publicado no blog com a etiqueta <2>Security "
+"Advisory</2> e na <3><3.1>info-guix</3.1> lista de discussão</3>; <4/> "
+"também pode exibir o aviso."
 
 #: apps/base/templates/security.scm:101
 msgid ""
@@ -2417,6 +2420,34 @@ msgstr "Tocando: "
 #: apps/media/templates/components.scm:194
 msgid "Playing"
 msgstr "Tocando"
+
+#: apps/media/templates/publication-list.scm:22
+msgctxt "webpage title"
+msgid "Publications"
+msgstr "Publicações"
+
+#: apps/media/templates/publication-list.scm:24
+msgid "A list of written publications about GNU Guix."
+msgstr "Uma lista de publicações escritas sobre GNU Guix."
+
+#. TRANSLATORS: |-separated list of webpage keywords.
+#: apps/media/templates/publication-list.scm:27
+msgid "Publications|Papers"
+msgstr "Publicações|Artigos"
+
+#: apps/media/templates/publication-list.scm:37
+msgid "Publications"
+msgstr "Publicações"
+
+#: apps/media/templates/publication-list.scm:39
+msgid ""
+"The following is a list of written materials that talk about GNU Guix. It is "
+"a diverse collection of writings, from blog posts to grey literature to "
+"academic and research papers."
+msgstr ""
+"O que se segue é uma lista de materiais escritos que falam sobre GNU Guix. É "
+"uma coleção diversa de textos, desde post de blogs, até literatura cinzenta "
+"e artigos científicos."
 
 #: apps/media/templates/screenshot.scm:20
 #: apps/media/templates/screenshots-overview.scm:17
