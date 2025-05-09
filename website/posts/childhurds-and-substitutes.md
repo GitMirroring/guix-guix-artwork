@@ -477,7 +477,7 @@ lists](https://guix.gnu.org/en/contact) and get involved!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager and an advanced distribution of the GNU system that [respects
 user
 freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).

@@ -8,18 +8,18 @@
     (content
       div
       (p "We are pleased to announce the fifth alpha release of "
-         (a (@ (href "http://www.gnu.org/software/guix"))
+         (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          "."
          (br))
       (p "The highlights are:" (br))
       (ul (li "Port to the Loongson MIPS64 processors, using the n32 ABI.\n")
           (li "New "
-              (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#The-Store-Monad"))
+              (a (@ (href "http://guix.gnu.org/manual/guix.html#The-Store-Monad"))
                  "monad interface")
               " to handle operations on the store.\n")
           (li "New "
-              (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#System-Configuration"))
+              (a (@ (href "http://guix.gnu.org/manual/guix.html#System-Configuration"))
                  "whole-system configuration API")
               ", allowing users to declare and instantiate a machine's settings.\n")
           (li "110 new packages, including \"big ones\" such as "

@@ -5,8 +5,8 @@ slug: join-gnu-guix-for-gsoc-2017
 tags: GSoC
 ---
 As in
-[previous](https://www.gnu.org/software/guix/news/gnu-guix-welcomes-four-students-for-gsoc.html)
-[years](https://www.gnu.org/software/guix/news/gnu-guix-welcomes-three-students-for-gsoc.html),
+[previous](https://guix.gnu.org/news/gnu-guix-welcomes-four-students-for-gsoc.html)
+[years](https://guix.gnu.org/news/gnu-guix-welcomes-three-students-for-gsoc.html),
 Guix participates in the [Google Summer of
 Code](https://summerofcode.withgoogle.com/) (GSoC), under the aegis of the [GNU
 Project](https://www.gnu.org/software/soc-projects/ideas-2017.html).
@@ -21,7 +21,7 @@ development, check out the proposed projects.  The list is far from
 exhaustive, so feel free to bring your own!
 
 You can get in touch with us on [the mailing
-lists](https://www.gnu.org/software/guix/about/#contact) and on the
+lists](https://guix.gnu.org/about/#contact) and on the
 `#guix` channel on the Freenode IRC network.
 
 If you are an [eligible
@@ -31,7 +31,7 @@ make sure to apply [by April
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

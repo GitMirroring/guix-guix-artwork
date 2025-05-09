@@ -18,7 +18,7 @@ As Guix already supported armv7, only three things were missing:
 
 1. A rework of the GuixSD bootloader layer to support not just GRUB but
 also U-Boot and Extlinux. This has been integrated in the [0.14
-release](https://www.gnu.org/software/guix/blog/2017/gnu-guix-and-guixsd-0.14.0-released/).
+release](https://guix.gnu.org/blog/2017/gnu-guix-and-guixsd-0.14.0-released/).
 2. Some developments and fixes on Guix scripts to support image generation,
 system reconfiguration and installation on ARMv7 in the same way as it is
 already possible on i686 and x86_64 machines.
@@ -66,10 +66,10 @@ You can now insert the microSD card into you BeagleBone Black, plug in a
 UART cable and power-on your device while pressing the "S2" button to
 force the boot from microSD instead of eMMC.
 
-![GuixSD installer on BeagleBone Black](https://www.gnu.org/software/guix/static/blog/img/guixsd-bbb1.jpg)
+![GuixSD installer on BeagleBone Black](https://guix.gnu.org/static/blog/img/guixsd-bbb1.jpg)
 
 Let's follow the [Guix documentation
-here](https://www.gnu.org/software/guix/manual/en/html_node/Preparing-for-Installation.html#Preparing-for-Installation)
+here](https://guix.gnu.org/manual/en/html_node/Preparing-for-Installation.html#Preparing-for-Installation)
 to install GuixSD on eMMC.
 
 First of all, let's plug in an ethernet cable and set up SSH access in order to
@@ -204,7 +204,7 @@ but we'll keep you informed.
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

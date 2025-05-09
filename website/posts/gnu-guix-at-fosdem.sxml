@@ -15,7 +15,7 @@
      (p "Hope to see you there!")
 
      (p "UPDATE: Here is the video recording and "
-	(a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-20150131.pdf"))
+	(a (@ (href "https://guix.gnu.org/guix-fosdem-20150131.pdf"))
 	   "slides")
 	" from the talk.")
 

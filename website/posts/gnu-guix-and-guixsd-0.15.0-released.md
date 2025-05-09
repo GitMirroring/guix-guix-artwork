@@ -9,20 +9,20 @@ version 0.15.0!  This release brings us close to what we wanted to have
 for 1.0, so it’s probably one of the last zero-dot-something releases.
 
 The release comes with [GuixSD ISO-9660 installation
-images](https://www.gnu.org/software/guix/manual/en/html_node/System-Installation.html),
+images](https://guix.gnu.org/manual/en/html_node/System-Installation.html),
 a [virtual machine image of
-GuixSD](https://www.gnu.org/software/guix/manual/en/html_node/Running-GuixSD-in-a-VM.html),
+GuixSD](https://guix.gnu.org/manual/en/html_node/Running-GuixSD-in-a-VM.html),
 and with tarballs to install the package manager on top of your
 GNU/Linux distro, either [from
-source](https://www.gnu.org/software/guix/manual/en/html_node/Requirements.html)
+source](https://guix.gnu.org/manual/en/html_node/Requirements.html)
 or [from
-binaries](https://www.gnu.org/software/guix/manual/en/html_node/Binary-Installation.html).
+binaries](https://guix.gnu.org/manual/en/html_node/Binary-Installation.html).
 
 It’s been 7 months (much too long!) since the previous release, during
 which 100 people contributed code and packages.  The highlights include:
 
   - The unloved [`guix pull`
-    command](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-pull.html),
+    command](https://guix.gnu.org/manual/en/html_node/Invoking-guix-pull.html),
     which allows users to upgrade Guix and its package collection, has
     been overhauled and we hope you will like it.  We’ll discuss these
     enhancements in another post soon but suffice to say that the new
@@ -31,9 +31,9 @@ which 100 people contributed code and packages.  The highlights include:
     past upgrades.  It’s also faster, not as fast as we’d like though,
     so we plan to optimize it further in the near future.
   - [`guix
-    pack`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-pack.html)
+    pack`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-pack.html)
     can now produce [relocatable
-    binaries](https://www.gnu.org/software/guix/blog/2018/tarballs-the-ultimate-container-image-format/).
+    binaries](https://guix.gnu.org/blog/2018/tarballs-the-ultimate-container-image-format/).
     With `-f squashfs` it can now produce images stored as SquashFS file
     systems.  These images can then be executed by
     [Singularity](http://singularity.lbl.gov), a “container engine”
@@ -42,43 +42,43 @@ which 100 people contributed code and packages.  The highlights include:
     installation image though because the details depend on the board
     you’re targeting, so you’ll have to build the image yourself
     [following the
-    instructions](https://www.gnu.org/software/guix/manual/en/html_node/Building-the-Installation-Image.html).
+    instructions](https://guix.gnu.org/manual/en/html_node/Building-the-Installation-Image.html).
     On ARMv7 it typically uses U-Boot, while AArch64 boxes such as the
-    [OverDrive](https://www.gnu.org/software/guix/blog/2018/aarch64-build-machines-donated/)
+    [OverDrive](https://guix.gnu.org/blog/2018/aarch64-build-machines-donated/)
     rely on the EFI-enabled GRUB.  Bootloader definitions are available
     [for many
     boards](https://git.savannah.gnu.org/cgit/guix.git/tree/gnu/bootloader/u-boot.scm#n100)—Novena,
     A20 OLinuXino, BeagleBone, and _even
     [NES](https://en.wikipedia.org/wiki/NES_Classic_Edition)_.
   - We further improved error-reporting and hints provided by [`guix
-    system`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-system.html).
+    system`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-system.html).
     For instance, it will now suggest upfront kernel modules that should
     be added to the initrd—previously, you could install a system that
     would fail to boot simply because the initrd lacked drivers for your
     hard disk.
   - OS configuration has been simplified with the introduction of things
     like the [`initrd-modules`
-    field](https://www.gnu.org/software/guix/manual/en/html_node/operating_002dsystem-Reference.html)
-    and the [`file-system-label` construct](https://www.gnu.org/software/guix/manual/en/html_node/File-Systems.html#File-Systems).
+    field](https://guix.gnu.org/manual/en/html_node/operating_002dsystem-Reference.html)
+    and the [`file-system-label` construct](https://guix.gnu.org/manual/en/html_node/File-Systems.html#File-Systems).
   - There’s a new [`guix system
-    docker-image`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-system.html)
+    docker-image`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-system.html)
     command that does exactly what you’d expect.  :-)
   - There’s a dozen new [GuixSD
-    services](https://www.gnu.org/software/guix/manual/en/html_node/Services.html):
+    services](https://guix.gnu.org/manual/en/html_node/Services.html):
     the [Enlightenment and MATE
-    desktops](https://www.gnu.org/software/guix/manual/en/html_node/Desktop-Services.html),
-    [Apache httpd](https://www.gnu.org/software/guix/manual/en/html_node/Web-Services.html),
+    desktops](https://guix.gnu.org/manual/en/html_node/Desktop-Services.html),
+    [Apache httpd](https://guix.gnu.org/manual/en/html_node/Web-Services.html),
     support for transparent emulation with QEMU through the
     [`qemu-binfmt`
-    service](https://www.gnu.org/software/guix/manual/en/html_node/Virtualization-Services.html#Transparent-Emulation-with-QEMU),
-    [OpenNTPD](https://www.gnu.org/software/guix/manual/en/html_node/Networking-Services.html#index-OpenNTPD),
+    service](https://guix.gnu.org/manual/en/html_node/Virtualization-Services.html#Transparent-Emulation-with-QEMU),
+    [OpenNTPD](https://guix.gnu.org/manual/en/html_node/Networking-Services.html#index-OpenNTPD),
     and more.
   - There were 1,200 new packages, so we’re now [close to 8,000
-    packages](https://www.gnu.org/software/guix/packages/).
+    packages](https://guix.gnu.org/packages/).
   - Many [bug
     fixes](https://debbugs.gnu.org/cgi/pkgreport.cgi?pkg=guix#_4_2_5)!
   - The manual is now partially [translated into
-    French](https://www.gnu.org/software/guix/manual/fr/html_node/) and
+    French](https://guix.gnu.org/manual/fr/html_node/) and
     you can help [translate it into your native
     language](https://translationproject.org/domain/guix-manual.html) by
     [joining the Translation
@@ -91,7 +91,7 @@ for details.
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

@@ -13,7 +13,7 @@ under the umbrella of the GNU Project, three people are joining us:
     [Cuirass](https://git.savannah.gnu.org/cgit/guix/guix-cuirass.git),
     similar in spirit to [that of Hydra](https://hydra.gnu.org).
     Cuirass was started as part of [GSoC
-    2016](https://www.gnu.org/software/guix/blog/2016/gnu-guix-welcomes-four-students-for-gsoc/).
+    2016](https://guix.gnu.org/blog/2016/gnu-guix-welcomes-four-students-for-gsoc/).
   - uniq10 will take over the build daemon rewrite in Scheme, a project
     started as part of last year's GSoC by reepca.  The existing code
     lives in the [`guile-daemon`
@@ -54,7 +54,7 @@ provide guidance as it has always done.  Welcome to all of you!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

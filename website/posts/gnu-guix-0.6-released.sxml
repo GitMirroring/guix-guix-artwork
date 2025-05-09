@@ -7,27 +7,27 @@
     (content
       div
       (p "We are pleased to announce the sixth alpha release of "
-         (a (@ (href "http://www.gnu.org/software/guix"))
+         (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          "."
          (br))
       (p "This release provides a bunch of new features, among other things:"
          (br))
-      (ul (li (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#Substitutes"))
+      (ul (li (a (@ (href "http://guix.gnu.org/manual/guix.html#Substitutes"))
                  "\"Substitutes\"")
               " (pre-built binaries) must now be signed and authorized to be installed;\n")
           (li "Builds can be "
-              (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#Daemon-Offload-Setup"))
+              (a (@ (href "http://guix.gnu.org/manual/guix.html#Daemon-Offload-Setup"))
                  "offloaded")
               " to other build machines over SSH; we use this facility for our "
               (a (@ (href "http://hydra.gnu.org"))
                  "build farm")
               ".\n")
           (li "The +guix build+ command has a "
-              (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#Invoking-guix-build"))
+              (a (@ (href "http://guix.gnu.org/manual/guix.html#Invoking-guix-build"))
                  "new --with-source option")
               " that allows a package to be built from a tarball other than that specified in the source.  This is notably useful for maintainers who want to test pre-releases of their package.\n")
-          (li (a (@ (href "http://www.gnu.org/software/guix/package-list.html"))
+          (li (a (@ (href "http://guix.gnu.org/package-list.html"))
                  "91 new packages")
               ", including GNU Octave, and many upgrades, notably GNU libc 2.19.\n"))
       (p "An updated QEMU x86_64 image is provided, featuring Guix 0.6 and "

@@ -28,5 +28,5 @@
        (p "(WebM, 60 minutes, 127 MiB)")))
 
      (p "The second talk, \"GNU Guix: Package without a scheme!\", delivered a \"packaging how-to\" that should be helpful to anyone willing to contribute to the GNU system distribution. There is no recording for this talk, but the "
-	(a (@ (href "https://www.gnu.org/software/guix/guix-ghm-andreas-20130823.pdf")) "slides")
+	(a (@ (href "https://guix.gnu.org/guix-ghm-andreas-20130823.pdf")) "slides")
 	" are available."))))

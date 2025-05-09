@@ -22,7 +22,7 @@
          " already.)  By removing several platform-specific assumptions, this work paves the way for future ports."
          (br))
       (p "Lastly, we are glad to report the "
-         (a (@ (href "http://www.gnu.org/software/guix/donate/"))
+         (a (@ (href "http://guix.gnu.org/donate/"))
             "donation")
          " of "
          (a (@ (href "https://lists.gnu.org/archive/html/guix-devel/2015-09/msg00134.html"))
@@ -34,12 +34,12 @@
          (a (@ (href "http://hydra.gnu.org/jobset/gnu/master"))
             "build farm")
          ".  We are grateful to the donors whose contribution makes a big difference for the development of Guix on ARM.  If you would like to help out with hardware and/or hosting, "
-         (a (@ (href "http://www.gnu.org/software/guix/donate/"))
+         (a (@ (href "http://guix.gnu.org/donate/"))
             "please get in touch")
          "!"
          (br))
       (h4 "About GNU Guix")
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          " is a functional package manager for the GNU system.  The Guix System Distribution or GuixSD is an advanced distribution of the GNU system that relies on GNU Guix and "
          (a (@ (href "http://www.gnu.org/distros/free-system-distribution-guidelines.html"))

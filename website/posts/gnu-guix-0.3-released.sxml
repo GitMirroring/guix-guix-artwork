@@ -7,7 +7,7 @@
     (content
       div
       (p "The third alpha release of "
-         (a (@ (href "http://www.gnu.org/software/guix"))
+         (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          " is available.  The highlights are:"
          (br))
@@ -15,14 +15,14 @@
               (a (@ (href "http://hydra.gnu.org/jobset/gnu/master"))
                  "continuously built")
               " for both x86_64 and i686.\n")
-          (li (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#index-cross_002dcompilation-1"))
+          (li (a (@ (href "http://guix.gnu.org/manual/guix.html#index-cross_002dcompilation-1"))
                  "Cross-")
-              (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#index-cross_002dcompilation"))
+              (a (@ (href "http://guix.gnu.org/manual/guix.html#index-cross_002dcompilation"))
                  "compilation")
               " support has been added.\n")
           (li "33 packages were added to the distro, notably GTK+ and related libraries, and 25 were upgraded.\n")
           (li "Many bug fixes and "
-              (a (@ (href "http://www.gnu.org/software/guix/manual/"))
+              (a (@ (href "http://guix.gnu.org/manual/"))
                  "improvements to the manual")
               ".\n"))
       (p "See "

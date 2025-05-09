@@ -6,22 +6,22 @@ tags: Releases, System tests
 ---
 We are pleased to announce the release of GNU Guix version 1.0.1.  This
 new version fixes bugs in the [graphical
-installer](https://www.gnu.org/software/guix/manual/en/html_node/Guided-Graphical-Installation.html)
+installer](https://guix.gnu.org/manual/en/html_node/Guided-Graphical-Installation.html)
 for the standalone Guix System.
 
 The release comes with [ISO-9660 installation
-images](https://www.gnu.org/software/guix/manual/en/html_node/System-Installation.html),
+images](https://guix.gnu.org/manual/en/html_node/System-Installation.html),
 a [virtual machine
-image](https://www.gnu.org/software/guix/manual/en/html_node/Running-Guix-in-a-VM.html),
+image](https://guix.gnu.org/manual/en/html_node/Running-Guix-in-a-VM.html),
 and with tarballs to install the package manager on top of your
 GNU/Linux distro, either [from
-source](https://www.gnu.org/software/guix/manual/en/html_node/Requirements.html)
+source](https://guix.gnu.org/manual/en/html_node/Requirements.html)
 or [from
-binaries](https://www.gnu.org/software/guix/manual/en/html_node/Binary-Installation.html).
+binaries](https://guix.gnu.org/manual/en/html_node/Binary-Installation.html).
 Guix users can update by running `guix pull`.
 
 It’s been just over two weeks since we [announced
-1.0.0](https://www.gnu.org/software/guix/blog/2019/gnu-guix-1.0.0-released/)—two
+1.0.0](https://guix.gnu.org/blog/2019/gnu-guix-1.0.0-released/)—two
 weeks and 706 commits by 40 people already!
 
 This is primarily a bug-fix release, specifically focusing on issues in
@@ -29,7 +29,7 @@ the graphical installer for the standalone system:
 
   - The most [embarrassing bug](https://issues.guix.gnu.org/issue/35541)
     would lead the graphical installer to produce a configuration where
-    [`%base-packages`](https://www.gnu.org/software/guix/manual/en/html_node/Using-the-Configuration-System.html#index-_0025base_002dpackages)
+    [`%base-packages`](https://guix.gnu.org/manual/en/html_node/Using-the-Configuration-System.html#index-_0025base_002dpackages)
     was omitted from the `packages` field.  Consequently, the freshly
     installed system would not have the usual commands in `$PATH`—`ls`,
     `ps`, etc.—and Xfce would fail to start for that reason.  See below
@@ -46,7 +46,7 @@ the graphical installer for the standalone system:
     systems.
   - `network-manager-applet` is [now](https://issues.guix.gnu.org/35554)
     part of
-    [`%desktop-services`](https://www.gnu.org/software/guix/manual/en/html_node/Desktop-Services.html#index-_0025desktop_002dservices),
+    [`%desktop-services`](https://guix.gnu.org/manual/en/html_node/Desktop-Services.html#index-_0025desktop_002dservices),
     and thus readily usable not just from GNOME but also from Xfce.
   - The
     [`NEWS`](https://git.savannah.gnu.org/cgit/guix.git/tree/NEWS?h=version-1.0.1)
@@ -58,17 +58,17 @@ the graphical installer for the standalone system:
 A couple of new features were reviewed in time to make it into 1.0.1:
 
   - [`guix system
-    docker-image`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-system.html)
+    docker-image`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-system.html)
     now produces an OS image with an “entry point”, which makes it
     easier to use than before.
   - [`guix system
-    container`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-system.html)
+    container`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-system.html)
     has a new `--network` option, allowing the container to share
     networking access with the host.
   - 70 new packages were added and 483 packages were updated.
   - Translations were updated as usual and we are glad to announce a
     20%-complete [Russian translation of the
-    manual](https://www.gnu.org/software/guix/manual/ru/html_node).
+    manual](https://guix.gnu.org/manual/ru/html_node).
 
 
 # Recap of [bug #35541](https://issues.guix.gnu.org/issue/35541)
@@ -77,14 +77,14 @@ The 1.0.1 release was primarily motivated by [bug
 #35541](https://issues.guix.gnu.org/issue/35541), which was reported
 shortly after the 1.0.0 release.  If you installed Guix System with the
 [graphical
-installer](https://www.gnu.org/software/guix/manual/en/html_node/Guided-Graphical-Installation.html),
+installer](https://guix.gnu.org/manual/en/html_node/Guided-Graphical-Installation.html),
 chances are that, because of this bug, you ended up with a system where
 all the usual GNU/Linux commands—`ls`, `grep`, `ps`, etc.—were _not_ in
 `$PATH`.  That in turn would also prevent Xfce from starting, if you
 chose that desktop environment for your system.
 
 We quickly published a note in the [system installation
-instructions](https://www.gnu.org/software/guix/manual/en/html_node/Guided-Graphical-Installation.html)
+instructions](https://guix.gnu.org/manual/en/html_node/Guided-Graphical-Installation.html)
 explaining how to work around the issue:
 
   - First, install packages that provide those commands, along with the
@@ -125,9 +125,9 @@ If you already installed 1.0.0, you can perform the steps above to get
 all these core commands back.
 
 Guix is _purely declarative_: if you give it [an operating system
-definition](https://www.gnu.org/software/guix/manual/en/html_node/Using-the-Configuration-System.html)
+definition](https://guix.gnu.org/manual/en/html_node/Using-the-Configuration-System.html)
 where the “base packages” are not [available
-system-wide](https://www.gnu.org/software/guix/manual/en/html_node/Using-the-Configuration-System.html#Globally_002dVisible-Packages),
+system-wide](https://guix.gnu.org/manual/en/html_node/Using-the-Configuration-System.html#Globally_002dVisible-Packages),
 then it goes ahead and installs precisely that.  That’s exactly what
 happened with this bug: the installer generated such a configuration and
 passed it to `guix system init` as part of the installation process.
@@ -143,10 +143,10 @@ gives—this is _not_ the user experience we want to offer.  So how did such
 a serious bug go through unnoticed?
 
 For several years now, Guix has had a number of automated [_system
-tests_](https://www.gnu.org/software/guix/blog/2016/guixsd-system-tests/)
+tests_](https://guix.gnu.org/blog/2016/guixsd-system-tests/)
 running in virtual machines (VMs).  These tests primarily ensure that
 [system
-services](https://www.gnu.org/software/guix/manual/en/html_node/Services.html)
+services](https://guix.gnu.org/manual/en/html_node/Services.html)
 work as expected, but some of them [specifically test system
 installation](https://git.savannah.gnu.org/cgit/guix.git/tree/gnu/tests/install.scm):
 installing to a RAID or encrypted device, with a separate `/home`, using
@@ -156,7 +156,7 @@ service](https://ci.guix.gnu.org/jobset/guix-master) (search for the
 
 Unfortunately, those installation tests target the so-called [“manual”
 installation
-process](https://www.gnu.org/software/guix/manual/en/html_node/Manual-Installation.html),
+process](https://guix.gnu.org/manual/en/html_node/Manual-Installation.html),
 which is scriptable.  They do _not_ test the installer’s graphical user
 interface.  Consequently, testing the user interface (UI) itself was a
 manual process.  Our attention was, presumably, focusing more on UI
@@ -188,12 +188,12 @@ system configuration management is like, because that’s where the real
 value of Guix System is—the graphical installer is icing on the cake.
 
 Join us [on `#guix` and on the mailing
-lists](https://www.gnu.org/software/guix/contact/)!
+lists](https://guix.gnu.org/contact/)!
 
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager and an advanced distribution of the GNU system that [respects
 user
 freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).

@@ -25,7 +25,7 @@ customize your entire system to be just the way you want it!
 On GuixSD, I like to use the [GNOME desktop
 environment](https://www.gnome.org).  GNOME is just one of [the
 various desktop environments that GuixSD
-supports](https://www.gnu.org/software/guix/manual/en/html_node/Desktop-Services.html).
+supports](https://guix.gnu.org/manual/en/html_node/Desktop-Services.html).
 By default, the GNOME desktop environment on GuixSD comes with a lot
 of goodies, including the [GNOME
 Keyring](https://wiki.gnome.org/Projects/GnomeKeyring), which is
@@ -88,9 +88,9 @@ manager](https://sourceforge.net/projects/slim.berlios).  When you log
 in, SLiM presents you with a menu of so-called "desktop sessions",
 which correspond to the desktop environments you've declared in your
 [operating system
-declaration](https://www.gnu.org/software/guix/manual/en/html_node/operating_002dsystem-Reference.html).
+declaration](https://guix.gnu.org/manual/en/html_node/operating_002dsystem-Reference.html).
 For example, if you've added the
-[gnome-desktop-service](https://www.gnu.org/software/guix/manual/en/html_node/Desktop-Services.html)
+[gnome-desktop-service](https://guix.gnu.org/manual/en/html_node/Desktop-Services.html)
 to your operating system declaration, then you'll see an option for
 GNOME at the SLiM login screen.
 
@@ -198,7 +198,7 @@ and `arguments` fields in that new copy.  We also use the
 guix/utils.scm in the Guix
 source](https://git.savannah.gnu.org/cgit/guix.git/tree/guix/utils.scm?id=263c9941a1e523b360ca9f42d1ed6b11e6e6e285#n345))
 to add `--disable-ssh-agent` to the list of [configure
-flags](https://www.gnu.org/software/guix/manual/en/html_node/Build-Systems.html)
+flags](https://guix.gnu.org/manual/en/html_node/Build-Systems.html)
 defined in the `gnome-keyring` package.  The effect of this is to
 define a new GNOME Keyring package that is built exactly the same as
 the original, but in which the SSH agent is disabled.
@@ -225,7 +225,7 @@ how do we use it?
 
 In GuixSD, the GNOME desktop environment is treated as a [system
 service](
-https://www.gnu.org/software/guix/manual/en/html_node/Services.html).  To
+https://guix.gnu.org/manual/en/html_node/Services.html).  To
 make GNOME use our custom GNOME Keyring package, we must somehow
 customize the `gnome-desktop-service` ([defined in the file
 gnu/services/desktop.scm](https://git.savannah.gnu.org/cgit/guix.git/tree/gnu/services/desktop.scm?id=263c9941a1e523b360ca9f42d1ed6b11e6e6e285#n795))
@@ -270,7 +270,7 @@ only to aggregate many GNOME packages together, including
 definition](https://git.savannah.gnu.org/cgit/guix.git/tree/gnu/packages/gnome.scm?id=263c9941a1e523b360ca9f42d1ed6b11e6e6e285#n5977),
 we can simply invoke `guix edit gnome`, which [opens the file where
 the package is
-defined](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-edit.html#Invoking-guix-edit):
+defined](https://guix.gnu.org/manual/en/html_node/Invoking-guix-edit.html#Invoking-guix-edit):
 
 ```scheme
 (define-public gnome
@@ -299,7 +299,7 @@ documents and diagrams, playing media, scanning, and much more.")
 ```
 
 Apart from being a little long, this is [just a normal package
-definition](https://www.gnu.org/software/guix/manual/en/html_node/Defining-Packages.html#Defining-Packages).
+definition](https://guix.gnu.org/manual/en/html_node/Defining-Packages.html#Defining-Packages).
 We can see that `gnome-keyring` is included in the list of
 `propagated-inputs`.  So, we need to create a replacement for the
 `gnome` package that uses our `gnome-keyring-sans-ssh-agent` instead
@@ -351,7 +351,7 @@ Now that we have `gnome-sans-ssh-agent`, we can create a custom
 
 Finally, you need to run the following commands as `root` to create
 and boot into the new [system
-generation](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-system.html)
+generation](https://guix.gnu.org/manual/en/html_node/Invoking-guix-system.html)
 (replace `MY-CONFIG` with the path to the customized operating system
 configuration file):
 
@@ -370,7 +370,7 @@ tied to any particular desktop session,
 In the unfortunate event that something went wrong and things just
 aren't working when you reboot, don't worry: with GuixSD, you can
 safely roll back to the previous system generation via [the usual
-mechanisms](https://www.gnu.org/software/guix/manual/en/html_node/Using-the-Configuration-System.html#index-roll_002dback_002c-of-the-operating-system).
+mechanisms](https://guix.gnu.org/manual/en/html_node/Using-the-Configuration-System.html#index-roll_002dback_002c-of-the-operating-system).
 For example, you can run this from the command line to roll back:
 
 ```shell
@@ -380,7 +380,7 @@ For example, you can run this from the command line to roll back:
 
 This is one of the great benefits that comes from the fact that [Guix
 follows the functional software deployment
-model](https://www.gnu.org/software/guix/manual/en/html_node/Introduction.html#Introduction).
+model](https://guix.gnu.org/manual/en/html_node/Introduction.html#Introduction).
 However, note that because the `~/.xsession` file (like many files in
 your home directory) is not managed by Guix, you must manually undo
 the changes that you made to it in order to roll back fully.
@@ -411,7 +411,7 @@ employers.
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

@@ -14,14 +14,14 @@
       (p "In addition to standard package management features, Guix supports"
          (br)
          "\ntransactional upgrades and roll-backs, unprivileged package management, per-user profiles, and garbage collection (more details "
-         (a (@ (href "http://www.gnu.org/software/guix/manual"))
+         (a (@ (href "http://guix.gnu.org/manual"))
             "in the manual")
          ".)"
          (br))
       (p "The distro is not a bootable distro yet, but rather one to be installed on top of a running GNU/Linux system.  It includes GNU libc 2.17, GCC 4.7.2, GNU Emacs 24.2, GNU Guile 2.0.7, and more."
          (br))
       (p "Building the distribution is a cooperative effort, and you are invited to "
-         (a (@ (href "http://www.gnu.org/software/guix/#contribute"))
+         (a (@ (href "http://guix.gnu.org/#contribute"))
             "join")
          "!"
          (br)))))

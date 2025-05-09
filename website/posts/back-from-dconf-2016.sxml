@@ -9,5 +9,5 @@
 	(a (@ (href "http://dconf.org/2016/index.html"))
 	   "DConf 2016")
 	" concluded.  There is no video recording this time, but you can download the "
-	(a (@ (href "https://www.gnu.org/software/guix/guix-dconf-20160505.pdf")) "slides")
+	(a (@ (href "https://guix.gnu.org/guix-dconf-20160505.pdf")) "slides")
 	" from Pjoter Prins' lightning talk, \"GNU Guix and D\"."))))

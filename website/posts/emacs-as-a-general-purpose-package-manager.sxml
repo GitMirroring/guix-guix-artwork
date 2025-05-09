@@ -7,10 +7,10 @@
     (tags unquote (list "User interfaces"))
     (content
       div
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          ", the package manager written for the GNU system, now has a neat Emacs user interface!  It offers a visual, user-friendly alternative to the guix package "
-         (a (@ (href "http://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-package.html"))
+         (a (@ (href "http://guix.gnu.org/manual/en/html_node/Invoking-guix-package.html"))
             "command-line interface")
          "."
          (br))
@@ -23,15 +23,15 @@
          (a (@ (href "http://nongnu.org/geiser/"))
             "Geiser")
          ", the beloved Guile/Emacs interface and development environment, to communicate with the underlying Guile process.  That Guile process, in turn, simply uses Guix and "
-         (a (@ (href "http://www.gnu.org/software/guix/manual/en/html_node/Package-Modules.html"))
+         (a (@ (href "http://guix.gnu.org/manual/en/html_node/Package-Modules.html"))
             "the whole distribution")
          " as libraries—the goodness of embedding the "
-         (a (@ (href "http://www.gnu.org/software/guix/manual/en/html_node/Defining-Packages.html"))
+         (a (@ (href "http://guix.gnu.org/manual/en/html_node/Defining-Packages.html"))
             "packaging DSL")
          " in a general-purpose language."
          (br))
       (p "Try it out and "
-         (a (@ (href "http://www.gnu.org/software/guix/#contact"))
+         (a (@ (href "http://guix.gnu.org/#contact"))
             "let us know")
          " what you think!"
          (br)))))

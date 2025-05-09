@@ -44,7 +44,7 @@ also feature talks about [GNU Guile](https://gnu.org/s/guile) and about
 [Racket](https://racket-lang.org) that you should not miss under any
 circumstances!
 
-![Guix Days logo.](https://www.gnu.org/software/guix/static/blog/img/Guix-Days-2019.png)
+![Guix Days logo.](https://guix.gnu.org/static/blog/img/Guix-Days-2019.png)
 
 For the second time, we are also organizing the Guix Days as a [FOSDEM
 fringe event](https://fosdem.org/2019/fringe/), a two-day Guix workshop
@@ -68,7 +68,7 @@ registration and practical info.  Hope to see you in Brussels!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager and an advanced distribution of the GNU system that [respects
 user
 freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).

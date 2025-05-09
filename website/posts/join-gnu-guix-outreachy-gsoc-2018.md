@@ -34,16 +34,16 @@ student](https://developers.google.com/open-source/gsoc/faq#students),
 make sure to apply [by March 27th](https://developers.google.com/open-source/gsoc/timeline).
 
 If you’d like to
-[contribute](https://www.gnu.org/software/guix/manual/en/html_node/Contributing.html)
+[contribute](https://guix.gnu.org/manual/en/html_node/Contributing.html)
 to computing freedom, Scheme, functional programming, or operating
 system development, now is a good time to join us.  Let’s get in touch
 on [the mailing lists and on the `#guix` channel on the Freenode IRC
-network](https://www.gnu.org/software/guix/contact/)!
+network](https://guix.gnu.org/contact/)!
 
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

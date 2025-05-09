@@ -341,7 +341,7 @@ Chris Marusich and Simon Tournier for their thorough feedback.
 
 # About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package manager and an advanced distribution of the
+[GNU Guix](https://guix.gnu.org) is a transactional package manager and an advanced distribution of the
 GNU system that [respects user freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html). Guix can be used on top of any system
 running the kernel Linux, or it can be used as a standalone operating system
 distribution for i686, x86_64, ARMv7, and AArch64 machines.

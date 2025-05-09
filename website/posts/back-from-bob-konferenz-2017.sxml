@@ -9,5 +9,5 @@
 	(a (@ (href "http://bobkonf.de/2017/en/"))
 	   "BOB Konferenz 2017")
 	" concluded.  There is no video recording this time, but you can download the "
-	(a (@ (href "https://www.gnu.org/software/guix/guix-bobkonf-20170224.pdf")) "slides")
+	(a (@ (href "https://guix.gnu.org/guix-bobkonf-20170224.pdf")) "slides")
 	" from Ricardo Wurmus' talk, \"Functional package management with GNU Guix for developers and power users\"."))))

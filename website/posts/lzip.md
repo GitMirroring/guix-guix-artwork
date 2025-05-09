@@ -5,14 +5,14 @@ tags: Scheme API, Performance
 ---
 
 For a long time, our build farm at ci.guix.gnu.org has been delivering
-[substitutes](https://www.gnu.org/software/guix/manual/en/html_node/Substitutes.html)
+[substitutes](https://guix.gnu.org/manual/en/html_node/Substitutes.html)
 (pre-built binaries) compressed with gzip.  Gzip was never the best
 choice in terms of compression ratio, but it was a reasonable and
 convenient choice: it’s rock-solid, and zlib made it easy for us to have
 [Guile
 bindings](https://git.savannah.gnu.org/cgit/guix.git/tree/guix/zlib.scm)
 to perform in-process compression in our multi-threaded [`guix
-publish`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-publish.html)
+publish`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-publish.html)
 server.
 
 With the exception of building software from source, downloads take the
@@ -127,7 +127,7 @@ Currently, only a small subset of the package substitutes are available
 as both lzip and gzip; those that were already available as gzip have
 not been recompressed.  The following Guile program that taps into the
 API of [`guix
-weather`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-weather.html)
+weather`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-weather.html)
 allows us to get some insight:
 
 ```scheme
@@ -207,7 +207,7 @@ Fundamentally though, we’ve always been looking in this project at
 peer-to-peer solutions with envy.  Of course, the main motivation is to
 have a community-supported and resilient infrastructure, rather than a
 centralized one, and that vision goes [hand-in-hand with reproducible
-builds](https://www.gnu.org/software/guix/blog/2017/reproducible-builds-a-status-update/).
+builds](https://guix.gnu.org/blog/2017/reproducible-builds-a-status-update/).
 
 We started working on [an extension to publish and fetch
 substitutes](https://issues.guix.gnu.org/issue/33899) over
@@ -222,12 +222,12 @@ there’ll be interesting discussions at [IPFS
 Camp](https://camp.ipfs.io/) in just a few days.  We’re eager to pursue
 our IPFS integration work, and if you’d like to join us and hack the
 good hack, [let’s get in
-touch!](https://www.gnu.org/software/guix/contact/)
+touch!](https://guix.gnu.org/contact/)
 
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager and an advanced distribution of the GNU system that [respects
 user
 freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).

@@ -16,7 +16,7 @@
 	" (ELS) is over now, and it’s been pleasant experience: thoughtful discussions, beautiful city, and parentheses all around.  Thanks to all the Lispers and Schemers who made it to ELS for the friendly atmosphere!")
 
      (p "The slides of the talk I gave on the design and implementation of Guix are "
-	(a (@ (href "http://www.gnu.org/software/guix/guix-els-20130603.pdf"))
+	(a (@ (href "http://guix.gnu.org/guix-els-20130603.pdf"))
 	   "available on-line")
 	".  Nick Levine also published "
 	(a (@ (href "http://www.nicklevine.org/els2013/"))

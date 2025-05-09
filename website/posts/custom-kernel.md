@@ -10,7 +10,7 @@ the Cookbook recipe [Customizing the
 Kernel](https://guix.gnu.org/cookbook/en/html_node/Customizing-the-Kernel.html).
 
 Guix is, at its core, a source based distribution with
-[substitutes](https://www.gnu.org/software/guix/manual/en/html_node/Substitutes.html),
+[substitutes](https://guix.gnu.org/manual/en/html_node/Substitutes.html),
 and as such building packages from their source code is an expected part
 of regular package installations and upgrades.  Given this starting
 point, it makes sense that efforts are made to reduce the amount of time
@@ -262,7 +262,7 @@ custom initrd and kernel are welcome!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager and an advanced distribution of the GNU system that [respects
 user
 freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).

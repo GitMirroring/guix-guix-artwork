@@ -17,7 +17,7 @@
 	   "distributions devroom")
 	".  Interested parties, freedom supporters, GNU hackers, and Schemers all alike are welcome to join in!")
      (p "UPDATE: Here is the video recording and "
-	(a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-20140201.pdf"))
+	(a (@ (href "https://guix.gnu.org/guix-fosdem-20140201.pdf"))
 	   "slides")
 	" from the talk.")
 

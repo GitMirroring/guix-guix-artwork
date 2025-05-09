@@ -29,7 +29,7 @@
      (ul
       (li "Speaker: Ricardo Wurmus")
       (li "Slides: "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-intro-20170205.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-intro-20170205.pdf"))
 	     "guix-fosdem-intro-20170205.pdf")))
 
 
@@ -50,7 +50,7 @@
      (ul
       (li "Speaker: Ludovic Courtès")
       (li "Slides: "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-composing-services-20170205.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-composing-services-20170205.pdf"))
 	     "guix-fosdem-composing-services-20170205.pdf")))
 
 
@@ -71,7 +71,7 @@
      (ul
       (li "Speaker: Pjotr Prins")
       (li "Slides: "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-packaging-20170205.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-packaging-20170205.pdf"))
 	     "guix-fosdem-packaging-20170205.pdf")))
 
 
@@ -92,7 +92,7 @@
      (ul
       (li "Speaker: Jan Nieuwenhuizen")
       (li "Slides: "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-mes-20170205.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-mes-20170205.pdf"))
 	     "guix-fosdem-mes-20170205.pdf")))
 
 
@@ -113,7 +113,7 @@
      (ul
       (li "Speaker: Manolis Ragkousis")
       (li "Slides: "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-hurd-20170205.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-hurd-20170205.pdf"))
 	     "guix-fosdem-hurd-20170205.pdf")))
 
 
@@ -134,7 +134,7 @@
      (ul
       (li "Speaker: Roel Janssen")
       (li "Slides: "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-workflow-management-20170205.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-workflow-management-20170205.pdf"))
 	     "guix-fosdem-workflow-management-20170205.pdf")))
 
 
@@ -155,10 +155,10 @@
      (ul
       (li "Speakers: Pjotr Prins and Ludovic Courtès")
       (li "Slides: "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-hpc-part1-20170204.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-hpc-part1-20170204.pdf"))
 	     "guix-fosdem-hpc-part1-20170204.pdf")
 	  ", "
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-fosdem-hpc-part2-20170204.pdf"))
+	  (a (@ (href "https://guix.gnu.org/guix-fosdem-hpc-part2-20170204.pdf"))
 	     "guix-fosdem-hpc-part2-20170204.pdf")))
 
 

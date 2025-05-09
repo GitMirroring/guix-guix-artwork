@@ -12,7 +12,7 @@
 			"User interfaces"))
     (content
      (p "The Guix talk of this summer's GNU Hackers Meeting is now available (get the "
-	(a (@ (href "https://www.gnu.org/software/guix/guix-ghm-20140815.pdf"))
+	(a (@ (href "https://guix.gnu.org/guix-ghm-20140815.pdf"))
 	   "slides")
 	").")
 

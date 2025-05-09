@@ -101,7 +101,7 @@ we had been considering for a while.
 
 In fact, adding the ability to run system services in containers was a
 low-hanging fruit: we already had
-[`call-with-container`](https://www.gnu.org/software/guix/news/container-provisioning-with-guix.html)
+[`call-with-container`](https://guix.gnu.org/news/container-provisioning-with-guix.html)
 to run code in containers, so all we needed to do was to
 [provide a containerized service starter](https://git.savannah.gnu.org/cgit/guix.git/commit/?id=63302a4e55241a41eab4c21d7af9fbd0d5817459)
 that uses `call-with-container`.
@@ -144,7 +144,7 @@ are minimal.  The end result, for Tor, looks like this:
 ```
 
 The
-[`with-imported-modules`](https://www.gnu.org/software/guix/manual/en/html_node/G_002dExpressions.html#index-with_002dimported_002dmodules)
+[`with-imported-modules`](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html#index-with_002dimported_002dmodules)
 form above instructs Guix to _import_ our `(gnu build shepherd)`
 library, which provides `make-forkexec-constructor/container`, into
 PID 1.  The `start` method of the service specifies the command to start
@@ -207,7 +207,7 @@ root@guixsd /# echo /var/run/*
 There’s no `/home` and generally very little in BitlBee’s mount
 namespace.  Notably, the namespace lacks `/run/setuid-programs`, which
 is where
-[setuid programs](https://www.gnu.org/software/guix/manual/en/html_node/Setuid-Programs.html)
+[setuid programs](https://guix.gnu.org/manual/en/html_node/Setuid-Programs.html)
 live in GuixSD.  Its `/etc` directory contains the minimal set of files
 needed for proper operation rather than the complete `/etc` of the host.
 `/var` contains nothing but BitlBee’s own state files, as well as the
@@ -236,7 +236,7 @@ the network namespace because obviously it needs to access the network.
 A nice side-effect of these fully-specified execution environments for
 services is that it makes them more likely to behave in a reproducible
 fashion across machines—just like fully-specified build environments
-[help achieve reproducible builds](https://www.gnu.org/software/guix/news/reproducible-builds-a-means-to-an-end.html).
+[help achieve reproducible builds](https://guix.gnu.org/news/reproducible-builds-a-means-to-an-end.html).
 
 #### Conclusion
 
@@ -249,7 +249,7 @@ file system mappings.  Good candidates for increased isolation are HTTP
 servers such as NGINX.  However, for these, it’s more difficult to
 determine the set of file system mappings that must be made.  GuixSD has
 the advantage that it knows
-[how NGINX is configured](https://www.gnu.org/software/guix/manual/en/html_node/Web-Services.html)
+[how NGINX is configured](https://guix.gnu.org/manual/en/html_node/Web-Services.html)
 and could potentially derive file system mappings from that information.
 Getting it right may be trickier than it seems, though, so this is
 something we’ll have to investigate.
@@ -279,14 +279,14 @@ framework so we might even be able to automate it.
 At this point it seems that tight integration between the distro and the
 init system is the best way to precisely define system service
 sandboxes.  GuixSD’s
-[declarative approach to system services](https://www.gnu.org/software/guix/manual/en/html_node/Using-the-Configuration-System.html#System-Services)
+[declarative approach to system services](https://guix.gnu.org/manual/en/html_node/Using-the-Configuration-System.html#System-Services)
 along with tight Shepherd integration help a lot here, but it remains to
 be seen how difficult it is to create sandboxes for complex system
 services such as NGINX.
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

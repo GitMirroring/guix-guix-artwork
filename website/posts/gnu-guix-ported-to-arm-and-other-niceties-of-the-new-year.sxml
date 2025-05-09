@@ -28,7 +28,7 @@
          (a (@ (href "http://lists.gnu.org/archive/html/guix-devel/2014-12/msg00278.html"))
             "nscd configuration interface")
          ", many new "
-         (a (@ (href "https://www.gnu.org/software/guix/package-list.html"))
+         (a (@ (href "https://guix.gnu.org/package-list.html"))
             "packages")
          " (Xfce, NumPy, SciPy, and Clang, to name a few), and "
          (a (@ (href "http://debbugs.gnu.org/cgi/pkgreport.cgi?archive=both;package=guix"))
@@ -36,7 +36,7 @@
          ".  Getting closer to a new release!"
          (br))
       (h4 "About GNU Guix")
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          " is the functional package manager for the GNU system, and a distribution thereof."
          (br))

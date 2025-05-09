@@ -16,7 +16,7 @@ There were problems with actually building the Guix binary in time for
 the 0.13 release. It has since been fixed and I have an unoffical
 aarch64 binary install tarball at http://flashner.co.il/~efraim/. Also there is
 the signing key for my odroid running 
-[`guix publish`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-publish.html).
+[`guix publish`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-publish.html).
 The URL of my `guix publish` server is `http://git.flashner.co.il:8181`.
 
 General problem points/packages:
@@ -67,7 +67,7 @@ please [get in touch with us](https://gnu.org/software/guix/donate/)!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

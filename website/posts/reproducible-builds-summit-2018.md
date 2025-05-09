@@ -5,9 +5,9 @@ tags: Reproducible builds
 ---
 
 As it
-[has](https://www.gnu.org/software/guix/blog/2015/reproducible-builds-a-means-to-an-end/)
-[become](https://www.gnu.org/software/guix/blog/2016/reproducible-build-summit-2nd-edition/)
-[tradition](https://www.gnu.org/software/guix/blog/2017/reproducible-builds-a-status-update/),
+[has](https://guix.gnu.org/blog/2015/reproducible-builds-a-means-to-an-end/)
+[become](https://guix.gnu.org/blog/2016/reproducible-build-summit-2nd-edition/)
+[tradition](https://guix.gnu.org/blog/2017/reproducible-builds-a-status-update/),
 a sizeable delegation of Guix developers attended [this year's
 Reproducible Builds
 Summit](https://reproducible-builds.org/events/paris2018/) in Paris a
@@ -40,11 +40,11 @@ The “user stories” session focused on a couple of questions: How can
 we put reproducible builds into the hands of users?  How do they
 benefit from it?  This has been an on-going theme in Reproducible
 Builds Summits.  We [shared ideas about
-this](https://www.gnu.org/software/guix/blog/2015/reproducible-builds-a-means-to-an-end/)
+this](https://guix.gnu.org/blog/2015/reproducible-builds-a-means-to-an-end/)
 before: users should be able to _choose_ their provider of package
 binaries, it should be easy for them to _(re)build packages locally_,
 and it should be easy for them to
-[_challenge_](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-challenge.html)
+[_challenge_](https://guix.gnu.org/manual/en/html_node/Invoking-guix-challenge.html)
 servers that publish binaries.  Guix satisfies these requirements but
 could probably go further.  These and other ideas were explored.  In
 particular it was interesting to see several distros work on setting
@@ -116,7 +116,7 @@ and Gunner of Aspiration, Holger, Nicolas, Vagrant, Chris and Mattia.
 
 # About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

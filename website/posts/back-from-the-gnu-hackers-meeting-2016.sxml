@@ -17,11 +17,11 @@
 
      (ul
       (li "GNU Guix is 4 years old! ("
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-ghm-20160818.pdf")) "slides")
+	  (a (@ (href "https://guix.gnu.org/guix-ghm-20160818.pdf")) "slides")
 	  ").")
       (li "Using Guix and Emacs in perfect harmony (demo)")
       (li "Navigating the Guix subsystems ("
-	  (a (@ (href "https://www.gnu.org/software/guix/guix-ghm-20160819.pdf")) "slides")
+	  (a (@ (href "https://guix.gnu.org/guix-ghm-20160819.pdf")) "slides")
 	  ")."))
 
      (p "Here is the video recording of the first talk:")

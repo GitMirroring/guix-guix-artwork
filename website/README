@@ -2,14 +2,14 @@
 
 #+TITLE: Guix website
 
-The Guix website available at https://www.gnu.org/software/guix/ is
+The Guix website available at https://guix.gnu.org/ is
 a static website built with [[https://dthompson.us/projects/haunt.html][Haunt]].  This directory contains the source
 files of the website.
 
 
 * Development environment
 
-This website is developed using the [[https://www.gnu.org/software/guix/download/][GNU Guix]] package manager. Run the
+This website is developed using the [[https://guix.gnu.org/download/][GNU Guix]] package manager. Run the
 following command to install all the software needed to build the
 website:
 

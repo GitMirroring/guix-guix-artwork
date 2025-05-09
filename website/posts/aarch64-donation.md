@@ -14,26 +14,26 @@ The OverDrive has 4 cores and 8 GiB of RAM.  It comes in a fancy
 VCR-style case, which looks even more fancy with the obligatory
 stickers:
 
-![An OverDrive 1000 with its fancy Guix stickers.](https://www.gnu.org/software/guix/static/blog/img/overdrive.jpg)
+![An OverDrive 1000 with its fancy Guix stickers.](https://guix.gnu.org/static/blog/img/overdrive.jpg)
 
 A few months ago we reported on the [status of the aarch64
-port](https://www.gnu.org/software/guix/blog/2017/state-of-aarch64-on-guix/),
+port](https://guix.gnu.org/blog/2017/state-of-aarch64-on-guix/),
 which was already looking good.  The latest
-[releases](https://www.gnu.org/software/guix/blog/2017/gnu-guix-and-guixsd-0.14.0-released/)
+[releases](https://guix.gnu.org/blog/2017/gnu-guix-and-guixsd-0.14.0-released/)
 include a pre-built binary tarball of Guix for aarch64.
 
 Until now though, the project’s official build farms were not building
 aarch64 binaries.  Consequently, Guix on aarch64 would build everything
 from source.  We are glad that this is about to be fixed.  We will need
 to expand our build capacity for this architecture and for ARMv7 as
-well, and [you too can help](https://www.gnu.org/software/guix/donate/)!
+well, and [you too can help](https://guix.gnu.org/donate/)!
 
 Thanks to ARM Holdings and in particular to Richard Henwood for
 contributing to our build infrastructure!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

@@ -26,7 +26,7 @@
       (p "We believe package management and reproducibility are key topics for HPC research.  We are glad to have this opportunity to discuss the subject with researchers of the field."
          (br))
       (h4 "About GNU Guix")
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          " is a functional package manager for the GNU system.  The Guix System Distribution or GuixSD is an advanced distribution of the GNU system that relies on GNU Guix and "
          (a (@ (href "http://www.gnu.org/distros/free-system-distribution-guidelines.html"))

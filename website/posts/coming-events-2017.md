@@ -12,7 +12,7 @@ Guix will be present on a few venues in the coming weeks:
      I will present the paper [_Code Staging in
      GNU Guix_](https://hal.inria.fr/hal-01580582/en), which discusses
      the motivation for and genesis of
-     [G-expressions](https://www.gnu.org/software/guix/manual/en/html_node/G_002dExpressions.html),
+     [G-expressions](https://guix.gnu.org/manual/en/html_node/G_002dExpressions.html),
      as well as recent improvements.  It’s an honor to be presenting
      before an audience of experts in the field!
   2. Christopher Baines will be at [freenode
@@ -35,7 +35,7 @@ If you’re around in Vancouver, Bristol, or Berlin, let’s get in touch!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

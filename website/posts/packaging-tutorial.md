@@ -40,7 +40,7 @@ basic programming knowledge.
 
 # A "Hello World" package
 
-The [“Defining Packages” section of the manual](https://www.gnu.org/software/guix/manual/en/html_node/Defining-Packages.html) introduces the basics of Guix
+The [“Defining Packages” section of the manual](https://guix.gnu.org/manual/en/html_node/Defining-Packages.html) introduces the basics of Guix
 packaging.  In the following section, we will partly go over those basics again.
 
 `GNU hello` is a dummy project that serves as an idiomatic example for
@@ -93,7 +93,7 @@ fields together:
     `trivial-build-system` which does not do anything and requires
     from the packager to program all the build steps, the
     `python-build-system`, the `emacs-build-system`, [and many
-    more](https://www.gnu.org/software/guix/manual/en/html_node/Build-Systems.html).
+    more](https://guix.gnu.org/manual/en/html_node/Build-Systems.html).
 -   **synopsis:** It should be a concise summary of what the package
     does.  For many packages a tagline from the
     project's home page can be used as the synopsis.
@@ -516,7 +516,7 @@ $ git clone https://git.savannah.gnu.org/git/guix.git
 In the rest of this article, we use `$GUIX_CHECKOUT` to refer to the location of
 the checkout.
 
-Follow the instruction from the ["Contributing" chapter](https://www.gnu.org/software/guix/manual/en/html_node/Contributing.html) in the manual to set up the
+Follow the instruction from the ["Contributing" chapter](https://guix.gnu.org/manual/en/html_node/Contributing.html) in the manual to set up the
 repository environment.
 
 Once ready, you should be able to use the package definitions from the
@@ -559,11 +559,11 @@ collection of the repository.
 Guix strives at maintaining a high packaging standard; when contributing to the
 Guix project, remember to
 
--   follow the [coding style](https://www.gnu.org/software/guix/manual/en/html_node/Coding-Style.html),
--   and review the [check list](https://www.gnu.org/software/guix/manual/en/html_node/Submitting-Patches.html) from the manual.
+-   follow the [coding style](https://guix.gnu.org/manual/en/html_node/Coding-Style.html),
+-   and review the [check list](https://guix.gnu.org/manual/en/html_node/Submitting-Patches.html) from the manual.
 
 Once you are happy with the result, you are welcome to send your contribution to
-make it part of Guix.  This process is also detailed in the [manual](https://www.gnu.org/software/guix/manual/en/html_node/Contributing.html).
+make it part of Guix.  This process is also detailed in the [manual](https://guix.gnu.org/manual/en/html_node/Contributing.html).
 
 It's a community effort so the more join in, the better Guix becomes!
 
@@ -712,7 +712,7 @@ There are 3 different input types.  In short:
 -   **propagated-inputs:** Installed in the store and in the profile, as well as
     being present at build time.
 
-See [the package reference in the manual](https://www.gnu.org/software/guix/manual/en/html_node/package-Reference.html) for more details.
+See [the package reference in the manual](https://guix.gnu.org/manual/en/html_node/package-Reference.html) for more details.
 
 The distinction between the various inputs is important: if a dependency can be
 handled as an *input* instead of a *propagated input*, it should be done so, or
@@ -956,7 +956,7 @@ arguments.
 
 Learn more about build systems in
 
--   [the manual, section 4.2 Build systems](https://www.gnu.org/software/guix/manual/en/html_node/Build-Systems.html#Build-Systems),
+-   [the manual, section 4.2 Build systems](https://guix.gnu.org/manual/en/html_node/Build-Systems.html#Build-Systems),
 -   the source code in the `$GUIX_CHECKOUT/guix/build` and
     `$GUIX_CHECKOUT/guix/build-system` directories.
 
@@ -1021,7 +1021,7 @@ definitions, except for the very first.
 
 Not all applications can be packaged this way, only those relying on a select
 number of supported systems.  Read about the full list of importers in the [guix
-import section](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-import.html) of the manual.
+import section](https://guix.gnu.org/manual/en/html_node/Invoking-guix-import.html) of the manual.
 
 
 ### Automatic update
@@ -1079,7 +1079,7 @@ recommended.)  Other times the resulting package won't be reproducible.
 Should you be stuck, unable to figure out how to fix any sort of packaging
 issue, don't hesitate to ask the community for help.
 
-See the [Guix homepage](https://www.gnu.org/software/guix/contact/) for information on the mailing lists, IRC, etc.
+See the [Guix homepage](https://guix.gnu.org/contact/) for information on the mailing lists, IRC, etc.
 
 
 # Conclusion
@@ -1105,12 +1105,12 @@ hopefully we will see your contributions soon!
 
 # References
 
--   The [package reference in the manual](https://www.gnu.org/software/guix/manual/en/html_node/Defining-Packages.html)
+-   The [package reference in the manual](https://guix.gnu.org/manual/en/html_node/Defining-Packages.html)
 
 -   [Pjotr’s hacking guide to GNU Guix](https://gitlab.com/pjotrp/guix-notes/blob/master/HACKING.org)
 
 -   ["GNU Guix: Package without a
-    scheme!"](https://www.gnu.org/software/guix/guix-ghm-andreas-20130823.pdf),
+    scheme!"](https://guix.gnu.org/guix-ghm-andreas-20130823.pdf),
     by Andreas Enge
 
 
@@ -1125,7 +1125,7 @@ International License.
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

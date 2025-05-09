@@ -20,10 +20,10 @@
          "."
          (br))
       (p "Technically, "
-         (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#Porting"))
+         (a (@ (href "http://guix.gnu.org/manual/guix.html#Porting"))
             "\"porting\"")
          " here means that the \"bootstrap binaries\" were cross-compiled to +mips64el-linux-gnu+, and then used as an input to the "
-         (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#Bootstrapping"))
+         (a (@ (href "http://guix.gnu.org/manual/guix.html#Bootstrapping"))
             "distro's bootstrapping process")
          "---a purely functional, and trackable, process."
          (br))

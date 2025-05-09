@@ -33,7 +33,7 @@ concepts of the Cuirass internal state are:
 
 - **Job specification**. Specifications state what has actually to be
   done by Cuirass. A specification [is
-  defined](https://www.gnu.org/software/guix/manual/en/html_node/Continuous-Integration.html)
+  defined](https://guix.gnu.org/manual/en/html_node/Continuous-Integration.html)
   by a Scheme data structure (an association list) which includes a
   job name, repository URL, as well as the branch and a procedure
   `proc` that specifies how this is to be built.
@@ -99,7 +99,7 @@ specification (see below).
 
 Here is an example view of the main page.
 
-![Main page screenshot](https://www.gnu.org/software/guix/static/blog/img/cuirass-wi-main.png)
+![Main page screenshot](https://guix.gnu.org/static/blog/img/cuirass-wi-main.png)
 
 ### Evaluations list
 
@@ -122,7 +122,7 @@ information:
 
 Here is a possible view of the evaluations list page:
 
-![Screenshoot of evaluations list](https://www.gnu.org/software/guix/static/blog/img/cuirass-wi-evals.png)
+![Screenshoot of evaluations list](https://guix.gnu.org/static/blog/img/cuirass-wi-evals.png)
 
 ### Builds list
 
@@ -137,7 +137,7 @@ also a link to the corresponding build log.  As said above, it is
 possible to filter builds with a certain status by clicking on the
 status link in the evaluations list.
 
-![Screenshot of builds list](https://www.gnu.org/software/guix/static/blog/img/cuirass-wi-builds.png)
+![Screenshot of builds list](https://guix.gnu.org/static/blog/img/cuirass-wi-builds.png)
 
 # Summary
 

@@ -6,7 +6,7 @@
     (tags unquote (list "GSoC"))
     (content
       div
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "Guix")
          " participates in the Google Summer of Code under GNU's umbrella.  If you are "
          (a (@ (href "https://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2013/help_page"))
@@ -17,7 +17,7 @@
          (a (@ (href "http://www.gnu.org/software/soc-projects/ideas-2013.html#guix"))
             "project ideas")
          ", some connected with other projects such as GNUnet and Emacs.  Come and discuss them on "
-         (a (@ (href "http://www.gnu.org/software/guix/#mail"))
+         (a (@ (href "http://guix.gnu.org/#mail"))
             "the mailing list")
          " and on the #guix channel of the Freenode IRC network."
          (br))

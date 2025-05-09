@@ -4,9 +4,9 @@ author: Ludovic Courtès
 tags: Software development, Reproducibility, Programming interfaces, Scheme API
 ---
 One of the [highlights of version
-0.15.0](https://www.gnu.org/software/guix/blog/2018/gnu-guix-and-guixsd-0.15.0-released/)
+0.15.0](https://guix.gnu.org/blog/2018/gnu-guix-and-guixsd-0.15.0-released/)
 was the overhaul of [`guix
-pull`](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-pull.html),
+pull`](https://guix.gnu.org/manual/en/html_node/Invoking-guix-pull.html),
 the command that updates Guix and its package collection.  In Debian
 terms, you can think of `guix pull` as:
 
@@ -83,7 +83,7 @@ our previous versions of gimp, emacs, and so on.  Each generation is
 just a bunch of symlinks to those packages, so what we have looks like
 this:
 
-![Image of the profile generations.](https://www.gnu.org/software/guix/static/blog/img/guix-pull1.png)
+![Image of the profile generations.](https://guix.gnu.org/static/blog/img/guix-pull1.png)
 
 Notice that python was not updated, so it’s shared between both
 generations.  And of course, all the dependencies that didn’t change in
@@ -152,7 +152,7 @@ Generation 12.  We have a clear mapping between Guix generations as
 created by `guix pull` and profile generations as created with `guix
 package`:
 
-![Image of the Guix generations.](https://www.gnu.org/software/guix/static/blog/img/guix-pull3.png)
+![Image of the Guix generations.](https://guix.gnu.org/static/blog/img/guix-pull3.png)
 
 Each generation created by `guix pull` corresponds to one commit in the
 Guix repo.  Thus, if I go to another machine and run:
@@ -212,7 +212,7 @@ or upgraded between two revisions.  The next logical step will be to
 provide seamless integration of packages coming from an inferior.  That
 way, users would be able to refer to “past” package graphs right from [a
 profile
-manifest](https://www.gnu.org/software/guix/manual/en/html_node/Invoking-guix-package.html#index-profile-manifest)
+manifest](https://guix.gnu.org/manual/en/html_node/Invoking-guix-package.html#index-profile-manifest)
 or from the command-line.  Future work!
 
 # On coupling
@@ -229,12 +229,12 @@ revision not only gives you an older set of packages, it also gives you
 older tools, bug-for-bug.
 
 The reason for this coupling is that a package definition [like this
-one](https://www.gnu.org/software/guix/manual/en/html_node/Defining-Packages.html)
+one](https://guix.gnu.org/manual/en/html_node/Defining-Packages.html)
 doesn’t exist in a vacuum.  Its meaning is defined by the implementation
 of [package
-objects](https://www.gnu.org/software/guix/manual/en/html_node/package-Reference.html),
+objects](https://guix.gnu.org/manual/en/html_node/package-Reference.html),
 by
-[`gnu-build-system`](https://www.gnu.org/software/guix/manual/en/html_node/Build-Systems.html),
+[`gnu-build-system`](https://guix.gnu.org/manual/en/html_node/Build-Systems.html),
 by a number of [lower-level](https://arxiv.org/abs/1305.4584)
 [abstractions](https://hal.inria.fr/hal-01580582/en) that are all
 defined as extensions of the Scheme language in Guix itself, and

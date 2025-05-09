@@ -16,7 +16,7 @@
       (p "You would think adding GNOME is routine distro work involving a lot of packaging and bits of plumbing that’s already been done a hundred times, which is probably true!  Yet, adding GNOME support turned out to be interesting in many ways: it’s a good test for GuixSD’s declarative operating system configuration framework, it’s a way to formalize how this whole software stack fits together, and it’s been an insightful journey into GNU/Linux desktop plumbing!"
          (br))
       (p "Of course, a lot of software needs to be packaged to begin with.  This had been on-going for some time, culminating with the addition of a "
-         (a (@ (href "https://www.gnu.org/software/guix/packages/#gnome"))
+         (a (@ (href "https://guix.gnu.org/packages/#gnome"))
             "gnome meta-package")
          " thanks to the hard work of 宋文武 (Sou Bunnbu) and other hackers.  On the way, we added "
          (a (@ (href "https://lists.gnu.org/archive/html/guix-devel/2015-12/msg00173.html"))
@@ -32,7 +32,7 @@
          (a (@ (href "/news/service-composition-in-guixsd.html"))
             "the design of GuixSD’s new service composition framework")
          ".  With this design, we knew we were able to have fine control over the "
-         (a (@ (href "https://www.gnu.org/software/guix/manual/en/html_node/Service-Composition.html"))
+         (a (@ (href "https://guix.gnu.org/manual/en/html_node/Service-Composition.html"))
             "service composition graph")
          ".  Challenge #1 overcome!"
          (br))
@@ -104,12 +104,12 @@
          (a (@ (href "https://lists.gnu.org/archive/html/guix-devel/2016-03/msg00639.html"))
             "one line")
          " in their "
-         (a (@ (href "https://www.gnu.org/software/guix/manual/en/html_node/Using-the-Configuration-System.html"))
+         (a (@ (href "https://guix.gnu.org/manual/en/html_node/Using-the-Configuration-System.html"))
             "operating system configuration")
          ".  Overall, this has been a nice experience involving a variety of areas."
          (br))
       (h4 "About GNU Guix")
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          " is a functional package manager for the GNU system.  The Guix System Distribution or GuixSD is an advanced distribution of the GNU system that relies on GNU Guix and "
          (a (@ (href "http://www.gnu.org/distros/free-system-distribution-guidelines.html"))

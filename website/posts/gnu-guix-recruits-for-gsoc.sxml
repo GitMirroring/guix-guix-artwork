@@ -7,7 +7,7 @@
     (content
       div
       (p "This year again "
-         (a (@ (href "http://www.gnu.org/software/guix"))
+         (a (@ (href "http://guix.gnu.org"))
             "Guix")
          " participates in the Google Summer of Code under the umbrella of "
          (a (@ (href "http://www.gnu.org"))
@@ -28,7 +28,7 @@
          ") touching a variety of topics. If you are a free software hacker passionate about GNU/Linux packaging, Scheme, functional programming, operating system development, or peer-to-peer networking, check out the proposed projects. The list is far from exhaustive, so feel free to bring your own!"
          (br))
       (p "Get in touch with us on the "
-         (a (@ (href "http://www.gnu.org/software/guix/#mail"))
+         (a (@ (href "http://guix.gnu.org/#mail"))
             "mailing list")
          " and on the #guix IRC channel."
          (br))
@@ -38,7 +38,7 @@
          "."
          (br))
       (h4 "About GNU Guix")
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          " is a functional package manager for the GNU system.  The Guix System Distribution (GuixSD) is an advanced distribution of the GNU system that relies on GNU Guix."
          (br))

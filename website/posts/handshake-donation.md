@@ -14,7 +14,7 @@ _via_ the Free Software Foundation
 (FSF)](https://www.fsf.org/news/free-software-foundation-receives-1-million-from-handshake).
 Of this donation, 100,000 USD go to GNU Guix.
 
-![Handshake & Guix logos.](https://www.gnu.org/software/guix/static/blog/img/handshake+guix.png)
+![Handshake & Guix logos.](https://guix.gnu.org/static/blog/img/handshake+guix.png)
 
 This donation will allow the project to guarantee its independence,
 invest in hardware for its build farm, and develop new features to
@@ -47,7 +47,7 @@ did](https://git.savannah.gnu.org/cgit/guix.git/commit/?id=91a4863d9d727754d1743
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's

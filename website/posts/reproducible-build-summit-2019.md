@@ -5,7 +5,7 @@ tags: Reproducible builds, Bootstrapping, Security
 ---
 
 [For](https://guix.gnu.org/blog/2018/reproducible-builds-summit-4th-edition/)
-[several](https://www.gnu.org/software/guix/blog/2015/reproducible-builds-a-means-to-an-end/)
+[several](https://guix.gnu.org/blog/2015/reproducible-builds-a-means-to-an-end/)
 [years](https://guix.gnu.org/blog/2016/reproducible-build-summit-2nd-edition/),
 the Reproducible Builds Summit has become this pleasant and fruitful
 retreat where we Guix hackers like to go and share, brainstorm, and hack
@@ -281,7 +281,7 @@ and a pleasant experience!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager and an advanced distribution of the GNU system that [respects
 user
 freedom](https://www.gnu.org/distros/free-system-distribution-guidelines.html).

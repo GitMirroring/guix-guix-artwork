@@ -14,7 +14,7 @@
       (a (@ (href "https://www.gnu.org/ghm/2012/ddorf"))
 	 "GNU Hackers Meeting in Düsseldorf")
       ", 2012. The following is the video of the presentation \"Guix, functional package management for the people, and for GNU?\", by Ludovic Courtès (get the "
-      (a (@ (href "https://www.gnu.org/software/guix/guix-ghm-20120721.pdf"))
+      (a (@ (href "https://guix.gnu.org/guix-ghm-20120721.pdf"))
 	 "slides")
       ").")
 

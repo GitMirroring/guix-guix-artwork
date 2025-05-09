@@ -18,7 +18,7 @@
       (p "Join the #guix channel of the Freenode IRC network for a Guix hackathon on Sep. 28-29!"
          (br))
       (p "Tasks will include "
-         (a (@ (href "http://www.gnu.org/software/guix/manual/guix.html#Defining-Packages"))
+         (a (@ (href "http://guix.gnu.org/manual/guix.html#Defining-Packages"))
             "packaging")
          " your favorite software, hunting "
          (a (@ (href "http://bugs.gnu.org/guix")) "bugs")

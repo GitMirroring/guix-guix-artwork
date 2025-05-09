@@ -19,6 +19,6 @@
      (p "Ricardo has been making major contributions to Guix over the last year and is a long-time free software contributor.  If you are in Berlin area, do not miss the talk!")
 
      (p "UPDATE: Here are the "
-	(a (@ (href "https://www.gnu.org/software/guix/guix-opentechsummit-201505014.pdf"))
+	(a (@ (href "https://guix.gnu.org/guix-opentechsummit-201505014.pdf"))
 	   "slides")
 	" from the talk."))))

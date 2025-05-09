@@ -11,7 +11,7 @@
          (a (@ (href "http://libreplanet.org/wiki/Group:Guix/Hackathon-09-2014"))
             "list of hacking ideas")
          ".  Feel free to "
-         (a (@ (href "http://www.gnu.org/software/guix/#contact"))
+         (a (@ (href "http://guix.gnu.org/#contact"))
             "stop by")
          " and make more suggestions!"
          (br))
@@ -26,7 +26,7 @@
          "."
          (br))
       (h4 "About GNU Guix")
-      (p (a (@ (href "http://www.gnu.org/software/guix"))
+      (p (a (@ (href "http://guix.gnu.org"))
             "GNU Guix")
          " is the functional package manager for the GNU system, and a distribution thereof."
          (br))

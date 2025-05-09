@@ -9,7 +9,7 @@
       (p (a (@ (href "http://lists.gnu.org/archive/html/bug-guix/2013-05/msg00114.html"))
             "Recently")
          ", "
-         (a (@ (href "http://www.gnu.org/software/guix/"))
+         (a (@ (href "http://guix.gnu.org/"))
             "Guix")
          " gained cross-compilation support.  What this means is that existing package definitions can be reused to cross compile packages.  So for instance one can cross-compile Guile and its dependencies for MIPS with:"
          (br))

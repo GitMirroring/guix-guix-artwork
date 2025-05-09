@@ -5,7 +5,7 @@ tags: Containers, Software development
 ---
 
 A year ago [we introduced `guix
-pack`](https://www.gnu.org/software/guix/blog/2017/creating-bundles-with-guix-pack/),
+pack`](https://guix.gnu.org/blog/2017/creating-bundles-with-guix-pack/),
 a tool that allows you to create “application bundles” from a set of Guix
 package definitions.  On your Guix machine, you run:
 
@@ -29,7 +29,7 @@ another machine, one that doesn’t run Guix, and you’re done.  The
 problem though, is that you’ll need to either unpack the tarball in the
 root file system or to play tricks with the `unshare` command, as we saw
 [in the previous
-post](https://www.gnu.org/software/guix/blog/2017/creating-bundles-with-guix-pack/).
+post](https://guix.gnu.org/blog/2017/creating-bundles-with-guix-pack/).
 Why can’t we just extract such a tarball in our home directory and
 directly run `./opt/gnu/bin/guile` for instance?
 
@@ -75,7 +75,7 @@ guix pack --relocatable -S /bin=bin -S /etc=etc guile gnutls guile-json
 
 You can send the resulting tarball to any machine that runs the kernel
 Linux (it [doesn’t even have to be
-GNU/Linux](https://www.gnu.org/software/guix/blog/2018/guix-on-android/))
+GNU/Linux](https://guix.gnu.org/blog/2018/guix-on-android/))
 with user namespace support—which, unfortunately, is disabled by default
 on some distros.  There, as a regular user, you can run:
 
@@ -121,7 +121,7 @@ $2 = ("." ".." "0249nw8c7z626fw1fayacm160fpd543k-guile-json-0.6.0R" "05dvazr5wfh
 The wrapper is a small statically-linked [C
 program](https://git.savannah.gnu.org/cgit/guix.git/tree/gnu/packages/aux-files/run-in-namespace.c).
 (Scheme would be nice and would allow us to reuse
-[`call-with-container`](https://www.gnu.org/software/guix/blog/2015/container-provisioning-with-guix/),
+[`call-with-container`](https://guix.gnu.org/blog/2015/container-provisioning-with-guix/),
 but it would also take up more space.)  All it does is create a child
 process with separate mount and user namespaces, which in turn mounts
 the tarball’s `/gnu/store` to `/gnu/store`, bind-mounts other entries
@@ -142,7 +142,7 @@ one of the easiest ways to create an “application bundle” to share with
 your users; and as a user, these relocatable tarballs are about the
 simplest thing you can deal with since you don’t need anything but
 `tar`—well, and user namespace support.  Plus, since they are
-[bit-reproducible](https://www.gnu.org/software/guix/blog/tags/reproducible-builds/),
+[bit-reproducible](https://guix.gnu.org/blog/tags/reproducible-builds/),
 anyone can rebuild them to ensure they [do not contain
 malware](https://www.omgubuntu.co.uk/2018/05/ubuntu-snap-malware) or to
 [check the provenance and licensing of its
@@ -153,11 +153,11 @@ allows users to upgrade, get security updates, use storage and memory
 efficiently, and so on.  For the purposes of quickly sharing packages
 with users or with Guix-less machines, though, you might find Guix packs
 to be more convenient than Snap, Flatplak, or Docker.  Give it a spin
-and [let us know](https://www.gnu.org/software/guix/contact/)!
+and [let us know](https://guix.gnu.org/contact/)!
 
 #### About GNU Guix
 
-[GNU Guix](https://www.gnu.org/software/guix) is a transactional package
+[GNU Guix](https://guix.gnu.org) is a transactional package
 manager for the GNU system.  The Guix System Distribution or GuixSD is
 an advanced distribution of the GNU system that relies on GNU Guix and
 [respects the user's
