@@ -1,5 +1,5 @@
 title: Migrating to Codeberg
-date: 2025-05-12 14:00
+date: 2025-05-11 18:30
 author: Ludovic Courtès
 tags: Community
 ---
