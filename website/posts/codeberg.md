@@ -85,7 +85,7 @@ least a year anyway.
 Also, channel files produced by `guix describe` to pin Guix to a
 specific revision and to re-deploy it later anytime with
 [`time-machine`](https://guix.gnu.org/manual/devel/en/html_node/Invoking-guix-time_002dmachine.html)
-will always work, even if the refer to the `git.savannah.gnu.org` URL,
+will always work, even if they refer to the `git.savannah.gnu.org` URL,
 and even when that repository eventually vanishes, thanks to [automatic
 fallback to Software
 Heritage](https://guix.gnu.org/en/blog/2024/source-code-archiving-in-guix-new-publication/).
